@@ -1,0 +1,1397 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.912
+Evaluating Quality of Financial Reports, LOS 9: exam cases.
+
+2
+00:00:05.532 --> 00:00:08.913
+The LOS: evaluate the cash flow quality of a company.
+
+3
+00:00:09.533 --> 00:00:14.400
+In plain words: operating cash flow can be boosted without any better business:
+
+4
+00:00:14.400 --> 00:00:18.096
+selling receivables, paying suppliers late, one-off refunds,
+
+5
+00:00:18.096 --> 00:00:21.668
+and choices about where interest and capitalised costs go.
+
+6
+00:00:21.668 --> 00:00:25.303
+Strip out the one-offs, put items where the peers put them,
+
+7
+00:00:25.303 --> 00:00:27.828
+and compare what is left with net income.
+
+8
+00:00:28.448 --> 00:00:33.132
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+9
+00:00:33.132 --> 00:00:37.881
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+10
+00:00:37.881 --> 00:00:42.760
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+11
+00:00:44.730 --> 00:00:45.814
+Underlying CFO.
+
+12
+00:00:45.814 --> 00:00:47.909
+Then compare with net income.
+
+13
+00:00:48.529 --> 00:00:49.579
+Cash conversion.
+
+14
+00:00:49.579 --> 00:00:52.595
+At or above 1, and repeating, is good quality.
+
+15
+00:00:53.215 --> 00:00:54.374
+Free cash flow.
+
+16
+00:00:54.374 --> 00:00:57.695
+A classification shift moves both, not FCF.
+
+17
+00:00:58.865 --> 00:01:03.581
+Selling receivables and stretching payables raise CFO once, then reverse.
+
+18
+00:01:03.581 --> 00:01:06.101
+To remember it: Stretch now, pay later.
+
+19
+00:01:06.721 --> 00:01:11.583
+Under US GAAP interest paid is operating; IFRS allows financing.
+
+20
+00:01:11.583 --> 00:01:14.926
+To remember it: IFRS: a choice, so check it.
+
+21
+00:01:15.546 --> 00:01:22.612
+Capitalising a cost moves its outflow from CFO to capex: CFO up, FCF unchanged.
+
+22
+00:01:22.612 --> 00:01:26.637
+To remember it: Capitalise: CFO up, CFI down.
+
+23
+00:01:27.257 --> 00:01:31.970
+Proceeds from selling assets are investing cash flows, and they do not recur.
+
+24
+00:01:31.970 --> 00:01:35.152
+To remember it: Selling the silver is not operating.
+
+25
+00:01:36.322 --> 00:01:38.434
+When it says “underlying CFO ...
+
+26
+00:01:38.434 --> 00:01:42.261
+closest to”: Take out every one-off; align classification.
+
+27
+00:01:42.881 --> 00:01:48.283
+When it says “cash flow quality is best described as”: Underlying CFO against NI.
+
+28
+00:01:48.903 --> 00:01:52.002
+When it says “will most likely”: One-off boosts reverse later.
+
+29
+00:01:52.622 --> 00:01:56.161
+When it says “free cash flow on the peers’ basis”:
+
+30
+00:01:56.161 --> 00:01:59.629
+Move the cost from capex to CFO: FCF is the same.
+
+31
+00:02:00.799 --> 00:02:04.089
+LOS 12: the indicators behind these adjustments.
+
+32
+00:02:04.709 --> 00:02:08.145
+Integration LOS 5: cash flow modifications.
+
+33
+00:02:08.765 --> 00:02:11.350
+Level I FSA: the cash flow statement.
+
+34
+00:02:11.970 --> 00:02:14.812
+LOS 5: accruals are NI minus cash.
+
+35
+00:02:15.982 --> 00:02:18.340
+Case 1: Sutton Vale Distribution.
+
+36
+00:02:18.340 --> 00:02:22.412
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+37
+00:02:23.032 --> 00:02:25.999
+Read the four questions first, so you know what to hunt for.
+
+38
+00:02:26.619 --> 00:02:30.245
+Then read the case once, marking the numbers each question needs.
+
+39
+00:02:30.865 --> 00:02:32.767
+Budget 3 minutes a question.
+
+40
+00:02:32.767 --> 00:02:37.456
+A long calculation can take 4; a concept question should take 1 or 2.
+
+41
+00:02:38.076 --> 00:02:39.397
+Stuck after 4 minutes?
+
+42
+00:02:39.397 --> 00:02:41.439
+Pick your best answer and move on.
+
+43
+00:02:41.439 --> 00:02:43.782
+There is no penalty for a wrong answer.
+
+44
+00:02:44.952 --> 00:02:46.518
+Sutton Vale Distribution.
+
+45
+00:02:46.518 --> 00:02:50.653
+Underlying CFO after four adjustments, what it says about quality,
+
+46
+00:02:50.653 --> 00:02:54.224
+what happens to the payables stretch, and two statements.
+
+47
+00:02:54.844 --> 00:02:56.195
+Read the whole case now.
+
+48
+00:02:56.195 --> 00:02:58.897
+Pause the video if you need longer on this page.
+
+49
+00:03:01.567 --> 00:03:02.960
+And the four questions.
+
+50
+00:03:02.960 --> 00:03:06.353
+Do them now, at exam pace: about 12 minutes for the set.
+
+51
+00:03:07.523 --> 00:03:11.130
+Here is the whole case and all four questions on one screen.
+
+52
+00:03:11.130 --> 00:03:13.834
+Pause the video now and do them at exam pace.
+
+53
+00:03:13.834 --> 00:03:17.861
+Write down your answers, and how sure you are, before you carry on.
+
+54
+00:03:22.481 --> 00:03:22.753
+Done?
+
+55
+00:03:22.753 --> 00:03:26.344
+Let's go through it together, the way you'd tackle it in the exam.
+
+56
+00:03:27.814 --> 00:03:29.480
+Let's read the case together.
+
+57
+00:03:29.480 --> 00:03:33.099
+As we go, I'll mark what matters, and which question it is for.
+
+58
+00:03:34.119 --> 00:03:36.856
+Paragraph 1: reported NI and CFO.
+
+59
+00:03:37.776 --> 00:03:39.827
+Paragraph 2: two one-off boosts.
+
+60
+00:03:40.747 --> 00:03:43.932
+Paragraph 3: a third, and a classification choice.
+
+61
+00:03:44.852 --> 00:03:45.692
+Paragraph 4.
+
+62
+00:03:45.692 --> 00:03:51.227
+Mark: not a sustainable source of cash; and classified in operating activities.
+
+63
+00:03:51.227 --> 00:03:52.838
+That is for Question 4.
+
+64
+00:03:53.758 --> 00:03:55.415
+That is everything we need.
+
+65
+00:03:55.415 --> 00:03:57.010
+Now, question by question.
+
+66
+00:03:58.580 --> 00:03:59.802
+Question 1.
+
+67
+00:03:59.802 --> 00:04:06.021
+Sutton Vale’s underlying CFO, sustainable and comparable
+
+68
+00:04:06.021 --> 00:04:11.242
+with its peers, is closest to: A, €315 million.
+
+69
+00:04:11.242 --> 00:04:13.019
+B, €360 million.
+
+70
+00:04:13.019 --> 00:04:14.796
+C, €385 million.
+
+71
+00:04:15.416 --> 00:04:16.953
+So what is it really asking?
+
+72
+00:04:16.953 --> 00:04:19.424
+Strip the three one-offs, then move interest.
+
+73
+00:04:20.044 --> 00:04:21.133
+Where do we look?
+
+74
+00:04:21.133 --> 00:04:22.287
+Paragraphs 1 to 3.
+
+75
+00:04:22.907 --> 00:04:24.375
+So, the numbers we need.
+
+76
+00:04:24.995 --> 00:04:29.189
+CFO: €520m, from paragraph 1.
+
+77
+00:04:29.809 --> 00:04:34.024
+One-offs: 80, 55, 25, from paragraphs 2 and 3.
+
+78
+00:04:34.644 --> 00:04:38.943
+Interest: €45m in financing, from paragraph 3.
+
+79
+00:04:40.113 --> 00:04:41.137
+The formula.
+
+80
+00:04:41.137 --> 00:04:45.742
+Underlying CFO = reported − one-offs ± classification.
+
+81
+00:04:45.742 --> 00:04:48.728
+And our numbers are right under it.
+
+82
+00:04:49.348 --> 00:04:50.210
+Your turn first.
+
+83
+00:04:50.210 --> 00:04:54.304
+Have a go with these numbers, then press play and we will check it together.
+
+84
+00:04:57.424 --> 00:04:58.888
+Right, here's how I'd work it.
+
+85
+00:04:59.708 --> 00:05:06.322
+First, one-offs: 80 securitised, 55 from the payables stretch, 25 tax refund.
+
+86
+00:05:06.322 --> 00:05:08.728
+Classification: 45 interest.
+
+87
+00:05:09.348 --> 00:05:18.446
+Then, 520 − 80 − 55 − 25 − 45 = €315 million
+
+88
+00:05:19.616 --> 00:05:20.849
+Which one would you pick?
+
+89
+00:05:20.849 --> 00:05:22.478
+Let us check each option in turn.
+
+90
+00:05:24.298 --> 00:05:30.609
+A is correct because taking out the three one-offs and moving
+
+91
+00:05:30.609 --> 00:05:37.335
+interest paid into operating gives 520 − 80 − 55 − 25 − 45 = 315.
+
+92
+00:05:37.955 --> 00:05:41.646
+B is incorrect because €360 million leaves interest
+
+93
+00:05:41.646 --> 00:05:45.266
+paid in financing, where the peers do not show it.
+
+94
+00:05:45.886 --> 00:05:52.504
+C is incorrect because €385 million also leaves in the one-off tax refund.
+
+95
+00:05:53.124 --> 00:05:54.383
+So the answer is A.
+
+96
+00:05:55.003 --> 00:05:57.370
+Remember it: Strip every one-off, then align.
+
+97
+00:05:57.990 --> 00:05:59.432
+Time: 60 seconds.
+
+98
+00:06:01.202 --> 00:06:02.054
+Question 2.
+
+99
+00:06:02.054 --> 00:06:08.094
+Based on underlying CFO, Sutton Vale’s cash flow quality is best described as:
+
+100
+00:06:08.094 --> 00:06:12.895
+A, strong, because reported CFO is about 1.6 times net income.
+
+101
+00:06:12.895 --> 00:06:18.548
+B, weaker than it looks, because underlying CFO barely covers net income.
+
+102
+00:06:18.548 --> 00:06:22.807
+C, low, because IFRS allows interest paid in financing.
+
+103
+00:06:23.427 --> 00:06:25.280
+So what is it really asking?
+
+104
+00:06:25.280 --> 00:06:27.332
+Underlying CFO over net income.
+
+105
+00:06:27.952 --> 00:06:29.038
+Where do we look?
+
+106
+00:06:29.038 --> 00:06:29.804
+Paragraph 1.
+
+107
+00:06:30.424 --> 00:06:31.893
+So, the numbers we need.
+
+108
+00:06:32.513 --> 00:06:36.383
+NI: €320m, from paragraph 1.
+
+109
+00:06:37.003 --> 00:06:41.762
+Underlying CFO: €315m, from question 1.
+
+110
+00:06:42.932 --> 00:06:43.921
+The formula.
+
+111
+00:06:43.921 --> 00:06:45.569
+Underlying CFO ÷ NI.
+
+112
+00:06:45.569 --> 00:06:48.453
+And our numbers are right under it.
+
+113
+00:06:49.073 --> 00:06:49.935
+Your turn first.
+
+114
+00:06:49.935 --> 00:06:54.030
+Have a go with these numbers, then press play and we will check it together.
+
+115
+00:06:57.150 --> 00:06:58.614
+Right, here's how I'd work it.
+
+116
+00:06:59.434 --> 00:07:06.334
+First, reported: 520 ÷ 320 = 1.63.
+
+117
+00:07:06.334 --> 00:07:12.219
+Underlying: 315 ÷ 320 = 0.98.
+
+118
+00:07:12.839 --> 00:07:14.528
+Then, once the boosts are gone,
+
+119
+00:07:14.528 --> 00:07:17.415
+cash only just covers earnings: weaker than it looks.
+
+120
+00:07:18.585 --> 00:07:19.819
+Which one would you pick?
+
+121
+00:07:19.819 --> 00:07:21.447
+Let us check each option in turn.
+
+122
+00:07:23.267 --> 00:07:26.002
+A is incorrect because the reported figure is
+
+123
+00:07:26.002 --> 00:07:28.980
+inflated by one-offs and a classification choice.
+
+124
+00:07:29.600 --> 00:07:34.984
+B is correct because underlying CFO of 315 is just below
+
+125
+00:07:34.984 --> 00:07:40.560
+net income of 320, far weaker than the reported 1.6 times.
+
+126
+00:07:41.180 --> 00:07:44.581
+C is incorrect because an allowed choice is not itself
+
+127
+00:07:44.581 --> 00:07:47.668
+low quality; what matters is the underlying cash.
+
+128
+00:07:48.288 --> 00:07:49.592
+So the answer is B.
+
+129
+00:07:50.212 --> 00:07:53.093
+Remember it: Judge the underlying, not the reported.
+
+130
+00:07:53.713 --> 00:07:55.072
+Time: 30 seconds.
+
+131
+00:07:56.842 --> 00:07:57.658
+Question 3.
+
+132
+00:07:57.658 --> 00:08:02.482
+The €55 million from lengthening supplier terms will most likely:
+
+133
+00:08:02.482 --> 00:08:05.302
+A, recur at the same amount each year.
+
+134
+00:08:05.302 --> 00:08:07.677
+B, have no effect on future CFO.
+
+135
+00:08:07.677 --> 00:08:13.763
+C, reverse in a later period, when the terms stop lengthening or return to normal.
+
+136
+00:08:14.383 --> 00:08:16.010
+So what is it really asking?
+
+137
+00:08:16.010 --> 00:08:19.440
+Does paying later create cash, or borrow it from next year?
+
+138
+00:08:20.060 --> 00:08:21.100
+Where do we look?
+
+139
+00:08:21.100 --> 00:08:21.833
+Paragraph 2.
+
+140
+00:08:22.453 --> 00:08:23.922
+So, the numbers we need.
+
+141
+00:08:24.542 --> 00:08:29.004
+Payables: +€55m more than normal, from paragraph 2.
+
+142
+00:08:30.174 --> 00:08:30.701
+The rule.
+
+143
+00:08:30.701 --> 00:08:32.517
+Working capital boosts reverse.
+
+144
+00:08:32.517 --> 00:08:34.567
+And our numbers are right under it.
+
+145
+00:08:35.187 --> 00:08:36.049
+Your turn first.
+
+146
+00:08:36.049 --> 00:08:40.144
+Have a go with these numbers, then press play and we will check it together.
+
+147
+00:08:43.264 --> 00:08:44.727
+Right, here's how I'd work it.
+
+148
+00:08:45.547 --> 00:08:49.453
+First, the bills still have to be paid; the cash was only held back.
+
+149
+00:08:50.073 --> 00:08:51.687
+So the boost will reverse later.
+
+150
+00:08:52.857 --> 00:08:54.091
+Which one would you pick?
+
+151
+00:08:54.091 --> 00:08:55.719
+Let us check each option in turn.
+
+152
+00:08:57.539 --> 00:09:00.473
+A is incorrect because terms cannot lengthen forever;
+
+153
+00:09:00.473 --> 00:09:02.522
+the boost comes only from the change.
+
+154
+00:09:03.142 --> 00:09:05.839
+B is incorrect because the delayed payments
+
+155
+00:09:05.839 --> 00:09:08.787
+still have to be made, which lowers future CFO.
+
+156
+00:09:09.407 --> 00:09:12.179
+C is correct because stretching payables only
+
+157
+00:09:12.179 --> 00:09:15.320
+shifts cash between periods, so the boost reverses.
+
+158
+00:09:15.940 --> 00:09:17.210
+So the answer is C.
+
+159
+00:09:17.830 --> 00:09:19.862
+Remember it: Stretch now, pay later.
+
+160
+00:09:20.482 --> 00:09:21.860
+Time: 20 seconds.
+
+161
+00:09:23.630 --> 00:09:24.414
+Question 4.
+
+162
+00:09:24.414 --> 00:09:27.340
+Which of Harwood’s statements is correct?
+
+163
+00:09:27.340 --> 00:09:28.766
+A, Statement 1 only.
+
+164
+00:09:28.766 --> 00:09:30.193
+B, Statement 2 only.
+
+165
+00:09:30.193 --> 00:09:31.549
+C, Both statements.
+
+166
+00:09:32.169 --> 00:09:33.924
+So what is it really asking?
+
+167
+00:09:33.924 --> 00:09:35.804
+Is securitisation sustainable?
+
+168
+00:09:35.804 --> 00:09:38.123
+Where does US GAAP put interest paid?
+
+169
+00:09:38.743 --> 00:09:39.801
+Where do we look?
+
+170
+00:09:39.801 --> 00:09:40.548
+Paragraph 4.
+
+171
+00:09:41.168 --> 00:09:42.773
+So, what we need from the case.
+
+172
+00:09:43.393 --> 00:09:47.551
+Statements: securitisation; US GAAP interest, from paragraph 4.
+
+173
+00:09:48.721 --> 00:09:49.283
+The rule.
+
+174
+00:09:49.283 --> 00:09:51.529
+US GAAP: interest paid is operating.
+
+175
+00:09:51.529 --> 00:09:53.712
+And our numbers are right under it.
+
+176
+00:09:54.332 --> 00:09:55.194
+Your turn first.
+
+177
+00:09:55.194 --> 00:09:59.289
+Have a go with these numbers, then press play and we will check it together.
+
+178
+00:10:02.409 --> 00:10:03.872
+Right, here's how I'd work it.
+
+179
+00:10:04.692 --> 00:10:07.609
+First, Statement 1: cash arrives early, once.
+
+180
+00:10:07.609 --> 00:10:08.127
+Correct.
+
+181
+00:10:08.747 --> 00:10:12.763
+Then, Statement 2: US GAAP puts interest paid in operating.
+
+182
+00:10:12.763 --> 00:10:13.308
+Correct.
+
+183
+00:10:14.478 --> 00:10:15.711
+Which one would you pick?
+
+184
+00:10:15.711 --> 00:10:17.340
+Let us check each option in turn.
+
+185
+00:10:19.160 --> 00:10:22.142
+A is incorrect because Statement 2 is also correct.
+
+186
+00:10:22.762 --> 00:10:25.846
+B is incorrect because Statement 1 is also correct.
+
+187
+00:10:26.466 --> 00:10:31.515
+C is correct because securitising receivables brings cash forward only once,
+
+188
+00:10:31.515 --> 00:10:34.838
+and US GAAP classifies interest paid as operating.
+
+189
+00:10:35.458 --> 00:10:36.728
+So the answer is C.
+
+190
+00:10:37.348 --> 00:10:40.019
+Remember it: IFRS: a choice, so check it.
+
+191
+00:10:40.639 --> 00:10:41.998
+Time: 30 seconds.
+
+192
+00:10:43.768 --> 00:10:44.555
+That's case 1.
+
+193
+00:10:44.555 --> 00:10:46.409
+Check your answers against these.
+
+194
+00:10:47.029 --> 00:10:48.558
+Here is what this case trained.
+
+195
+00:10:50.728 --> 00:10:52.455
+Case 2: Arnside Hotels.
+
+196
+00:10:52.455 --> 00:10:56.734
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+197
+00:10:57.354 --> 00:11:01.167
+Same routine: questions first, then the case, 3 minutes a question.
+
+198
+00:11:02.337 --> 00:11:03.333
+Arnside Hotels.
+
+199
+00:11:03.333 --> 00:11:07.449
+CFO on the peers’ basis, free cash flow, a sale and leaseback,
+
+200
+00:11:07.449 --> 00:11:10.304
+and what good cash flow quality looks like.
+
+201
+00:11:10.924 --> 00:11:12.275
+Read the whole case now.
+
+202
+00:11:12.275 --> 00:11:14.976
+Pause the video if you need longer on this page.
+
+203
+00:11:17.646 --> 00:11:19.046
+And the four questions.
+
+204
+00:11:19.046 --> 00:11:22.453
+Do them now, at exam pace: about 10 minutes for the set.
+
+205
+00:11:23.623 --> 00:11:27.230
+Here is the whole case and all four questions on one screen.
+
+206
+00:11:27.230 --> 00:11:29.934
+Pause the video now and do them at exam pace.
+
+207
+00:11:29.934 --> 00:11:33.961
+Write down your answers, and how sure you are, before you carry on.
+
+208
+00:11:38.581 --> 00:11:38.853
+Done?
+
+209
+00:11:38.853 --> 00:11:42.445
+Let's go through it together, the way you'd tackle it in the exam.
+
+210
+00:11:43.915 --> 00:11:45.580
+Let's read the case together.
+
+211
+00:11:45.580 --> 00:11:49.199
+As we go, I'll mark what matters, and which question it is for.
+
+212
+00:11:50.219 --> 00:11:51.444
+Paragraph 1.
+
+213
+00:11:51.444 --> 00:11:58.281
+Mark: CFO of $240 million; and capital expenditure of $180 million.
+
+214
+00:11:58.281 --> 00:12:01.342
+That is for Questions 5 and 6.
+
+215
+00:12:02.262 --> 00:12:05.020
+Paragraph 2: a cost that peers treat differently.
+
+216
+00:12:05.940 --> 00:12:07.821
+Paragraph 3: a large inflow.
+
+217
+00:12:07.821 --> 00:12:08.762
+Which section?
+
+218
+00:12:09.682 --> 00:12:10.519
+Paragraph 4.
+
+219
+00:12:10.519 --> 00:12:13.310
+Mark: best shows high cash flow quality.
+
+220
+00:12:13.310 --> 00:12:14.914
+That is for Question 8.
+
+221
+00:12:15.834 --> 00:12:17.491
+That is everything we need.
+
+222
+00:12:17.491 --> 00:12:19.086
+Now, question by question.
+
+223
+00:12:20.656 --> 00:12:21.969
+Question 5.
+
+224
+00:12:21.969 --> 00:12:29.725
+Arnside’s CFO on its peers’ basis is closest to: A, $180 million.
+
+225
+00:12:29.725 --> 00:12:31.635
+B, $240 million.
+
+226
+00:12:31.635 --> 00:12:33.544
+C, $300 million.
+
+227
+00:12:34.164 --> 00:12:35.805
+So what is it really asking?
+
+228
+00:12:35.805 --> 00:12:38.032
+Move the refurbishment into operating.
+
+229
+00:12:38.652 --> 00:12:39.660
+Where do we look?
+
+230
+00:12:39.660 --> 00:12:40.786
+Paragraphs 1 and 2.
+
+231
+00:12:41.406 --> 00:12:42.875
+So, the numbers we need.
+
+232
+00:12:43.495 --> 00:12:47.592
+CFO: $240m, from paragraph 1.
+
+233
+00:12:48.212 --> 00:12:52.440
+Refurbishment: $60m capitalised, from paragraph 2.
+
+234
+00:12:53.610 --> 00:12:54.253
+The rule.
+
+235
+00:12:54.253 --> 00:12:56.612
+Capitalised cost → back into CFO.
+
+236
+00:12:56.612 --> 00:12:59.113
+And our numbers are right under it.
+
+237
+00:12:59.733 --> 00:13:00.595
+Your turn first.
+
+238
+00:13:00.595 --> 00:13:04.690
+Have a go with these numbers, then press play and we will check it together.
+
+239
+00:13:07.810 --> 00:13:09.273
+Right, here's how I'd work it.
+
+240
+00:13:10.093 --> 00:13:14.609
+First, peers expense refurbishment, so it belongs in operating cash flow.
+
+241
+00:13:15.229 --> 00:13:20.222
+Then, 240 − 60 = $180 million
+
+242
+00:13:21.392 --> 00:13:22.625
+Which one would you pick?
+
+243
+00:13:22.625 --> 00:13:24.254
+Let us check each option in turn.
+
+244
+00:13:26.074 --> 00:13:31.306
+A is correct because moving the $60 million refurbishment
+
+245
+00:13:31.306 --> 00:13:35.895
+into operating, as peers do, gives 240 − 60 = 180.
+
+246
+00:13:36.515 --> 00:13:39.997
+B is incorrect because $240 million keeps the
+
+247
+00:13:39.997 --> 00:13:44.253
+refurbishment in capital expenditure, unlike the peers.
+
+248
+00:13:44.873 --> 00:13:50.851
+C is incorrect because $300 million adds the refurbishment instead of taking it out.
+
+249
+00:13:51.471 --> 00:13:52.730
+So the answer is A.
+
+250
+00:13:53.350 --> 00:13:56.526
+Remember it: Capitalise: CFO up, CFI down.
+
+251
+00:13:57.146 --> 00:13:58.524
+Time: 20 seconds.
+
+252
+00:14:00.294 --> 00:14:01.481
+Question 6.
+
+253
+00:14:01.481 --> 00:14:10.114
+Arnside’s free cash flow (CFO − capex) on its peers’ basis is closest to: A, $0.
+
+254
+00:14:10.114 --> 00:14:11.733
+B, $60 million.
+
+255
+00:14:11.733 --> 00:14:13.459
+C, $120 million.
+
+256
+00:14:14.079 --> 00:14:15.794
+So what is it really asking?
+
+257
+00:14:15.794 --> 00:14:20.205
+Move the cost out of capex and into CFO: what happens to the difference?
+
+258
+00:14:20.825 --> 00:14:21.833
+Where do we look?
+
+259
+00:14:21.833 --> 00:14:22.959
+Paragraphs 1 and 2.
+
+260
+00:14:23.579 --> 00:14:25.048
+So, the numbers we need.
+
+261
+00:14:25.668 --> 00:14:29.448
+Capex: $180m, from paragraph 1.
+
+262
+00:14:30.068 --> 00:14:33.334
+Refurbishment: $60m, from paragraph 2.
+
+263
+00:14:34.504 --> 00:14:35.100
+The rule.
+
+264
+00:14:35.100 --> 00:14:38.608
+Reclassifying moves CFO and capex by the same amount.
+
+265
+00:14:38.608 --> 00:14:40.924
+And our numbers are right under it.
+
+266
+00:14:41.544 --> 00:14:42.406
+Your turn first.
+
+267
+00:14:42.406 --> 00:14:46.501
+Have a go with these numbers, then press play and we will check it together.
+
+268
+00:14:49.621 --> 00:14:51.085
+Right, here's how I'd work it.
+
+269
+00:14:51.905 --> 00:14:59.267
+First, peers’ basis: CFO 180, capex 180 − 60 = 120.
+
+270
+00:14:59.887 --> 00:15:10.073
+Then, FCF = 180 − 120 = $60 million, the same as 240 − 180.
+
+271
+00:15:11.243 --> 00:15:12.476
+Which one would you pick?
+
+272
+00:15:12.476 --> 00:15:14.105
+Let us check each option in turn.
+
+273
+00:15:15.925 --> 00:15:19.320
+A is incorrect because $0 takes the refurbishment
+
+274
+00:15:19.320 --> 00:15:22.230
+out of CFO without taking it out of capex.
+
+275
+00:15:22.850 --> 00:15:26.251
+B is correct because the refurbishment moves
+
+276
+00:15:26.251 --> 00:15:30.038
+from capex to CFO, so FCF stays at 60 either way.
+
+277
+00:15:30.658 --> 00:15:37.274
+C is incorrect because $120 million is the peers’-basis capex, not FCF.
+
+278
+00:15:37.894 --> 00:15:39.198
+So the answer is B.
+
+279
+00:15:39.818 --> 00:15:42.018
+Remember it: Same cash, different lines.
+
+280
+00:15:42.638 --> 00:15:43.997
+Time: 30 seconds.
+
+281
+00:15:45.767 --> 00:15:46.580
+Question 7.
+
+282
+00:15:46.580 --> 00:15:50.790
+The $300 million from the sale and leaseback most likely:
+
+283
+00:15:50.790 --> 00:15:55.148
+A, raises investing cash flow this year and will not recur.
+
+284
+00:15:55.148 --> 00:15:59.285
+B, is part of Arnside’s sustainable operating cash flow.
+
+285
+00:15:59.285 --> 00:16:03.495
+C, should be added to CFO when judging cash flow quality.
+
+286
+00:16:04.115 --> 00:16:05.769
+So what is it really asking?
+
+287
+00:16:05.769 --> 00:16:08.191
+Is selling hotels part of running hotels?
+
+288
+00:16:08.811 --> 00:16:09.885
+Where do we look?
+
+289
+00:16:09.885 --> 00:16:10.643
+Paragraph 3.
+
+290
+00:16:11.263 --> 00:16:12.732
+So, the numbers we need.
+
+291
+00:16:13.352 --> 00:16:18.130
+Sale and leaseback: $300m in investing, from paragraph 3.
+
+292
+00:16:19.300 --> 00:16:19.843
+The rule.
+
+293
+00:16:19.843 --> 00:16:21.774
+Asset sales: investing, one-off.
+
+294
+00:16:21.774 --> 00:16:23.886
+And our numbers are right under it.
+
+295
+00:16:24.506 --> 00:16:25.368
+Your turn first.
+
+296
+00:16:25.368 --> 00:16:29.462
+Have a go with these numbers, then press play and we will check it together.
+
+297
+00:16:32.582 --> 00:16:34.046
+Right, here's how I'd work it.
+
+298
+00:16:34.866 --> 00:16:39.686
+First, selling hotels brings cash in once, and Arnside now pays rent on them.
+
+299
+00:16:40.306 --> 00:16:44.272
+Then, it raises investing cash flow this year and will not recur.
+
+300
+00:16:45.442 --> 00:16:46.675
+Which one would you pick?
+
+301
+00:16:46.675 --> 00:16:48.304
+Let us check each option in turn.
+
+302
+00:16:50.124 --> 00:16:53.992
+A is correct because the proceeds are a one-off investing inflow,
+
+303
+00:16:53.992 --> 00:16:57.325
+and the new rent will reduce future operating cash flow.
+
+304
+00:16:57.945 --> 00:17:02.947
+B is incorrect because selling assets is not part of sustainable operations.
+
+305
+00:17:03.567 --> 00:17:06.395
+C is incorrect because moving asset sales
+
+306
+00:17:06.395 --> 00:17:09.500
+into CFO would overstate operating cash flow.
+
+307
+00:17:10.120 --> 00:17:11.379
+So the answer is A.
+
+308
+00:17:11.999 --> 00:17:14.702
+Remember it: Selling the silver is not operating.
+
+309
+00:17:15.322 --> 00:17:16.700
+Time: 20 seconds.
+
+310
+00:17:18.470 --> 00:17:19.309
+Question 8.
+
+311
+00:17:19.309 --> 00:17:23.967
+Which of the following best indicates high cash flow quality?
+
+312
+00:17:23.967 --> 00:17:26.791
+A, Large inflows from selling assets.
+
+313
+00:17:26.791 --> 00:17:29.769
+B, CFO boosted by lengthening payables.
+
+314
+00:17:29.769 --> 00:17:35.113
+C, CFO from core operations that recurs and is at or above net income.
+
+315
+00:17:35.733 --> 00:17:37.160
+So what is it really asking?
+
+316
+00:17:37.160 --> 00:17:39.351
+What would you want to see year after year?
+
+317
+00:17:39.971 --> 00:17:41.029
+Where do we look?
+
+318
+00:17:41.029 --> 00:17:41.776
+Paragraph 4.
+
+319
+00:17:42.946 --> 00:17:43.738
+The rule.
+
+320
+00:17:43.738 --> 00:17:45.412
+Recurring CFO ≥ NI.
+
+321
+00:17:46.032 --> 00:17:46.894
+Your turn first.
+
+322
+00:17:46.894 --> 00:17:50.988
+Have a go with these numbers, then press play and we will check it together.
+
+323
+00:17:54.108 --> 00:17:55.572
+Right, here's how I'd work it.
+
+324
+00:17:56.392 --> 00:17:59.645
+First, asset sales and payables stretches are one-offs.
+
+325
+00:18:00.265 --> 00:18:03.080
+Then, Recurring CFO from core operations,
+
+326
+00:18:03.080 --> 00:18:06.308
+at or above net income, is the sign of quality.
+
+327
+00:18:07.478 --> 00:18:08.711
+Which one would you pick?
+
+328
+00:18:08.711 --> 00:18:10.340
+Let us check each option in turn.
+
+329
+00:18:12.160 --> 00:18:16.098
+A is incorrect because asset sales are one-off investing inflows.
+
+330
+00:18:16.718 --> 00:18:20.505
+B is incorrect because a payables stretch only delays payments.
+
+331
+00:18:21.125 --> 00:18:24.665
+C is correct because cash flow quality means operating cash
+
+332
+00:18:24.665 --> 00:18:28.446
+that comes from the core business, recurs, and covers earnings.
+
+333
+00:18:29.066 --> 00:18:30.336
+So the answer is C.
+
+334
+00:18:30.956 --> 00:18:33.776
+Remember it: CFO ≥ NI, and it repeats.
+
+335
+00:18:34.396 --> 00:18:35.774
+Time: 20 seconds.
+
+336
+00:18:36.394 --> 00:18:37.154
+Still unsure?
+
+337
+00:18:37.154 --> 00:18:38.733
+Rewatch the lesson on this.
+
+338
+00:18:40.503 --> 00:18:41.289
+That's case 2.
+
+339
+00:18:41.289 --> 00:18:43.143
+Check your answers against these.
+
+340
+00:18:43.763 --> 00:18:45.292
+Here is what this case trained.
+
+341
+00:18:47.462 --> 00:18:51.079
+Underlying CFO: strip one-offs, align with peers.
+
+342
+00:18:51.079 --> 00:18:54.327
+Securitisation, payables, refunds, interest.
+
+343
+00:18:54.947 --> 00:18:57.247
+Compare underlying CFO with NI.
+
+344
+00:18:57.247 --> 00:19:00.288
+At or above 1, and repeating, is quality.
+
+345
+00:19:00.908 --> 00:19:04.444
+Capitalising moves cash from CFO to capex.
+
+346
+00:19:04.444 --> 00:19:06.128
+FCF does not change.
+
+347
+00:19:06.748 --> 00:19:09.080
+Asset sales are investing, and one-off.
+
+348
+00:19:09.080 --> 00:19:10.694
+Stretched payables reverse.
+
+349
+00:19:11.314 --> 00:19:14.702
+Next: LOS 10, indicators of balance sheet quality.
