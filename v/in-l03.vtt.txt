@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.405
+Once you've spotted the choices, you adjust for them.
+
+2
+00:00:03.405 --> 00:00:06.257
+The idea is to put every company on one basis.
+
+3
+00:00:06.877 --> 00:00:08.289
+First, choose the basis.
+
+4
+00:00:08.289 --> 00:00:12.057
+Usually that's the peer group's, so you restate the odd one out.
+
+5
+00:00:12.057 --> 00:00:16.001
+Or you restate everyone to the method that best fits the economics.
+
+6
+00:00:16.621 --> 00:00:18.010
+Second, use the notes.
+
+7
+00:00:18.010 --> 00:00:21.735
+The LIFO reserve, capitalised costs, revaluation surpluses,
+
+8
+00:00:21.735 --> 00:00:25.082
+and the lease and pension notes give you the numbers.
+
+9
+00:00:25.702 --> 00:00:27.912
+And third, follow every statement.
+
+10
+00:00:27.912 --> 00:00:33.241
+An adjustment to assets also moves equity and tax, and often profit and cash flow.
+
+11
+00:00:33.241 --> 00:00:35.126
+Carry it all the way through.
+
+12
+00:00:36.496 --> 00:00:39.456
+The classic adjustment is LIFO to FIFO.
+
+13
+00:00:39.456 --> 00:00:44.388
+A US GAAP company on LIFO is compared with peers on FIFO or IFRS.
+
+14
+00:00:44.388 --> 00:00:50.155
+The LIFO reserve, in the notes, is the gap between the two inventory values.
+
+15
+00:00:50.775 --> 00:00:53.174
+Inventory goes up by the LIFO reserve.
+
+16
+00:00:53.794 --> 00:00:57.565
+Equity goes up by the reserve times one minus the tax rate.
+
+17
+00:00:57.565 --> 00:01:02.551
+And the deferred tax liability takes the rest: the reserve times the tax rate.
+
+18
+00:01:03.171 --> 00:01:06.687
+On the income statement, FIFO cost of goods sold is
+
+19
+00:01:06.687 --> 00:01:10.547
+LIFO cost of goods sold minus the change in the reserve.
+
+20
+00:01:11.167 --> 00:01:13.649
+So think of the reserve as hidden value.
+
+21
+00:01:13.649 --> 00:01:17.869
+Add it to inventory, and split it between the owners and the taxman.
+
+22
+00:01:17.869 --> 00:01:20.785
+Profit only moves by the change in the reserve.
+
+23
+00:01:22.155 --> 00:01:23.511
+Let's work one.
+
+24
+00:01:23.511 --> 00:01:25.771
+Carrick Tools is on LIFO.
+
+25
+00:01:25.771 --> 00:01:29.297
+Inventory is 800, the LIFO reserve 300,
+
+26
+00:01:29.297 --> 00:01:33.908
+up from 250 last year, and the tax rate 25 percent.
+
+27
+00:01:34.528 --> 00:01:42.593
+Current assets are 2,000, current liabilities 1,200, debt 1,500 and equity 2,500.
+
+28
+00:01:42.593 --> 00:01:47.173
+Revenue is 9,000 and cost of goods sold 6,000.
+
+29
+00:01:47.793 --> 00:01:52.936
+On FIFO, inventory is 800 plus 300: 1,100.
+
+30
+00:01:52.936 --> 00:01:57.957
+Equity rises by 300 times 0.75, to 2,725.
+
+31
+00:01:57.957 --> 00:02:06.284
+Cost of goods sold falls by the change in the reserve, 50, to 5,950.
+
+32
+00:02:06.904 --> 00:02:08.550
+Now the ratios.
+
+33
+00:02:08.550 --> 00:02:13.158
+The current ratio rises from 1.67 to 1.92.
+
+34
+00:02:13.158 --> 00:02:17.436
+Debt-to-equity falls from 0.60 to 0.55.
+
+35
+00:02:17.436 --> 00:02:23.250
+And the gross margin rises from 33.3 to 33.9 percent.
+
+36
+00:02:23.870 --> 00:02:28.770
+On FIFO, Carrick looks more liquid, less leveraged and a little more profitable.
+
+37
+00:02:28.770 --> 00:02:31.097
+Now it can be compared with its peers.
+
+38
+00:02:32.467 --> 00:02:36.056
+A second common one: capitalised development costs.
+
+39
+00:02:36.056 --> 00:02:41.123
+An IFRS company is compared with US GAAP peers, who expense development.
+
+40
+00:02:41.743 --> 00:02:45.855
+Dunley Systems has a capitalised balance of 240.
+
+41
+00:02:45.855 --> 00:02:49.710
+It capitalised 90 this year and amortised 50.
+
+42
+00:02:49.710 --> 00:02:51.509
+Reported EBIT is 700.
+
+43
+00:02:52.129 --> 00:02:56.492
+Take the capitalised balance out of assets, and out of equity after tax.
+
+44
+00:02:57.112 --> 00:03:01.183
+For EBIT, expense this year's spending and add
+
+45
+00:03:01.183 --> 00:03:05.696
+back the amortisation: 700 minus 90 plus 50 is 660.
+
+46
+00:03:06.316 --> 00:03:11.293
+And on the cash flow statement, the 90 moves from investing into operating.
+
+47
+00:03:11.293 --> 00:03:12.885
+Total cash is unchanged.
+
+48
+00:03:13.505 --> 00:03:14.509
+Check the sign.
+
+49
+00:03:14.509 --> 00:03:17.187
+When spending is more than amortisation,
+
+50
+00:03:17.187 --> 00:03:20.332
+as in a growing company, expensing lowers EBIT.
+
+51
+00:03:21.702 --> 00:03:23.437
+A few other adjustments to know.
+
+52
+00:03:24.057 --> 00:03:28.398
+An IFRS revaluation surplus: take it out of property and equity.
+
+53
+00:03:28.398 --> 00:03:31.789
+Depreciation on the revalued amount is higher too.
+
+54
+00:03:32.409 --> 00:03:35.172
+Goodwill and intangibles: take them out of
+
+55
+00:03:35.172 --> 00:03:38.461
+equity for tangible ratios, as in the last module.
+
+56
+00:03:39.081 --> 00:03:41.870
+Interest and dividends on the cash flow statement:
+
+57
+00:03:41.870 --> 00:03:43.989
+move them to where the peers put them.
+
+58
+00:03:44.609 --> 00:03:47.808
+And differences in estimates: restate depreciation at
+
+59
+00:03:47.808 --> 00:03:51.127
+the peers' useful lives, or an allowance at their rate.
+
+60
+00:03:52.497 --> 00:03:53.299
+Your turn.
+
+61
+00:03:53.299 --> 00:03:56.591
+A LIFO company has inventory of 500 and a
+
+62
+00:03:56.591 --> 00:04:00.042
+LIFO reserve of 120, up from 100 last year.
+
+63
+00:04:00.042 --> 00:04:02.210
+The tax rate is 30 percent.
+
+64
+00:04:02.210 --> 00:04:07.026
+Equity is 1,000, revenue 4,000 and cost of goods sold 3,000.
+
+65
+00:04:07.026 --> 00:04:13.288
+On FIFO, what are inventory, equity, cost of goods sold, and the gross margin?
+
+66
+00:04:29.428 --> 00:04:34.116
+Inventory is 500 plus 120: 620.
+
+67
+00:04:34.116 --> 00:04:40.619
+Equity is 1,000 plus 120 times 0.70: 1,084.
+
+68
+00:04:41.239 --> 00:04:47.295
+Cost of goods sold falls by the change in the reserve, 20, to 2,980.
+
+69
+00:04:47.915 --> 00:04:56.205
+So the gross margin rises from 25 percent to 1,020 over 4,000: 25.5 percent.
+
+70
+00:04:57.575 --> 00:04:58.115
+To recap.
+
+71
+00:04:58.115 --> 00:05:02.974
+Pick one basis, use the notes, and carry each adjustment through every statement.
+
+72
+00:05:03.594 --> 00:05:08.854
+LIFO to FIFO: inventory plus the reserve, equity plus the reserve after tax,
+
+73
+00:05:08.854 --> 00:05:12.661
+and cost of goods sold minus the change in the reserve.
+
+74
+00:05:13.281 --> 00:05:17.104
+Expensing capitalised development: assets and equity fall,
+
+75
+00:05:17.104 --> 00:05:21.586
+and EBIT loses this year's spending but gains the amortisation back.
+
+76
+00:05:22.206 --> 00:05:25.632
+Then recompute the ratios, and compare like with like.
+
+77
+00:05:25.632 --> 00:05:29.630
+Next: how a change in standards or estimates moves the numbers.

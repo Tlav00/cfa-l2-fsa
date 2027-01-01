@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.753
+Two companies can run identical businesses and still report different numbers.
+
+2
+00:00:04.753 --> 00:00:07.010
+The differences come from four places.
+
+3
+00:00:07.630 --> 00:00:11.858
+Between standards: IFRS and US GAAP treat some items differently.
+
+4
+00:00:12.478 --> 00:00:15.449
+Within a standard: the methods a company picks,
+
+5
+00:00:15.449 --> 00:00:20.063
+like FIFO or weighted average, straight-line or accelerated depreciation.
+
+6
+00:00:20.683 --> 00:00:25.238
+Estimates: useful lives, allowances, impairment tests, pension assumptions.
+
+7
+00:00:25.858 --> 00:00:28.663
+And presentation: which line an item goes on,
+
+8
+00:00:28.663 --> 00:00:31.093
+and what an adjusted figure leaves out.
+
+9
+00:00:31.713 --> 00:00:35.858
+So the analyst's job is to spot the choice, size its effect,
+
+10
+00:00:35.858 --> 00:00:39.381
+and then adjust, so the companies sit on one basis.
+
+11
+00:00:39.381 --> 00:00:40.279
+That's LOS 3.
+
+12
+00:00:41.649 --> 00:00:44.325
+Here are the differences between IFRS and
+
+13
+00:00:44.325 --> 00:00:47.133
+US GAAP that matter most for comparability.
+
+14
+00:00:47.753 --> 00:00:50.517
+Inventory: only US GAAP allows LIFO.
+
+15
+00:00:50.517 --> 00:00:55.892
+In rising prices, LIFO raises cost of goods sold and lowers inventory.
+
+16
+00:00:56.512 --> 00:01:01.668
+Development costs: IFRS capitalises them once the criteria are met.
+
+17
+00:01:01.668 --> 00:01:05.439
+US GAAP mostly expenses research and development.
+
+18
+00:01:05.439 --> 00:01:08.671
+So IFRS shows higher EBIT and more assets.
+
+19
+00:01:09.291 --> 00:01:15.322
+Property and intangibles: IFRS allows the revaluation model, US GAAP only cost.
+
+20
+00:01:15.322 --> 00:01:17.994
+Revaluing raises assets and equity.
+
+21
+00:01:18.614 --> 00:01:22.683
+Impairment: IFRS allows reversals, except for goodwill.
+
+22
+00:01:22.683 --> 00:01:25.716
+US GAAP doesn't, for assets held for use.
+
+23
+00:01:26.336 --> 00:01:30.840
+Interest paid: IFRS lets it sit in operating or financing.
+
+24
+00:01:30.840 --> 00:01:32.625
+US GAAP says operating.
+
+25
+00:01:32.625 --> 00:01:35.887
+So IFRS operating cash flow can be higher.
+
+26
+00:01:36.507 --> 00:01:42.086
+And leases: IFRS has one model for the lessee, depreciation plus interest.
+
+27
+00:01:42.086 --> 00:01:45.630
+US GAAP operating leases show one straight-line
+
+28
+00:01:45.630 --> 00:01:48.420
+lease cost, so IFRS EBITDA is higher.
+
+29
+00:01:49.040 --> 00:01:53.126
+To remember it: IFRS gives more choices, and more upside.
+
+30
+00:01:53.126 --> 00:01:56.065
+Capitalise, revalue, reverse, reclassify.
+
+31
+00:01:57.435 --> 00:02:01.761
+Picture two identical businesses with exactly the same cash.
+
+32
+00:02:01.761 --> 00:02:03.564
+Alder reports under IFRS.
+
+33
+00:02:03.564 --> 00:02:08.899
+It capitalises 50 of development costs and amortises 10 of them this year.
+
+34
+00:02:08.899 --> 00:02:11.495
+It revalues its buildings up by 200.
+
+35
+00:02:11.495 --> 00:02:14.812
+And it shows interest paid of 40 in financing.
+
+36
+00:02:15.432 --> 00:02:17.401
+Birch reports under US GAAP.
+
+37
+00:02:17.401 --> 00:02:20.215
+It expenses the 50, uses the cost model,
+
+38
+00:02:20.215 --> 00:02:23.451
+and shows the interest in operating cash flow.
+
+39
+00:02:24.072 --> 00:02:30.653
+Compared with Birch, Alder's EBIT is 40 higher: 50 capitalised, less 10 amortised.
+
+40
+00:02:30.653 --> 00:02:32.739
+Its assets are 240 higher.
+
+41
+00:02:33.359 --> 00:02:37.052
+Its operating cash flow is 90 higher, because the interest
+
+42
+00:02:37.052 --> 00:02:40.681
+and the development spending both moved out of operating.
+
+43
+00:02:40.681 --> 00:02:41.955
+And total cash flow?
+
+44
+00:02:41.955 --> 00:02:43.037
+Exactly the same.
+
+45
+00:02:44.407 --> 00:02:45.407
+Why does it matter?
+
+46
+00:02:45.407 --> 00:02:47.248
+Because the numbers feed decisions.
+
+47
+00:02:47.868 --> 00:02:50.782
+Valuation: a P/E ratio on flattered earnings
+
+48
+00:02:50.782 --> 00:02:54.160
+makes the shares look cheaper than they really are.
+
+49
+00:02:54.780 --> 00:02:57.846
+Credit: cash flow cover looks stronger when interest
+
+50
+00:02:57.846 --> 00:03:00.853
+sits in financing, so a rating can end up too high.
+
+51
+00:03:01.473 --> 00:03:04.748
+Performance: margins, return on assets and return on
+
+52
+00:03:04.748 --> 00:03:08.087
+equity on different bases can crown the wrong winner.
+
+53
+00:03:08.706 --> 00:03:11.904
+Same business, different numbers, different decisions.
+
+54
+00:03:11.904 --> 00:03:14.095
+That's why the next LOS adjusts them.
+
+55
+00:03:15.465 --> 00:03:17.044
+Not every choice is biased.
+
+56
+00:03:17.044 --> 00:03:18.798
+Three questions help you tell.
+
+57
+00:03:19.418 --> 00:03:21.243
+Is it at the edge of the range?
+
+58
+00:03:21.243 --> 00:03:25.539
+Useful lives at the top of the industry range, or reserves at the bottom.
+
+59
+00:03:26.159 --> 00:03:27.714
+Did it change when it helped?
+
+60
+00:03:27.714 --> 00:03:31.412
+A new estimate in the year a bonus, or a debt covenant, was at stake.
+
+61
+00:03:32.032 --> 00:03:33.845
+Is it different from the peers?
+
+62
+00:03:33.845 --> 00:03:36.886
+One company capitalising what all its peers expense.
+
+63
+00:03:37.506 --> 00:03:38.799
+Edge, timing, peers.
+
+64
+00:03:38.799 --> 00:03:41.257
+Any one of them is a reason to adjust.
+
+65
+00:03:42.627 --> 00:03:43.370
+Your turn.
+
+66
+00:03:43.370 --> 00:03:46.193
+An IFRS company, compared with a peer.
+
+67
+00:03:46.193 --> 00:03:48.794
+What happens to this year's profit?
+
+68
+00:03:48.794 --> 00:03:51.618
+A: it revalues its land upward by 100.
+
+69
+00:03:51.618 --> 00:03:55.259
+B: it lengthens the useful lives of its machines.
+
+70
+00:03:55.259 --> 00:03:58.157
+C: it shows interest paid in financing.
+
+71
+00:04:14.297 --> 00:04:15.897
+A: no change in profit.
+
+72
+00:04:15.897 --> 00:04:19.863
+An upward revaluation goes to other comprehensive income.
+
+73
+00:04:19.863 --> 00:04:22.856
+Assets and equity rise, but profit doesn't.
+
+74
+00:04:22.856 --> 00:04:23.969
+That's the trap.
+
+75
+00:04:24.589 --> 00:04:25.841
+B: profit is higher.
+
+76
+00:04:25.841 --> 00:04:29.535
+Depreciation falls, and nothing about the business changed.
+
+77
+00:04:30.155 --> 00:04:31.653
+C: no change in profit.
+
+78
+00:04:31.653 --> 00:04:36.408
+Only the cash flow statement moves, and operating cash flow looks higher.
+
+79
+00:04:37.778 --> 00:04:38.317
+To recap.
+
+80
+00:04:38.317 --> 00:04:40.471
+Differences come from the standards,
+
+81
+00:04:40.471 --> 00:04:43.343
+the methods, the estimates and the presentation.
+
+82
+00:04:43.963 --> 00:04:48.465
+IFRS gives more choices and more upside: capitalised development,
+
+83
+00:04:48.465 --> 00:04:52.551
+revaluation, impairment reversals, and where interest goes.
+
+84
+00:04:53.171 --> 00:04:57.877
+With the same cash, EBIT, assets and operating cash flow can all differ.
+
+85
+00:04:57.877 --> 00:04:58.988
+Total cash can't.
+
+86
+00:04:59.608 --> 00:05:03.864
+Spot bias with edge, timing and peers, then size it and adjust.
+
+87
+00:05:03.864 --> 00:05:07.714
+Next: adjusting the numbers so companies can be compared.

@@ -1,0 +1,1397 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.976
+Evaluating Quality of Financial Reports, LOS 5: exam cases.
+
+2
+00:00:05.596 --> 00:00:08.722
+The LOS: describe indicators of earnings quality.
+
+3
+00:00:09.342 --> 00:00:14.088
+In plain words: five signs: recurring earnings (strip out what will not recur,
+
+4
+00:00:14.088 --> 00:00:18.835
+but keep “one-offs” that keep coming back), the accruals in earnings (measured
+
+5
+00:00:18.835 --> 00:00:23.277
+with net operating assets), mean reversion, just beating benchmarks again
+
+6
+00:00:23.277 --> 00:00:27.658
+and again, and external signs like enforcement actions and restatements.
+
+7
+00:00:28.278 --> 00:00:32.962
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+8
+00:00:32.962 --> 00:00:37.711
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+9
+00:00:37.711 --> 00:00:42.590
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+10
+00:00:44.560 --> 00:00:45.878
+Net operating assets.
+
+11
+00:00:45.878 --> 00:00:47.949
+Take the money out of both sides.
+
+12
+00:00:48.569 --> 00:00:50.414
+Balance-sheet accruals ratio.
+
+13
+00:00:50.414 --> 00:00:52.195
+Higher ratio, lower quality.
+
+14
+00:00:52.815 --> 00:00:54.620
+Cash-flow accruals ratio.
+
+15
+00:00:54.620 --> 00:00:58.084
+CFI is usually negative, so it adds to accruals.
+
+16
+00:00:59.254 --> 00:01:03.820
+A charge that appears every year is a recurring cost, whatever it is called.
+
+17
+00:01:03.820 --> 00:01:06.823
+To remember it: Special every year is not special.
+
+18
+00:01:07.443 --> 00:01:12.687
+Beating the consensus by a penny, quarter after quarter, suggests managed earnings.
+
+19
+00:01:12.687 --> 00:01:15.972
+To remember it: One cent, every time: be suspicious.
+
+20
+00:01:16.592 --> 00:01:21.207
+Restatements and enforcement actions are external indicators of low quality.
+
+21
+00:01:21.207 --> 00:01:23.939
+To remember it: Someone else found a problem.
+
+22
+00:01:24.559 --> 00:01:28.503
+Divide by average NOA, not the ending or beginning balance.
+
+23
+00:01:28.503 --> 00:01:30.641
+To remember it: Average, always.
+
+24
+00:01:31.811 --> 00:01:33.705
+When it says “accruals ratio ...
+
+25
+00:01:33.705 --> 00:01:37.965
+closest to”: Build NOA for both years, then the change over the average.
+
+26
+00:01:38.585 --> 00:01:41.987
+When it says “recurring”: Put back any “one-off” that keeps coming back.
+
+27
+00:01:42.607 --> 00:01:44.626
+When it says “most likely indicates”:
+
+28
+00:01:44.626 --> 00:01:47.628
+A pattern of just beating targets points to management.
+
+29
+00:01:48.248 --> 00:01:52.964
+When it says “compared with a peer”: Higher accruals ratio, lower earnings quality.
+
+30
+00:01:54.134 --> 00:01:57.619
+LOS 6 and 7: why accruals fade faster than cash.
+
+31
+00:01:58.239 --> 00:02:01.977
+LOS 8: the revenue and expense flags behind accruals.
+
+32
+00:02:02.597 --> 00:02:05.807
+LOS 1: recurring vs one-off on the spectrum.
+
+33
+00:02:06.427 --> 00:02:09.500
+Integration LOS 5: normalising earnings.
+
+34
+00:02:10.670 --> 00:02:12.619
+Case 1: Harwell Instruments.
+
+35
+00:02:12.619 --> 00:02:16.589
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+36
+00:02:17.209 --> 00:02:20.176
+Read the four questions first, so you know what to hunt for.
+
+37
+00:02:20.796 --> 00:02:24.421
+Then read the case once, marking the numbers each question needs.
+
+38
+00:02:25.041 --> 00:02:26.944
+Budget 3 minutes a question.
+
+39
+00:02:26.944 --> 00:02:31.632
+A long calculation can take 4; a concept question should take 1 or 2.
+
+40
+00:02:32.252 --> 00:02:33.573
+Stuck after 4 minutes?
+
+41
+00:02:33.573 --> 00:02:35.616
+Pick your best answer and move on.
+
+42
+00:02:35.616 --> 00:02:37.958
+There is no penalty for a wrong answer.
+
+43
+00:02:39.128 --> 00:02:40.363
+Harwell Instruments.
+
+44
+00:02:40.363 --> 00:02:43.636
+Both accruals ratios, a comparison with a competitor,
+
+45
+00:02:43.636 --> 00:02:46.724
+and a restructuring charge that keeps coming back.
+
+46
+00:02:47.344 --> 00:02:48.695
+Read the whole case now.
+
+47
+00:02:48.695 --> 00:02:51.396
+Pause the video if you need longer on this page.
+
+48
+00:02:54.066 --> 00:02:55.460
+And the four questions.
+
+49
+00:02:55.460 --> 00:02:58.853
+Do them now, at exam pace: about 12 minutes for the set.
+
+50
+00:03:00.023 --> 00:03:03.629
+Here is the whole case and all four questions on one screen.
+
+51
+00:03:03.629 --> 00:03:06.334
+Pause the video now and do them at exam pace.
+
+52
+00:03:06.334 --> 00:03:10.361
+Write down your answers, and how sure you are, before you carry on.
+
+53
+00:03:14.981 --> 00:03:15.253
+Done?
+
+54
+00:03:15.253 --> 00:03:18.844
+Let's go through it together, the way you'd tackle it in the exam.
+
+55
+00:03:20.314 --> 00:03:21.980
+Let's read the case together.
+
+56
+00:03:21.980 --> 00:03:25.599
+As we go, I'll mark what matters, and which question it is for.
+
+57
+00:03:26.619 --> 00:03:29.840
+Exhibit 1: everything you need for NOA, two years.
+
+58
+00:03:30.760 --> 00:03:33.834
+Paragraph 2: the cash flows for the second ratio.
+
+59
+00:03:34.754 --> 00:03:37.500
+Paragraph 3: how often does the charge appear?
+
+60
+00:03:38.420 --> 00:03:39.466
+Paragraph 4.
+
+61
+00:03:39.466 --> 00:03:41.820
+Mark: accruals ratio of 5%.
+
+62
+00:03:41.820 --> 00:03:43.825
+That is for Question 3.
+
+63
+00:03:44.745 --> 00:03:46.402
+That is everything we need.
+
+64
+00:03:46.402 --> 00:03:47.997
+Now, question by question.
+
+65
+00:03:49.567 --> 00:03:50.752
+Question 1.
+
+66
+00:03:50.752 --> 00:03:55.495
+Harwell’s balance-sheet-based accruals ratio
+
+67
+00:03:55.495 --> 00:04:00.237
+for the latest year is closest to: A, 14.5%.
+
+68
+00:04:00.237 --> 00:04:01.208
+B, 15.6%.
+
+69
+00:04:01.208 --> 00:04:02.178
+C, 17.0%.
+
+70
+00:04:02.798 --> 00:04:04.496
+So what is it really asking?
+
+71
+00:04:04.496 --> 00:04:07.712
+NOA for both years, then the change over the average.
+
+72
+00:04:08.332 --> 00:04:09.391
+Where do we look?
+
+73
+00:04:09.391 --> 00:04:10.015
+Exhibit 1.
+
+74
+00:04:10.635 --> 00:04:12.103
+So, the numbers we need.
+
+75
+00:04:12.723 --> 00:04:17.669
+Total assets: 2,400 → 2,800, from Exhibit 1.
+
+76
+00:04:18.289 --> 00:04:22.425
+Cash: 150 → 180, from Exhibit 1.
+
+77
+00:04:23.045 --> 00:04:28.845
+Liabilities: 1,300 → 1,450, from Exhibit 1.
+
+78
+00:04:29.465 --> 00:04:33.486
+Debt: 700 → 760, from Exhibit 1.
+
+79
+00:04:34.656 --> 00:04:35.980
+The formula.
+
+80
+00:04:35.980 --> 00:04:39.511
+NOA = (TA − cash) − (TL − debt).
+
+81
+00:04:39.511 --> 00:04:42.491
+Ratio = ΔNOA ÷ average NOA.
+
+82
+00:04:42.491 --> 00:04:46.353
+And our numbers are right under it.
+
+83
+00:04:46.973 --> 00:04:47.835
+Your turn first.
+
+84
+00:04:47.835 --> 00:04:51.929
+Have a go with these numbers, then press play and we will check it together.
+
+85
+00:04:55.049 --> 00:04:56.513
+Right, here's how I'd work it.
+
+86
+00:04:57.333 --> 00:05:08.261
+First, last year: (2,400 − 150) − (1,300 − 700) = 1,650.
+
+87
+00:05:08.261 --> 00:05:17.823
+This year: (2,800 − 180) − (1,450 − 760) = 1,930.
+
+88
+00:05:18.443 --> 00:05:25.127
+Then, 280 ÷ 1,790 = 15.6%
+
+89
+00:05:26.297 --> 00:05:27.530
+Which one would you pick?
+
+90
+00:05:27.530 --> 00:05:29.159
+Let us check each option in turn.
+
+91
+00:05:30.979 --> 00:05:37.369
+A is incorrect because 14.5% divides by this year’s NOA instead of the average.
+
+92
+00:05:37.989 --> 00:05:51.542
+B is correct because NOA rose from 1,650 to 1,930, and 280 ÷ 1,790 = 15.6%.
+
+93
+00:05:52.162 --> 00:05:56.730
+C is incorrect because 17.0% divides by last year’s NOA.
+
+94
+00:05:57.350 --> 00:05:58.653
+So the answer is B.
+
+95
+00:05:59.273 --> 00:06:01.024
+Remember it: Average, always.
+
+96
+00:06:01.644 --> 00:06:03.019
+Time: 90 seconds.
+
+97
+00:06:04.789 --> 00:06:06.047
+Question 2.
+
+98
+00:06:06.047 --> 00:06:13.363
+Harwell’s cash-flow-based accruals ratio is closest to: A, 0.0%.
+
+99
+00:06:13.363 --> 00:06:14.278
+B, 6.7%.
+
+100
+00:06:14.278 --> 00:06:15.306
+C, 13.4%.
+
+101
+00:06:15.926 --> 00:06:17.910
+So what is it really asking?
+
+102
+00:06:17.910 --> 00:06:22.303
+NI minus operating and investing cash flows, over average NOA.
+
+103
+00:06:22.923 --> 00:06:23.963
+Where do we look?
+
+104
+00:06:23.963 --> 00:06:24.696
+Paragraph 2.
+
+105
+00:06:25.316 --> 00:06:26.785
+So, the numbers we need.
+
+106
+00:06:27.405 --> 00:06:31.031
+NI: $310m, from paragraph 2.
+
+107
+00:06:31.651 --> 00:06:35.495
+CFO: $190m, from paragraph 2.
+
+108
+00:06:36.115 --> 00:06:40.489
+CFI: −$120m, from paragraph 2.
+
+109
+00:06:41.109 --> 00:06:45.418
+Average NOA: 1,790, from question 1.
+
+110
+00:06:46.588 --> 00:06:47.745
+The formula.
+
+111
+00:06:47.745 --> 00:06:51.699
+Ratio = [NI − (CFO + CFI)] ÷ average NOA.
+
+112
+00:06:51.699 --> 00:06:55.074
+And our numbers are right under it.
+
+113
+00:06:55.694 --> 00:06:56.556
+Your turn first.
+
+114
+00:06:56.556 --> 00:07:00.651
+Have a go with these numbers, then press play and we will check it together.
+
+115
+00:07:03.771 --> 00:07:05.234
+Right, here's how I'd work it.
+
+116
+00:07:06.054 --> 00:07:13.734
+First, 310 − 190 − (−120) = 240.
+
+117
+00:07:14.354 --> 00:07:21.226
+Then, 240 ÷ 1,790 = 13.4%
+
+118
+00:07:22.396 --> 00:07:23.629
+Which one would you pick?
+
+119
+00:07:23.629 --> 00:07:25.258
+Let us check each option in turn.
+
+120
+00:07:27.078 --> 00:07:29.983
+A is incorrect because 0.0% adds the negative
+
+121
+00:07:29.983 --> 00:07:32.954
+investing cash flow instead of subtracting it.
+
+122
+00:07:33.574 --> 00:07:38.554
+B is incorrect because 6.7% leaves out the investing cash flow.
+
+123
+00:07:39.174 --> 00:07:53.276
+C is correct because 310 − 190 + 120 = 240, and 240 ÷ 1,790 = 13.4%.
+
+124
+00:07:53.896 --> 00:07:55.166
+So the answer is C.
+
+125
+00:07:55.786 --> 00:07:58.582
+Remember it: CFI is negative, so it adds.
+
+126
+00:07:59.202 --> 00:08:00.644
+Time: 60 seconds.
+
+127
+00:08:02.414 --> 00:08:03.108
+Question 3.
+
+128
+00:08:03.108 --> 00:08:07.653
+Compared with its competitor, Harwell’s earnings quality is most likely:
+
+129
+00:08:07.653 --> 00:08:10.936
+A, lower, because more of its earnings are accruals.
+
+130
+00:08:10.936 --> 00:08:14.660
+B, higher, because its operating assets are growing faster.
+
+131
+00:08:14.660 --> 00:08:19.331
+C, the same, because accruals ratios cannot be compared between companies.
+
+132
+00:08:19.951 --> 00:08:21.947
+So what is it really asking?
+
+133
+00:08:21.947 --> 00:08:24.086
+Higher or lower ratio than 5%?
+
+134
+00:08:24.706 --> 00:08:25.764
+Where do we look?
+
+135
+00:08:25.764 --> 00:08:26.511
+Paragraph 4.
+
+136
+00:08:27.131 --> 00:08:28.600
+So, the numbers we need.
+
+137
+00:08:29.220 --> 00:08:31.744
+Peer: 5%, from paragraph 4.
+
+138
+00:08:32.364 --> 00:08:35.602
+Harwell: 15.6%, from question 1.
+
+139
+00:08:36.772 --> 00:08:37.329
+The rule.
+
+140
+00:08:37.329 --> 00:08:39.617
+Higher accruals ratio, lower quality.
+
+141
+00:08:39.617 --> 00:08:41.781
+And our numbers are right under it.
+
+142
+00:08:42.401 --> 00:08:43.263
+Your turn first.
+
+143
+00:08:43.263 --> 00:08:47.358
+Have a go with these numbers, then press play and we will check it together.
+
+144
+00:08:50.478 --> 00:08:51.941
+Right, here's how I'd work it.
+
+145
+00:08:52.761 --> 00:08:58.109
+First, harwell’s 15.6% is three times the competitor’s 5%.
+
+146
+00:08:58.729 --> 00:09:02.459
+Then, more of its profit is accruals, not cash: lower quality.
+
+147
+00:09:03.629 --> 00:09:04.863
+Which one would you pick?
+
+148
+00:09:04.863 --> 00:09:06.491
+Let us check each option in turn.
+
+149
+00:09:08.311 --> 00:09:11.959
+A is correct because a higher accruals ratio means more of the
+
+150
+00:09:11.959 --> 00:09:15.665
+profit came from accruals, which are less persistent than cash.
+
+151
+00:09:16.285 --> 00:09:20.111
+B is incorrect because growing operating assets is exactly
+
+152
+00:09:20.111 --> 00:09:23.738
+what a high accruals ratio measures; it lowers quality.
+
+153
+00:09:24.358 --> 00:09:29.523
+C is incorrect because comparing accruals ratios with peers is how they are used.
+
+154
+00:09:30.143 --> 00:09:31.402
+So the answer is A.
+
+155
+00:09:32.022 --> 00:09:34.508
+Remember it: Higher ratio, lower quality.
+
+156
+00:09:35.128 --> 00:09:36.506
+Time: 20 seconds.
+
+157
+00:09:38.276 --> 00:09:39.433
+Question 4.
+
+158
+00:09:39.433 --> 00:09:44.377
+Treating the restructuring charge as recurring,
+
+159
+00:09:44.377 --> 00:09:51.531
+Harwell’s recurring operating income is closest to: A, $385 million.
+
+160
+00:09:51.531 --> 00:09:53.214
+B, $420 million.
+
+161
+00:09:53.214 --> 00:09:54.897
+C, $455 million.
+
+162
+00:09:55.517 --> 00:09:57.108
+So what is it really asking?
+
+163
+00:09:57.108 --> 00:09:59.722
+Is a charge that appears every year a one-off?
+
+164
+00:10:00.342 --> 00:10:01.416
+Where do we look?
+
+165
+00:10:01.416 --> 00:10:02.174
+Paragraph 3.
+
+166
+00:10:02.794 --> 00:10:04.263
+So, the numbers we need.
+
+167
+00:10:04.883 --> 00:10:09.478
+Before restructuring: $420m, from paragraph 3.
+
+168
+00:10:10.098 --> 00:10:14.077
+Charge: $35m every year, from paragraph 3.
+
+169
+00:10:15.247 --> 00:10:15.733
+The rule.
+
+170
+00:10:15.733 --> 00:10:17.407
+Recurring “one-offs” are costs.
+
+171
+00:10:17.407 --> 00:10:19.298
+And our numbers are right under it.
+
+172
+00:10:19.918 --> 00:10:20.780
+Your turn first.
+
+173
+00:10:20.780 --> 00:10:24.874
+Have a go with these numbers, then press play and we will check it together.
+
+174
+00:10:27.994 --> 00:10:29.458
+Right, here's how I'd work it.
+
+175
+00:10:30.278 --> 00:10:34.559
+First, A charge every year for five years is part of running the business.
+
+176
+00:10:35.179 --> 00:10:41.070
+Then, 420 − 35 = $385 million.
+
+177
+00:10:42.240 --> 00:10:43.473
+Which one would you pick?
+
+178
+00:10:43.473 --> 00:10:45.102
+Let us check each option in turn.
+
+179
+00:10:46.922 --> 00:10:52.316
+A is correct because a restructuring charge that appears
+
+180
+00:10:52.316 --> 00:10:57.131
+every year is a recurring cost, so 420 − 35 = 385.
+
+181
+00:10:57.751 --> 00:11:03.870
+B is incorrect because $420 million leaves out a cost that recurs every year.
+
+182
+00:11:04.490 --> 00:11:11.258
+C is incorrect because $455 million adds the charge back instead of taking it off.
+
+183
+00:11:11.878 --> 00:11:13.137
+So the answer is A.
+
+184
+00:11:13.757 --> 00:11:16.342
+Remember it: Special every year is not special.
+
+185
+00:11:16.962 --> 00:11:18.340
+Time: 20 seconds.
+
+186
+00:11:20.110 --> 00:11:20.897
+That's case 1.
+
+187
+00:11:20.897 --> 00:11:22.750
+Check your answers against these.
+
+188
+00:11:23.370 --> 00:11:24.900
+Here is what this case trained.
+
+189
+00:11:27.070 --> 00:11:28.767
+Case 2: Stainton Retail.
+
+190
+00:11:28.767 --> 00:11:32.799
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+191
+00:11:33.419 --> 00:11:37.232
+Same routine: questions first, then the case, 3 minutes a question.
+
+192
+00:11:38.402 --> 00:11:39.459
+Stainton Retail.
+
+193
+00:11:39.459 --> 00:11:42.762
+A pattern of one-cent beats, a restatement after a
+
+194
+00:11:42.762 --> 00:11:46.725
+regulator’s enquiry, an adjusted EBITDA, and two statements.
+
+195
+00:11:47.345 --> 00:11:48.696
+Read the whole case now.
+
+196
+00:11:48.696 --> 00:11:51.397
+Pause the video if you need longer on this page.
+
+197
+00:11:54.067 --> 00:11:55.467
+And the four questions.
+
+198
+00:11:55.467 --> 00:11:58.874
+Do them now, at exam pace: about 10 minutes for the set.
+
+199
+00:12:00.044 --> 00:12:03.651
+Here is the whole case and all four questions on one screen.
+
+200
+00:12:03.651 --> 00:12:06.355
+Pause the video now and do them at exam pace.
+
+201
+00:12:06.355 --> 00:12:10.382
+Write down your answers, and how sure you are, before you carry on.
+
+202
+00:12:15.002 --> 00:12:15.274
+Done?
+
+203
+00:12:15.274 --> 00:12:18.866
+Let's go through it together, the way you'd tackle it in the exam.
+
+204
+00:12:20.336 --> 00:12:22.001
+Let's read the case together.
+
+205
+00:12:22.001 --> 00:12:25.620
+As we go, I'll mark what matters, and which question it is for.
+
+206
+00:12:26.640 --> 00:12:29.478
+Paragraph 2: a pattern against the consensus.
+
+207
+00:12:30.398 --> 00:12:32.508
+Paragraph 3: who found the problem?
+
+208
+00:12:33.428 --> 00:12:35.930
+Paragraph 4: are the costs really one-off?
+
+209
+00:12:36.850 --> 00:12:37.674
+Paragraph 5.
+
+210
+00:12:37.674 --> 00:12:42.893
+Mark: sign of high earnings quality; and part of Stainton’s recurring costs.
+
+211
+00:12:42.893 --> 00:12:44.472
+That is for Question 8.
+
+212
+00:12:45.392 --> 00:12:47.048
+That is everything we need.
+
+213
+00:12:47.048 --> 00:12:48.643
+Now, question by question.
+
+214
+00:12:50.213 --> 00:12:50.987
+Question 5.
+
+215
+00:12:50.987 --> 00:12:54.083
+Stainton’s record against the consensus most
+
+216
+00:12:54.083 --> 00:12:57.249
+likely indicates: A, conservative accounting.
+
+217
+00:12:57.249 --> 00:13:00.064
+B, earnings managed to meet a benchmark.
+
+218
+00:13:00.064 --> 00:13:04.426
+C, high earnings quality, because its results are predictable.
+
+219
+00:13:05.046 --> 00:13:06.786
+So what is it really asking?
+
+220
+00:13:06.786 --> 00:13:10.638
+How likely is a one-cent beat, ten times in twelve, by chance?
+
+221
+00:13:11.258 --> 00:13:12.297
+Where do we look?
+
+222
+00:13:12.297 --> 00:13:13.031
+Paragraph 2.
+
+223
+00:13:13.651 --> 00:13:15.120
+So, the numbers we need.
+
+224
+00:13:15.740 --> 00:13:19.194
+Beats: one cent, 10 of 12 quarters, from paragraph 2.
+
+225
+00:13:20.364 --> 00:13:20.894
+The rule.
+
+226
+00:13:20.894 --> 00:13:22.954
+Just beating benchmarks: a warning.
+
+227
+00:13:22.954 --> 00:13:25.014
+And our numbers are right under it.
+
+228
+00:13:25.634 --> 00:13:26.496
+Your turn first.
+
+229
+00:13:26.496 --> 00:13:30.590
+Have a go with these numbers, then press play and we will check it together.
+
+230
+00:13:33.710 --> 00:13:35.174
+Right, here's how I'd work it.
+
+231
+00:13:35.994 --> 00:13:37.914
+First, real results are noisy;
+
+232
+00:13:37.914 --> 00:13:41.562
+landing a cent above the forecast again and again is not.
+
+233
+00:13:42.182 --> 00:13:45.251
+Then, it suggests earnings managed to meet a benchmark.
+
+234
+00:13:46.421 --> 00:13:47.655
+Which one would you pick?
+
+235
+00:13:47.655 --> 00:13:49.283
+Let us check each option in turn.
+
+236
+00:13:51.103 --> 00:13:53.916
+A is incorrect because just beating the target is
+
+237
+00:13:53.916 --> 00:13:56.729
+about hitting a number, not understating results.
+
+238
+00:13:57.349 --> 00:14:00.765
+B is correct because repeatedly beating the consensus by
+
+239
+00:14:00.765 --> 00:14:04.303
+a cent is an indicator of earnings managed to a benchmark.
+
+240
+00:14:04.923 --> 00:14:08.255
+C is incorrect because smoothness that always lands
+
+241
+00:14:08.255 --> 00:14:11.456
+just above target is a warning sign, not quality.
+
+242
+00:14:12.076 --> 00:14:13.380
+So the answer is B.
+
+243
+00:14:14.000 --> 00:14:17.008
+Remember it: One cent, every time: be suspicious.
+
+244
+00:14:17.628 --> 00:14:19.006
+Time: 20 seconds.
+
+245
+00:14:20.776 --> 00:14:21.952
+Question 6.
+
+246
+00:14:21.952 --> 00:14:27.515
+Stainton’s adjusted EBITDA, with store opening costs
+
+247
+00:14:27.515 --> 00:14:33.184
+treated as recurring, is closest to: A, $645 million.
+
+248
+00:14:33.184 --> 00:14:34.896
+B, $600 million.
+
+249
+00:14:34.896 --> 00:14:36.608
+C, $555 million.
+
+250
+00:14:37.228 --> 00:14:38.742
+So what is it really asking?
+
+251
+00:14:38.742 --> 00:14:41.445
+Should a cost that happens every year be excluded?
+
+252
+00:14:42.065 --> 00:14:43.123
+Where do we look?
+
+253
+00:14:43.123 --> 00:14:43.870
+Paragraph 4.
+
+254
+00:14:44.490 --> 00:14:45.958
+So, the numbers we need.
+
+255
+00:14:46.578 --> 00:14:50.561
+Adjusted EBITDA: $600m, from paragraph 4.
+
+256
+00:14:51.181 --> 00:14:55.696
+Opening costs: $45m, every year, from paragraph 4.
+
+257
+00:14:56.866 --> 00:14:57.382
+The rule.
+
+258
+00:14:57.382 --> 00:14:58.931
+Recurring costs go back in.
+
+259
+00:14:58.931 --> 00:15:00.939
+And our numbers are right under it.
+
+260
+00:15:01.559 --> 00:15:02.421
+Your turn first.
+
+261
+00:15:02.421 --> 00:15:06.516
+Have a go with these numbers, then press play and we will check it together.
+
+262
+00:15:09.636 --> 00:15:11.099
+Right, here's how I'd work it.
+
+263
+00:15:11.919 --> 00:15:16.144
+First, opening stores is part of Stainton’s business model, every year.
+
+264
+00:15:16.764 --> 00:15:22.014
+Then, 600 − 45 = $555 million.
+
+265
+00:15:23.184 --> 00:15:24.418
+Which one would you pick?
+
+266
+00:15:24.418 --> 00:15:26.047
+Let us check each option in turn.
+
+267
+00:15:27.867 --> 00:15:33.895
+A is incorrect because $645 million adds the costs back a second time.
+
+268
+00:15:34.515 --> 00:15:40.243
+B is incorrect because $600 million leaves out a cost Stainton incurs every year.
+
+269
+00:15:40.863 --> 00:15:44.990
+C is correct because store openings recur,
+
+270
+00:15:44.990 --> 00:15:50.690
+so their cost belongs in recurring EBITDA: 600 − 45 = 555.
+
+271
+00:15:51.310 --> 00:15:52.580
+So the answer is C.
+
+272
+00:15:53.200 --> 00:15:55.785
+Remember it: Special every year is not special.
+
+273
+00:15:56.405 --> 00:15:57.783
+Time: 20 seconds.
+
+274
+00:15:59.553 --> 00:16:00.319
+Question 7.
+
+275
+00:16:00.319 --> 00:16:03.104
+The restatement is best described as: A,
+
+276
+00:16:03.104 --> 00:16:06.308
+an external indicator of low earnings quality.
+
+277
+00:16:06.308 --> 00:16:10.625
+B, evidence of high quality, because the errors are now fixed.
+
+278
+00:16:10.625 --> 00:16:13.828
+C, irrelevant, because it concerns past years.
+
+279
+00:16:14.448 --> 00:16:16.114
+So what is it really asking?
+
+280
+00:16:16.114 --> 00:16:19.743
+What does a restatement after a regulator’s enquiry tell you?
+
+281
+00:16:20.363 --> 00:16:21.437
+Where do we look?
+
+282
+00:16:21.437 --> 00:16:22.195
+Paragraph 3.
+
+283
+00:16:22.815 --> 00:16:24.420
+So, what we need from the case.
+
+284
+00:16:25.040 --> 00:16:28.794
+Restatement: after a regulator’s enquiry, from paragraph 3.
+
+285
+00:16:29.964 --> 00:16:30.526
+The rule.
+
+286
+00:16:30.526 --> 00:16:33.151
+External signs: enforcement, restatements.
+
+287
+00:16:33.151 --> 00:16:35.338
+And our numbers are right under it.
+
+288
+00:16:35.958 --> 00:16:36.820
+Your turn first.
+
+289
+00:16:36.820 --> 00:16:40.915
+Have a go with these numbers, then press play and we will check it together.
+
+290
+00:16:44.035 --> 00:16:45.499
+Right, here's how I'd work it.
+
+291
+00:16:46.319 --> 00:16:50.329
+First, the rebates were booked too early, and a regulator had to step in.
+
+292
+00:16:50.949 --> 00:16:54.052
+That is an external indicator of low earnings quality.
+
+293
+00:16:55.222 --> 00:16:56.455
+Which one would you pick?
+
+294
+00:16:56.455 --> 00:16:58.084
+Let us check each option in turn.
+
+295
+00:16:59.904 --> 00:17:03.490
+A is correct because a restatement prompted by a regulator
+
+296
+00:17:03.490 --> 00:17:07.448
+shows past earnings were wrong, an external sign of low quality.
+
+297
+00:17:08.068 --> 00:17:11.598
+B is incorrect because fixing errors after a regulator’s
+
+298
+00:17:11.598 --> 00:17:15.569
+enquiry does not show quality; it shows the reports were wrong.
+
+299
+00:17:16.189 --> 00:17:19.016
+C is incorrect because past misstatements say
+
+300
+00:17:19.016 --> 00:17:21.969
+a lot about the reliability of current reports.
+
+301
+00:17:22.589 --> 00:17:23.848
+So the answer is A.
+
+302
+00:17:24.468 --> 00:17:26.644
+Remember it: Someone else found a problem.
+
+303
+00:17:27.264 --> 00:17:28.642
+Time: 20 seconds.
+
+304
+00:17:30.412 --> 00:17:31.213
+Question 8.
+
+305
+00:17:31.213 --> 00:17:33.907
+Which of Rao’s statements is correct?
+
+306
+00:17:33.907 --> 00:17:35.363
+A, Statement 1 only.
+
+307
+00:17:35.363 --> 00:17:36.820
+B, Statement 2 only.
+
+308
+00:17:36.820 --> 00:17:38.203
+C, Both statements.
+
+309
+00:17:38.823 --> 00:17:40.525
+So what is it really asking?
+
+310
+00:17:40.525 --> 00:17:42.470
+Does a restatement show quality?
+
+311
+00:17:42.470 --> 00:17:43.928
+Do store openings recur?
+
+312
+00:17:44.548 --> 00:17:45.658
+Where do we look?
+
+313
+00:17:45.658 --> 00:17:46.441
+Paragraph 5.
+
+314
+00:17:47.061 --> 00:17:48.666
+So, what we need from the case.
+
+315
+00:17:49.286 --> 00:17:52.742
+Statements: restatement; opening costs, from paragraph 5.
+
+316
+00:17:53.912 --> 00:17:54.685
+The formula.
+
+317
+00:17:54.685 --> 00:17:57.968
+Restatement = low quality; recurring costs stay in.
+
+318
+00:17:57.968 --> 00:18:00.222
+And our numbers are right under it.
+
+319
+00:18:00.842 --> 00:18:01.704
+Your turn first.
+
+320
+00:18:01.704 --> 00:18:05.799
+Have a go with these numbers, then press play and we will check it together.
+
+321
+00:18:08.919 --> 00:18:10.382
+Right, here's how I'd work it.
+
+322
+00:18:11.202 --> 00:18:15.143
+First, Statement 1: a restatement is a sign of low quality.
+
+323
+00:18:15.143 --> 00:18:15.811
+Incorrect.
+
+324
+00:18:16.431 --> 00:18:19.145
+Then, Statement 2: stores open every year.
+
+325
+00:18:19.145 --> 00:18:19.662
+Correct.
+
+326
+00:18:20.832 --> 00:18:22.066
+Which one would you pick?
+
+327
+00:18:22.066 --> 00:18:23.694
+Let us check each option in turn.
+
+328
+00:18:25.514 --> 00:18:28.222
+A is incorrect because Statement 1 is wrong:
+
+329
+00:18:28.222 --> 00:18:30.991
+a restatement is an indicator of low quality.
+
+330
+00:18:31.611 --> 00:18:35.010
+B is correct because a restatement signals low quality,
+
+331
+00:18:35.010 --> 00:18:37.668
+while store opening costs recur every year.
+
+332
+00:18:38.288 --> 00:18:40.803
+C is incorrect because Statement 1 is wrong.
+
+333
+00:18:41.423 --> 00:18:42.727
+So the answer is B.
+
+334
+00:18:43.347 --> 00:18:45.523
+Remember it: Someone else found a problem.
+
+335
+00:18:46.143 --> 00:18:47.502
+Time: 30 seconds.
+
+336
+00:18:48.122 --> 00:18:48.882
+Still unsure?
+
+337
+00:18:48.882 --> 00:18:50.460
+Rewatch the lesson on this.
+
+338
+00:18:52.230 --> 00:18:53.017
+That's case 2.
+
+339
+00:18:53.017 --> 00:18:54.871
+Check your answers against these.
+
+340
+00:18:55.491 --> 00:18:57.020
+Here is what this case trained.
+
+341
+00:18:59.190 --> 00:19:03.424
+NOA = (TA − cash) − (TL − debt).
+
+342
+00:19:03.424 --> 00:19:08.848
+Balance-sheet ratio = ΔNOA ÷ average NOA.
+
+343
+00:19:09.468 --> 00:19:14.853
+Cash-flow ratio = [NI − (CFO + CFI)] ÷ average NOA.
+
+344
+00:19:14.853 --> 00:19:17.810
+Higher ratio, lower quality.
+
+345
+00:19:18.430 --> 00:19:20.269
+Charges that recur are costs.
+
+346
+00:19:20.269 --> 00:19:23.949
+So are store openings in a chain that always opens stores.
+
+347
+00:19:24.569 --> 00:19:27.092
+Penny beats and restatements are warnings.
+
+348
+00:19:27.092 --> 00:19:30.035
+External signs mean someone else found a problem.
+
+349
+00:19:30.655 --> 00:19:33.114
+Next: LOS 6, sustainable earnings.

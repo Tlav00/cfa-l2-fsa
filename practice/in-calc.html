@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integration of Financial Statement Analysis Techniques calculation drill</title>
+<meta name="claude:search" content="CFA Level II FSA Integration of Financial Statement Analysis Techniques calculation drill: five-way DuPont, ROE without associates, LIFO to FIFO, useful-life adjustments, capitalised development and interest, leases brought on balance sheet, changes in useful life, normalised EPS and P/E, adjusted leverage and CFO to debt. New numbers every time, BA II Plus keys shown.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap"><style id="site-white">:root,:root[data-theme]{color-scheme:light!important;--head:#ffffff;--panel:#f5f6f8;--teal:#1f4e8c}.top{background:#fff!important;border-bottom:1px solid #dcdfe3}.top,.top *{color:#1b1b1b!important}*{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif!important}</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Financial Statement Analysis: Integration of Financial Statement Analysis Techniques</p><h1>Integration calculation drill</h1>
+<p class="lede">Nine kinds of calculation from this module, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="dupont">Five-way DuPont</button><button type="button" class="chip" data-t="assoc">ROE without the associates</button><button type="button" class="chip" data-t="lifo">LIFO to FIFO</button><button type="button" class="chip" data-t="life">Useful-life adjustment</button><button type="button" class="chip" data-t="capdev">Capitalised development and interest</button><button type="button" class="chip" data-t="lease">A lease brought on balance sheet</button><button type="button" class="chip" data-t="estchg">A change in useful life</button><button type="button" class="chip" data-t="norm">Normalised EPS and P/E</button><button type="button" class="chip" data-t="adjlev">Adjusted leverage and CFO to debt</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 12.5 or 12.5% both work. Ratios in %, where asked, are typed as percentages.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'in-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '−');
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+const G = {
+  dupont() {
+    const REV = R(2000, 12000, 100), EB = +(REV * R(0.06, 0.2, 0.005)).toFixed(0), INT = +(EB * R(0.05, 0.3, 0.01)).toFixed(0), PBT = EB - INT, NI = +(PBT * R(0.65, 0.85, 0.01)).toFixed(0);
+    const A = +(REV * R(0.6, 1.6, 0.05)).toFixed(0), E = +(A * R(0.3, 0.6, 0.01)).toFixed(0);
+    const p = [NI / PBT, PBT / EB, EB / REV, REV / A, A / E], roe = NI / E * 100;
+    return { los: 1, q: `Net income <b>${f(NI, 0)}</b>, pre-tax income <b>${f(PBT, 0)}</b>, EBIT <b>${f(EB, 0)}</b>, revenue <b>${f(REV, 0)}</b>, average assets <b>${f(A, 0)}</b>, average equity <b>${f(E, 0)}</b>. What are the interest burden and the ROE (in %)?`,
+      a: [{ lab: 'Interest burden', v: p[1], tol: 0.006 }, { lab: 'ROE (%)', v: roe, tol: 0.06 }],
+      steps: [`Tax burden ${f(p[0], 3)} · interest burden ${f(PBT, 0)} ÷ ${f(EB, 0)} = <b>${f(p[1], 3)}</b> · EBIT margin ${f(p[2], 3)} · turnover ${f(p[3], 3)} · leverage ${f(p[4], 3)}.`,
+        `Multiply: they cancel to ${f(NI, 0)} ÷ ${f(E, 0)} = <b>${f(roe, 2)}%</b>.`],
+      keys: `${PBT} [÷] ${EB} [=]; then ${NI} [÷] ${E} [=] [×] 100 [=]`,
+      trap: 'Each ratio\u2019s bottom is the next one\u2019s top: NI/PBT, PBT/EBIT, EBIT/revenue, revenue/assets, assets/equity.' };
+  },
+  assoc() {
+    const NI = R(300, 1200, 10), S = +(NI * R(0.05, 0.2, 0.01)).toFixed(0), E = +(NI * R(4, 9, 0.1)).toFixed(0), INV = +(S * R(5, 10, 0.5)).toFixed(0);
+    const rep = NI / E * 100, core = (NI - S) / E * 100;
+    return { los: 1, q: `Net income is <b>${f(NI, 0)}</b>, including <b>${f(S, 0)}</b> of the company's share of its associates' profit (an after-tax figure). Assets include <b>${f(INV, 0)}</b> invested in the associates. Average equity is <b>${f(E, 0)}</b>. What are the reported ROE and the ROE of the core business (both in %)?`,
+      a: [{ lab: 'Reported ROE (%)', v: rep, tol: 0.06 }, { lab: 'Core ROE (%)', v: core, tol: 0.06 }],
+      steps: [`Reported: ${f(NI, 0)} ÷ ${f(E, 0)} = <b>${f(rep, 2)}%</b>.`, `Core: take the associates out of net income (and the investment out of assets): (${f(NI, 0)} − ${f(S, 0)}) ÷ ${f(E, 0)} = <b>${f(core, 2)}%</b>.`],
+      keys: `${NI} [−] ${S} [=] [÷] ${E} [=] [×] 100 [=]`,
+      trap: 'The share of associates\u2019 profit is already after tax: do not tax it again.' };
+  },
+  lifo() {
+    const COGS = R(2000, 9000, 50), R0 = R(50, 300, 5), d = R(-40, 60, 5), R1 = Math.max(10, R0 + d), T = pick([20, 25, 30]), E = R(1500, 6000, 50);
+    const cf = COGS - (R1 - R0), ef = E + R1 * (1 - T / 100);
+    return { los: 3, q: `A US GAAP company on LIFO reports COGS of <b>${f(COGS, 0)}</b> and equity of <b>${f(E, 0)}</b>. Its LIFO reserve went from <b>${f(R0, 0)}</b> to <b>${f(R1, 0)}</b>. The tax rate is <b>${T}%</b>. What are COGS and equity on a FIFO basis?`,
+      a: [{ lab: 'FIFO COGS', v: cf, tol: 0.5 }, { lab: 'FIFO equity', v: ef, tol: 0.5 }],
+      steps: [`FIFO COGS = LIFO COGS − change in reserve = ${f(COGS, 0)} − (${f(R1, 0)} − ${f(R0, 0)}) = <b>${f(cf, 0)}</b>.`, `FIFO equity = ${f(E, 0)} + ${f(R1, 0)} × (1 − ${T / 100}) = <b>${f(ef, 0)}</b>.`],
+      keys: `${R1} [−] ${R0} [=] [+/−] [+] ${COGS} [=]; then ${R1} [×] ${1 - T / 100} [+] ${E} [=]`,
+      trap: 'COGS moves by the change in the reserve; equity gets the ending reserve after tax.' };
+  },
+  life() {
+    const GP = R(1000, 6000, 100), l1 = pick([12, 14, 15, 16, 20]), l0 = pick([8, 10, 12].filter(x => x < l1)), REV = +(GP * R(1.5, 4, 0.1)).toFixed(0), EB = +(REV * R(0.08, 0.18, 0.005)).toFixed(0);
+    const adj = GP / l0 - GP / l1, eb = EB - adj;
+    return { los: 3, q: `A company depreciates machines costing <b>${f(GP, 0)}</b> over <b>${l1}</b> years, straight line, no residual value. Its peers use <b>${l0}</b> years. It reports EBIT of <b>${f(EB, 0)}</b> on revenue of <b>${f(REV, 0)}</b>. On the peers' basis, what are EBIT and the EBIT margin (in %)?`,
+      a: [{ lab: 'Adjusted EBIT', v: eb, tol: 0.6 }, { lab: 'EBIT margin (%)', v: eb / REV * 100, tol: 0.06 }],
+      steps: [`Depreciation at ${l0} years: ${f(GP / l0, 2)}; at ${l1} years: ${f(GP / l1, 2)}. Difference ${f(adj, 2)}.`, `EBIT = ${f(EB, 0)} − ${f(adj, 2)} = <b>${f(eb, 2)}</b>; margin = <b>${f(eb / REV * 100, 2)}%</b>.`],
+      keys: `${GP} [÷] ${l0} [−] ${GP} [÷] ${l1} [=] [+/−] [+] ${EB} [=] [÷] ${REV} [=] [×] 100 [=]`,
+      trap: 'EBIT is pre-tax: subtract the whole difference in depreciation, not the after-tax amount.' };
+  },
+  capdev() {
+    const cap = R(20, 150, 5), am = +(cap * R(0.1, 0.3, 0.05)).toFixed(0), intr = R(10, 80, 5);
+    return { los: 2, q: `An IFRS company capitalises <b>${f(cap, 0)}</b> of development costs this year and amortises <b>${f(am, 0)}</b> of them; it also shows interest paid of <b>${f(intr, 0)}</b> in financing. A US GAAP peer expenses development and shows interest in operating. How much higher are the IFRS company's EBIT and CFO?`,
+      a: [{ lab: 'EBIT higher by', v: cap - am, tol: 0.5 }, { lab: 'CFO higher by', v: cap + intr, tol: 0.5 }],
+      steps: [`EBIT: ${f(cap, 0)} capitalised − ${f(am, 0)} amortised = <b>${f(cap - am, 0)}</b>.`, `CFO: the ${f(cap, 0)} sits in investing and the ${f(intr, 0)} in financing, so CFO is <b>${f(cap + intr, 0)}</b> higher. Total cash is the same.`],
+      keys: `${cap} [−] ${am} [=]; then ${cap} [+] ${intr} [=]`,
+      trap: 'EBIT moves by capitalised less amortised; CFO moves by the whole amount capitalised.' };
+  },
+  lease() {
+    const pmt = R(40, 300, 5), n = pick([3, 4, 5, 6, 8, 10]), r = R(3, 9, 0.5), pv = pmt * (1 - Math.pow(1 + r / 100, -n)) / (r / 100), dep = pv / n, i = pv * r / 100;
+    return { los: 4, q: `A company brings an operating lease onto its balance sheet: <b>${f(pmt, 0)}</b> at the end of each of the next <b>${n}</b> years, at <b>${f(r, 1)}%</b>. The right-of-use asset is depreciated straight line over ${n} years. In year 1, what are the lease liability at the start, the change in EBIT and the change in pre-tax profit?`,
+      a: [{ lab: 'Liability', v: pv, tol: 0.06 }, { lab: 'Change in EBIT', v: pmt - dep, tol: 0.06 }, { lab: 'Change in pre-tax profit', v: pmt - dep - i, tol: 0.06 }],
+      steps: [`PV = ${f(pmt, 0)} × [1 − ${f(1 + r / 100, 3)}<sup>−${n}</sup>] ÷ ${f(r / 100, 3)} = <b>${f(pv, 2)}</b>.`,
+        `EBIT: + ${f(pmt, 0)} lease expense gone − ${f(dep, 2)} depreciation = <b>${f(pmt - dep, 2)}</b>.`, `Pre-tax: also − ${f(i, 2)} interest = <b>${f(pmt - dep - i, 2)}</b>.`],
+      keys: `${n} [N] ${f(r, 1)} [I/Y] ${pmt} [PMT] 0 [FV] [CPT] [PV] → −${f(pv, 2)}`,
+      trap: 'EBITDA rises by the whole payment; EBIT by payment − depreciation; pre-tax profit falls early in the lease.' };
+  },
+  estchg() {
+    const L0 = pick([10, 12, 15, 16, 20]), used = pick([2, 3, 4, 5, 6].filter(x => x < L0)), cost = R(500, 5000, 100), L1 = L0 + pick([-3, -2, 2, 3, 4, 5]), ca = cost * (L0 - used) / L0, rem = L1 - used, nd = ca / rem;
+    return { los: 4, q: `An asset cost <b>${f(cost, 0)}</b> and is depreciated straight line over <b>${L0}</b> years, no residual value. After <b>${used}</b> years the company decides its total life is <b>${L1}</b> years. What are the carrying amount at the change and the new annual depreciation?`,
+      a: [{ lab: 'Carrying amount', v: ca, tol: 0.6 }, { lab: 'New depreciation', v: nd, tol: 0.06 }],
+      steps: [`Carrying amount = ${f(cost, 0)} × (${L0} − ${used}) ÷ ${L0} = <b>${f(ca, 2)}</b>.`, `Remaining life = ${L1} − ${used} = ${rem} years, so depreciation = ${f(ca, 2)} ÷ ${rem} = <b>${f(nd, 2)}</b>, from now on (prospectively).`],
+      keys: `${cost} [×] ${L0 - used} [÷] ${L0} [=] [÷] ${rem} [=]`,
+      trap: 'A change in estimate works from the carrying amount over the remaining life; prior years are not restated.' };
+  },
+  norm() {
+    const NI = R(200, 1500, 10), g = R(20, 200, 5), c = R(20, 200, 5), T = pick([20, 25, 30]), SH = R(100, 800, 10), px = R(8, 60, 0.1);
+    const nn = NI - g * (1 - T / 100) + c * (1 - T / 100), eps = nn / SH;
+    return { los: 5, q: `Net income is <b>${f(NI, 0)}</b>. It includes a one-off pre-tax gain of <b>${f(g, 0)}</b> and a one-off pre-tax charge of <b>${f(c, 0)}</b>, taxed at <b>${T}%</b>. There are <b>${f(SH, 0)}</b> million shares priced at <b>${f(px, 2)}</b>. What are normalised EPS and the normalised P/E?`,
+      a: [{ lab: 'Normalised EPS', v: eps, tol: 0.006 }, { lab: 'Normalised P/E', v: px / eps, tol: 0.06 }],
+      steps: [`Normalised NI = ${f(NI, 0)} − ${f(g, 0)} × ${1 - T / 100} + ${f(c, 0)} × ${1 - T / 100} = ${f(nn, 2)}.`, `EPS = ${f(nn, 2)} ÷ ${f(SH, 0)} = <b>${f(eps, 2)}</b>; P/E = ${f(px, 2)} ÷ ${f(eps, 4)} = <b>${f(px / eps, 2)}×</b>.`],
+      keys: `${g} [×] ${1 - T / 100} [=] [+/−] [+] ${c} [×] ${1 - T / 100} [+] ${NI} [=] [÷] ${SH} [=]`,
+      trap: 'Take out gains and add back charges, both after tax.' };
+  },
+  adjlev() {
+    const D = R(500, 4000, 50), E = R(1000, 6000, 50), pen = R(0, 400, 10), gu = R(0, 300, 10), CFO = +(D * R(0.2, 0.6, 0.01)).toFixed(0), fac = +(CFO * R(0, 0.15, 0.01)).toFixed(0);
+    const ad = D + pen + gu, ac = CFO - fac;
+    return { los: 5, q: `Debt is <b>${f(D, 0)}</b> and equity <b>${f(E, 0)}</b>. There is an unfunded pension deficit of <b>${f(pen, 0)}</b> and a guarantee of another company's loans of <b>${f(gu, 0)}</b>, both added to debt. CFO of <b>${f(CFO, 0)}</b> includes <b>${f(fac, 0)}</b> from factoring at year-end. What are adjusted D/E and adjusted CFO to debt (in %)?`,
+      a: [{ lab: 'Adjusted D/E', v: ad / E, tol: 0.006 }, { lab: 'CFO ÷ debt (%)', v: ac / ad * 100, tol: 0.06 }],
+      steps: [`Adjusted debt = ${f(D, 0)} + ${f(pen, 0)} + ${f(gu, 0)} = ${f(ad, 0)}; D/E = ${f(ad, 0)} ÷ ${f(E, 0)} = <b>${f(ad / E, 2)}</b>.`, `Adjusted CFO = ${f(CFO, 0)} − ${f(fac, 0)} = ${f(ac, 0)}; ÷ ${f(ad, 0)} = <b>${f(ac / ad * 100, 2)}%</b>.`],
+      keys: `${D} [+] ${pen} [+] ${gu} [=] [÷] ${E} [=]; then ${CFO} [−] ${fac} [=] [÷] ${ad} [=] [×] 100 [=]`,
+      trap: 'Adjust both the top and the bottom of each ratio.' };
+  },
+};
+const NAMES = {"dupont": "Five-way DuPont", "assoc": "ROE without the associates", "lifo": "LIFO to FIFO", "life": "Useful-life adjustment", "capdev": "Capitalised development and interest", "lease": "A lease brought on balance sheet", "estchg": "A change in useful life", "norm": "Normalised EPS and P/E", "adjlev": "Adjusted leverage and CFO to debt"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['Integration calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>

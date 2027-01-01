@@ -16,5 +16,14 @@ eq-r2
 eq-r3
 eq-r4
 eq-r5
+eq-x01
+eq-x02
+eq-x03
+eq-x04
+eq-x05
 in-l01a
 in-l01b
+in-l02
+in-l03
+in-l04
+in-l05
