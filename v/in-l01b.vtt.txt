@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.142
+The main processing tool in this module is DuPont analysis.
+
+2
+00:00:04.142 --> 00:00:07.891
+At Level I you split return on equity into three parts:
+
+3
+00:00:07.891 --> 00:00:10.618
+net margin, asset turnover and leverage.
+
+4
+00:00:11.238 --> 00:00:15.547
+Level II splits the net margin into three, so you get five parts.
+
+5
+00:00:15.547 --> 00:00:18.796
+The tax burden is net income over pre-tax income.
+
+6
+00:00:19.416 --> 00:00:22.663
+The interest burden is pre-tax income over EBIT.
+
+7
+00:00:22.663 --> 00:00:25.166
+The EBIT margin is EBIT over revenue.
+
+8
+00:00:25.786 --> 00:00:28.993
+Then asset turnover, revenue over average assets,
+
+9
+00:00:28.993 --> 00:00:32.199
+and leverage, average assets over average equity.
+
+10
+00:00:32.819 --> 00:00:37.638
+Multiply them together and everything cancels, leaving net income over equity.
+
+11
+00:00:38.258 --> 00:00:42.745
+To remember the order, read the income statement from the bottom up:
+
+12
+00:00:42.745 --> 00:00:45.516
+net income, pre-tax income, EBIT, revenue.
+
+13
+00:00:45.516 --> 00:00:48.419
+Then the balance sheet: assets, then equity.
+
+14
+00:00:48.419 --> 00:00:51.190
+Each ratio's bottom is the next one's top.
+
+15
+00:00:52.560 --> 00:00:53.941
+Let's work one.
+
+16
+00:00:53.941 --> 00:01:00.662
+Ashbourne Foods has revenue of 10,000, EBIT of 1,500 and interest of 200.
+
+17
+00:01:00.662 --> 00:01:07.660
+Its pre-tax income also includes 150, its share of the profit of associates.
+
+18
+00:01:07.660 --> 00:01:08.673
+Tax is 350.
+
+19
+00:01:09.293 --> 00:01:13.972
+So pre-tax income is 1,450 and net income 1,100.
+
+20
+00:01:13.972 --> 00:01:18.066
+Average assets are 12,000, including 1,000
+
+21
+00:01:18.066 --> 00:01:22.843
+invested in associates, and average equity 6,000.
+
+22
+00:01:23.463 --> 00:01:29.657
+Tax burden: 1,100 over 1,450, 0.759.
+
+23
+00:01:29.657 --> 00:01:36.711
+Interest burden: 1,450 over 1,500, 0.967.
+
+24
+00:01:37.331 --> 00:01:39.719
+EBIT margin, 15 percent.
+
+25
+00:01:39.719 --> 00:01:43.899
+Asset turnover, 10,000 over 12,000, 0.833.
+
+26
+00:01:43.899 --> 00:01:45.491
+And leverage, 2.
+
+27
+00:01:46.111 --> 00:01:49.436
+Multiply them: an ROE of 18.3 percent.
+
+28
+00:01:50.056 --> 00:01:51.775
+But something looks odd.
+
+29
+00:01:51.775 --> 00:01:57.648
+An interest burden of 0.97 says interest barely dents profit, yet interest is 200.
+
+30
+00:01:57.648 --> 00:01:59.797
+The associates are in the way.
+
+31
+00:02:01.167 --> 00:02:02.937
+So take the associates out.
+
+32
+00:02:02.937 --> 00:02:06.870
+An associate's profit arrives as one line in pre-tax income,
+
+33
+00:02:06.870 --> 00:02:10.344
+with none of its revenue or the detail of its assets.
+
+34
+00:02:10.344 --> 00:02:15.719
+It flatters the interest burden, and it hides how well the core business is doing.
+
+35
+00:02:16.339 --> 00:02:20.128
+Remove the 150 from pre-tax income and net income,
+
+36
+00:02:20.128 --> 00:02:22.932
+and the 1,000 investment from assets.
+
+37
+00:02:23.552 --> 00:02:27.036
+The tax burden becomes 950 over 1,300.
+
+38
+00:02:27.036 --> 00:02:30.611
+And the interest burden drops to 0.867:
+
+39
+00:02:30.611 --> 00:02:34.736
+interest really does cost 13 percent of EBIT.
+
+40
+00:02:35.356 --> 00:02:37.622
+The margin doesn't change.
+
+41
+00:02:37.622 --> 00:02:42.588
+Asset turnover rises to 0.909 and leverage falls to 1.83.
+
+42
+00:02:43.208 --> 00:02:46.869
+The core business earns 15.8 percent, not 18.3.
+
+43
+00:02:46.869 --> 00:02:50.062
+The associates add two and a half points.
+
+44
+00:02:51.432 --> 00:02:54.174
+The real value of DuPont is reading a change.
+
+45
+00:02:54.174 --> 00:02:56.124
+Here's a company over two years.
+
+46
+00:02:56.744 --> 00:03:00.132
+Return on equity rose from 15 to 18.1 percent.
+
+47
+00:03:00.132 --> 00:03:00.868
+Good news?
+
+48
+00:03:00.868 --> 00:03:02.194
+Look at the parts.
+
+49
+00:03:02.194 --> 00:03:06.244
+The interest burden and the EBIT margin both got worse.
+
+50
+00:03:06.864 --> 00:03:09.364
+The gain came from borrowing more,
+
+51
+00:03:09.364 --> 00:03:13.630
+leverage up from 1.85 to 2.35, and a little from turnover.
+
+52
+00:03:13.630 --> 00:03:16.645
+A higher return built on debt is riskier,
+
+53
+00:03:16.645 --> 00:03:20.175
+and of lower quality, than one built on margins.
+
+54
+00:03:21.545 --> 00:03:22.294
+Your turn.
+
+55
+00:03:22.294 --> 00:03:25.816
+Net income 600, pre-tax income 800, EBIT 1,000,
+
+56
+00:03:25.816 --> 00:03:30.462
+revenue 8,000, average assets 10,000 and average equity 4,000.
+
+57
+00:03:30.462 --> 00:03:33.159
+Work out the five parts and the ROE.
+
+58
+00:03:33.159 --> 00:03:38.180
+Then: 100 of the pre-tax income is the share of associates' profit,
+
+59
+00:03:38.180 --> 00:03:41.926
+and 1,000 of the assets is the investment in them.
+
+60
+00:03:41.926 --> 00:03:44.399
+What does the core business earn?
+
+61
+00:04:00.539 --> 00:04:04.706
+Tax burden 0.75, interest burden 0.80,
+
+62
+00:04:04.706 --> 00:04:10.408
+margin 12.5 percent, turnover 0.80 and leverage 2.5.
+
+63
+00:04:10.408 --> 00:04:12.382
+ROE is 15 percent.
+
+64
+00:04:13.002 --> 00:04:18.002
+For the core business: 500 over 700, 700 over 1,000,
+
+65
+00:04:18.002 --> 00:04:23.388
+the same margin, 8,000 over 9,000, and 9,000 over 4,000.
+
+66
+00:04:24.008 --> 00:04:27.587
+The product is 500 over 4,000: 12.5 percent.
+
+67
+00:04:27.587 --> 00:04:30.922
+The associates add two and a half points.
+
+68
+00:04:32.292 --> 00:04:32.942
+To recap.
+
+69
+00:04:32.942 --> 00:04:37.128
+ROE is tax burden times interest burden times EBIT margin,
+
+70
+00:04:37.128 --> 00:04:39.726
+times asset turnover times leverage.
+
+71
+00:04:39.726 --> 00:04:44.489
+The income statement from the bottom up, then assets, then equity.
+
+72
+00:04:45.109 --> 00:04:47.674
+Take the associates out of pre-tax income,
+
+73
+00:04:47.674 --> 00:04:51.216
+net income and assets to see what the core business earns.
+
+74
+00:04:51.836 --> 00:04:56.206
+An associate's profit flatters the interest burden, and can push it close to one.
+
+75
+00:04:56.826 --> 00:04:59.359
+And read the change, not just the level.
+
+76
+00:04:59.359 --> 00:05:03.855
+Return built on leverage is lower quality than return built on margins.
+
+77
+00:05:03.855 --> 00:05:07.908
+Next: the reporting choices that make companies hard to compare.

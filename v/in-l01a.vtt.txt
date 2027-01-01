@@ -1,0 +1,277 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.113
+This module is the capstone of financial statement analysis.
+
+2
+00:00:04.113 --> 00:00:07.174
+It pulls every tool together, around one idea:
+
+3
+00:00:07.174 --> 00:00:09.903
+start from the question, not the numbers.
+
+4
+00:00:10.523 --> 00:00:13.946
+The same annual report can answer very different questions.
+
+5
+00:00:13.946 --> 00:00:16.964
+You might be valuing the shares against their peers,
+
+6
+00:00:16.964 --> 00:00:18.995
+so comparable earnings matter most.
+
+7
+00:00:19.615 --> 00:00:22.557
+You might be critiquing a credit rating, so the question
+
+8
+00:00:22.557 --> 00:00:25.657
+is whether it can pay its debts, including the hidden ones.
+
+9
+00:00:26.277 --> 00:00:30.906
+You might want the whole picture of its leverage, on and off the balance sheet.
+
+10
+00:00:30.906 --> 00:00:35.769
+Or you might be testing whether management's story in the MD&A matches the numbers.
+
+11
+00:00:37.139 --> 00:00:39.909
+The curriculum gives a framework of six phases,
+
+12
+00:00:39.909 --> 00:00:43.151
+and Level II likes to ask which phase an analyst is in.
+
+13
+00:00:43.771 --> 00:00:46.412
+One: define the purpose and the context.
+
+14
+00:00:46.412 --> 00:00:47.864
+Two: collect the data.
+
+15
+00:00:47.864 --> 00:00:49.052
+Three: process it.
+
+16
+00:00:49.672 --> 00:00:51.705
+Four: analyse and interpret.
+
+17
+00:00:51.705 --> 00:00:54.754
+Five: develop and communicate conclusions.
+
+18
+00:00:54.754 --> 00:00:56.134
+And six: follow up.
+
+19
+00:00:56.754 --> 00:01:00.071
+To hold the order: do cats play after catching fish?
+
+20
+00:01:00.071 --> 00:01:03.580
+Define, collect, process, analyse, conclude, follow up.
+
+21
+00:01:04.950 --> 00:01:07.744
+Each phase takes something in and hands something on.
+
+22
+00:01:08.364 --> 00:01:11.436
+Purpose turns the client's question into a plan.
+
+23
+00:01:11.436 --> 00:01:16.172
+Collecting gathers the statements, the notes, the MD&A, and industry data.
+
+24
+00:01:16.792 --> 00:01:20.189
+Processing turns that data into adjusted statements,
+
+25
+00:01:20.189 --> 00:01:22.933
+common-size statements, ratios and charts.
+
+26
+00:01:23.553 --> 00:01:26.766
+Analysing interprets them: what happened, and why.
+
+27
+00:01:26.766 --> 00:01:30.107
+Concluding writes the report and the recommendation.
+
+28
+00:01:30.107 --> 00:01:33.385
+Following up updates it as new information arrives.
+
+29
+00:01:34.005 --> 00:01:36.551
+And here's the line Level II tests most.
+
+30
+00:01:36.551 --> 00:01:38.714
+Working out a ratio is processing.
+
+31
+00:01:38.714 --> 00:01:41.133
+Explaining what it means is analysing.
+
+32
+00:01:42.503 --> 00:01:45.234
+The purpose decides the work in every later phase.
+
+33
+00:01:45.854 --> 00:01:49.649
+To critique a credit rating, you focus on operating cash flow,
+
+34
+00:01:49.649 --> 00:01:53.749
+interest cover, and debt with the leases and guarantees added back.
+
+35
+00:01:54.369 --> 00:01:58.683
+To value shares with comparables, you need normalised earnings,
+
+36
+00:01:58.683 --> 00:02:01.354
+and peers adjusted onto the same basis.
+
+37
+00:02:01.354 --> 00:02:02.244
+That's LOS 3.
+
+38
+00:02:02.864 --> 00:02:07.211
+And to judge earnings quality, you bring in the tools of the last module:
+
+39
+00:02:07.211 --> 00:02:10.129
+accruals, cash conversion, segments and one-offs.
+
+40
+00:02:11.499 --> 00:02:13.715
+So how does Level II ask about this?
+
+41
+00:02:13.715 --> 00:02:18.086
+Usually it describes what the analyst does, and asks which phase it is.
+
+42
+00:02:18.706 --> 00:02:21.574
+Preparing common-size statements is processing.
+
+43
+00:02:21.574 --> 00:02:23.589
+Nothing has been interpreted yet.
+
+44
+00:02:24.209 --> 00:02:28.068
+Concluding that margins fell because of pricing is analysing.
+
+45
+00:02:28.068 --> 00:02:29.081
+It explains why.
+
+46
+00:02:29.701 --> 00:02:34.282
+Updating the ratios when the new quarter comes out is following up, not collecting.
+
+47
+00:02:34.902 --> 00:02:39.550
+And if it asks which data to collect, the answer is whatever the purpose needs.
+
+48
+00:02:39.550 --> 00:02:41.138
+The question sets the list.
+
+49
+00:02:42.508 --> 00:02:43.170
+Your turn.
+
+50
+00:02:43.170 --> 00:02:44.760
+Which phase is each one?
+
+51
+00:02:44.760 --> 00:02:48.602
+A: she builds five years of common-size income statements.
+
+52
+00:02:48.602 --> 00:02:51.914
+B: she recommends the fund sells half its holding.
+
+53
+00:02:51.914 --> 00:02:55.821
+C: six months on, she reruns her ratios on the new results.
+
+54
+00:03:11.961 --> 00:03:13.732
+A is processing, phase three.
+
+55
+00:03:13.732 --> 00:03:16.541
+She's turning data into comparable statements.
+
+56
+00:03:17.161 --> 00:03:18.887
+B is concluding, phase five.
+
+57
+00:03:18.887 --> 00:03:21.106
+It's a recommendation to the client.
+
+58
+00:03:21.726 --> 00:03:23.678
+And C is following up, phase six.
+
+59
+00:03:23.678 --> 00:03:26.341
+She's updating her view with new information.
+
+60
+00:03:27.711 --> 00:03:28.240
+To recap.
+
+61
+00:03:28.240 --> 00:03:30.649
+Start from the question, not the numbers.
+
+62
+00:03:30.649 --> 00:03:34.174
+The purpose decides what you collect and how you process it.
+
+63
+00:03:34.794 --> 00:03:37.747
+Six phases: do cats play after catching fish?
+
+64
+00:03:37.747 --> 00:03:41.356
+Define, collect, process, analyse, conclude, follow up.
+
+65
+00:03:41.976 --> 00:03:44.104
+Working out a ratio is processing.
+
+66
+00:03:44.104 --> 00:03:46.482
+Explaining what it means is analysing.
+
+67
+00:03:47.102 --> 00:03:50.264
+Updating a view with new results is following up,
+
+68
+00:03:50.264 --> 00:03:52.652
+and a recommendation is a conclusion.
+
+69
+00:03:52.652 --> 00:03:56.201
+Next: processing in action, with DuPont and associates.
