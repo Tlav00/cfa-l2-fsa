@@ -1,0 +1,673 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.293
+Practice item set: Haltwhistle Homes.
+
+2
+00:00:02.913 --> 00:00:06.579
+It covers a credit item set: a take-or-pay contract and
+
+3
+00:00:06.579 --> 00:00:10.244
+a pension deficit added to debt, leverage and cash flow
+
+4
+00:00:10.244 --> 00:00:14.043
+cover on the adjusted basis, and a change in useful life.
+
+5
+00:00:14.663 --> 00:00:19.168
+A housebuilder with a timber contract it must pay for, a pension deficit,
+
+6
+00:00:19.168 --> 00:00:23.488
+a one-off tax refund in its cash flow, and longer lives for its kilns.
+
+7
+00:00:24.108 --> 00:00:26.610
+Four questions at real exam difficulty.
+
+8
+00:00:26.610 --> 00:00:29.754
+Do them at exam pace first, about twelve minutes,
+
+9
+00:00:29.754 --> 00:00:32.129
+then we go through each one together.
+
+10
+00:00:34.098 --> 00:00:36.609
+Practice item set: Haltwhistle Homes.
+
+11
+00:00:36.609 --> 00:00:40.476
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+12
+00:00:41.096 --> 00:00:44.063
+Read the four questions first, so you know what to hunt for.
+
+13
+00:00:44.683 --> 00:00:48.309
+Then read the case once, marking the numbers each question needs.
+
+14
+00:00:48.929 --> 00:00:50.831
+Budget 3 minutes a question.
+
+15
+00:00:50.831 --> 00:00:55.519
+A long calculation can take 4; a concept question should take 1 or 2.
+
+16
+00:00:56.139 --> 00:00:57.461
+Stuck after 4 minutes?
+
+17
+00:00:57.461 --> 00:00:59.503
+Pick your best answer and move on.
+
+18
+00:00:59.503 --> 00:01:01.846
+There is no penalty for a wrong answer.
+
+19
+00:01:03.016 --> 00:01:04.215
+Haltwhistle Homes.
+
+20
+00:01:04.215 --> 00:01:09.278
+Adjusted debt, adjusted debt to EBITDA, cash flow cover, and two statements.
+
+21
+00:01:09.898 --> 00:01:11.248
+Read the whole case now.
+
+22
+00:01:11.248 --> 00:01:13.950
+Pause the video if you need longer on this page.
+
+23
+00:01:16.620 --> 00:01:18.013
+And the four questions.
+
+24
+00:01:18.013 --> 00:01:21.406
+Do them now, at exam pace: about 12 minutes for the set.
+
+25
+00:01:22.576 --> 00:01:26.183
+Here is the whole case and all four questions on one screen.
+
+26
+00:01:26.183 --> 00:01:28.887
+Pause the video now and do them at exam pace.
+
+27
+00:01:28.887 --> 00:01:32.914
+Write down your answers, and how sure you are, before you carry on.
+
+28
+00:01:37.534 --> 00:01:37.806
+Done?
+
+29
+00:01:37.806 --> 00:01:41.398
+Let's go through it together, the way you'd tackle it in the exam.
+
+30
+00:01:42.868 --> 00:01:44.533
+Let's read the case together.
+
+31
+00:01:44.533 --> 00:01:48.152
+As we go, I'll mark what matters, and which question it is for.
+
+32
+00:01:49.172 --> 00:01:52.675
+Paragraph 1: debt, EBITDA, and CFO with a one-off.
+
+33
+00:01:53.595 --> 00:01:56.758
+Paragraph 2: a deficit and a contract it must pay.
+
+34
+00:01:57.678 --> 00:02:00.164
+Paragraph 3: how the analyst adjusts.
+
+35
+00:02:01.084 --> 00:02:03.095
+Paragraph 4: a longer life.
+
+36
+00:02:04.015 --> 00:02:04.916
+Paragraph 5.
+
+37
+00:02:04.916 --> 00:02:08.223
+Mark: must restate last year’s depreciation.
+
+38
+00:02:08.223 --> 00:02:09.951
+That is for Question 4.
+
+39
+00:02:10.871 --> 00:02:11.789
+Paragraph 6.
+
+40
+00:02:11.789 --> 00:02:14.388
+Mark: leaves its EBITDA unchanged.
+
+41
+00:02:14.388 --> 00:02:16.147
+That is for Question 4.
+
+42
+00:02:17.067 --> 00:02:18.723
+That is everything we need.
+
+43
+00:02:18.723 --> 00:02:20.318
+Now, question by question.
+
+44
+00:02:21.888 --> 00:02:23.451
+Question 1.
+
+45
+00:02:23.451 --> 00:02:32.544
+Haltwhistle’s adjusted debt is closest to: A, $1,630.00 million.
+
+46
+00:02:32.544 --> 00:02:35.528
+B, $1,585.01 million.
+
+47
+00:02:35.528 --> 00:02:38.512
+C, $1,405.01 million.
+
+48
+00:02:39.132 --> 00:02:41.019
+So what is it really asking?
+
+49
+00:02:41.019 --> 00:02:44.255
+Debt + pension deficit + the PV of the contract.
+
+50
+00:02:44.875 --> 00:02:45.964
+Where do we look?
+
+51
+00:02:45.964 --> 00:02:47.118
+Paragraphs 1 to 3.
+
+52
+00:02:47.738 --> 00:02:49.206
+So, the numbers we need.
+
+53
+00:02:49.826 --> 00:02:53.306
+Debt: $1,200m, from paragraph 1.
+
+54
+00:02:53.926 --> 00:02:58.128
+Pension deficit: $180m, from paragraph 2.
+
+55
+00:02:58.748 --> 00:03:03.993
+Contract: $50m a year, 5 years, 7%, from paragraph 2.
+
+56
+00:03:05.164 --> 00:03:05.753
+The rule.
+
+57
+00:03:05.753 --> 00:03:08.567
+Debt + pension deficit + PV of commitments.
+
+58
+00:03:08.567 --> 00:03:10.858
+And our numbers are right under it.
+
+59
+00:03:11.478 --> 00:03:12.340
+Your turn first.
+
+60
+00:03:12.340 --> 00:03:16.435
+Have a go with these numbers, then press play and we will check it together.
+
+61
+00:03:19.555 --> 00:03:21.019
+Right, here's how I'd work it.
+
+62
+00:03:21.839 --> 00:03:32.799
+First, PV of the contract: 50 × [1 − 1.07⁻⁵] ÷ 0.07 = 205.01.
+
+63
+00:03:33.419 --> 00:03:43.883
+Then, 1,200 + 180 + 205.01 = $1,585.01 million
+
+64
+00:03:45.053 --> 00:03:46.287
+Which one would you pick?
+
+65
+00:03:46.287 --> 00:03:47.915
+Let us check each option in turn.
+
+66
+00:03:49.735 --> 00:03:56.771
+A is incorrect because $1,630 million adds the undiscounted 250.
+
+67
+00:03:57.391 --> 00:04:01.812
+B is correct because debt plus the pension deficit
+
+68
+00:04:01.812 --> 00:04:05.791
+and the contract’s present value is 1,585.01.
+
+69
+00:04:06.411 --> 00:04:13.390
+C is incorrect because $1,405.01 million leaves out the pension deficit.
+
+70
+00:04:14.010 --> 00:04:15.314
+So the answer is B.
+
+71
+00:04:15.934 --> 00:04:18.236
+Remember it: Commitments go in at PV.
+
+72
+00:04:18.856 --> 00:04:20.165
+Time: about a minute.
+
+73
+00:04:21.935 --> 00:04:23.230
+Question 2.
+
+74
+00:04:23.230 --> 00:04:30.528
+Haltwhistle’s adjusted debt to EBITDA is closest to: A, 2.50×.
+
+75
+00:04:30.528 --> 00:04:31.587
+B, 3.40×.
+
+76
+00:04:31.587 --> 00:04:32.647
+C, 3.30×.
+
+77
+00:04:33.267 --> 00:04:35.126
+So what is it really asking?
+
+78
+00:04:35.126 --> 00:04:36.853
+Adjusted debt over EBITDA.
+
+79
+00:04:37.473 --> 00:04:38.462
+Where do we look?
+
+80
+00:04:38.462 --> 00:04:40.962
+Paragraph 1, and your answer to Question 1.
+
+81
+00:04:41.582 --> 00:04:43.051
+So, the numbers we need.
+
+82
+00:04:43.671 --> 00:04:47.698
+EBITDA: $480m, from paragraph 1.
+
+83
+00:04:48.318 --> 00:04:53.450
+Adjusted debt: 1,585.01, from Question 1.
+
+84
+00:04:54.620 --> 00:04:55.529
+The formula.
+
+85
+00:04:55.529 --> 00:04:57.273
+Adjusted debt ÷ EBITDA.
+
+86
+00:04:57.273 --> 00:04:59.927
+And our numbers are right under it.
+
+87
+00:05:00.547 --> 00:05:01.409
+Your turn first.
+
+88
+00:05:01.409 --> 00:05:05.504
+Have a go with these numbers, then press play and we will check it together.
+
+89
+00:05:08.624 --> 00:05:10.088
+Right, here's how I'd work it.
+
+90
+00:05:10.907 --> 00:05:18.657
+First, 1,585.01 ÷ 480 = 3.30×
+
+91
+00:05:19.278 --> 00:05:22.227
+Then, against 2.50× on reported debt.
+
+92
+00:05:23.397 --> 00:05:24.631
+Which one would you pick?
+
+93
+00:05:24.631 --> 00:05:26.259
+Let us check each option in turn.
+
+94
+00:05:28.079 --> 00:05:32.063
+A is incorrect because 2.50× uses reported debt.
+
+95
+00:05:32.683 --> 00:05:38.414
+B is incorrect because 3.40× adds the contract at its undiscounted total.
+
+96
+00:05:39.034 --> 00:05:48.603
+C is correct because adjusted debt of 1,585.01 is 3.30 times EBITDA of 480.
+
+97
+00:05:49.223 --> 00:05:50.493
+So the answer is C.
+
+98
+00:05:51.113 --> 00:05:53.636
+Remember it: Adjust the debt before you divide.
+
+99
+00:05:54.256 --> 00:05:55.633
+Time: 20 seconds.
+
+100
+00:05:57.403 --> 00:05:58.851
+Question 3.
+
+101
+00:05:58.851 --> 00:06:07.796
+Haltwhistle’s adjusted CFO to adjusted debt is closest to: A, 21.8%.
+
+102
+00:06:07.796 --> 00:06:08.980
+B, 24.6%.
+
+103
+00:06:08.980 --> 00:06:10.164
+C, 32.5%.
+
+104
+00:06:10.784 --> 00:06:12.671
+So what is it really asking?
+
+105
+00:06:12.671 --> 00:06:14.625
+Clean CFO over adjusted debt.
+
+106
+00:06:15.245 --> 00:06:16.284
+Where do we look?
+
+107
+00:06:16.284 --> 00:06:17.446
+Paragraphs 1 and 3.
+
+108
+00:06:18.066 --> 00:06:19.534
+So, the numbers we need.
+
+109
+00:06:20.154 --> 00:06:27.017
+CFO: $390m with a $45m refund, from paragraph 1.
+
+110
+00:06:28.187 --> 00:06:29.124
+The formula.
+
+111
+00:06:29.124 --> 00:06:31.701
+(CFO − one-offs) ÷ adjusted debt.
+
+112
+00:06:31.701 --> 00:06:34.434
+And our numbers are right under it.
+
+113
+00:06:35.054 --> 00:06:35.916
+Your turn first.
+
+114
+00:06:35.916 --> 00:06:40.010
+Have a go with these numbers, then press play and we will check it together.
+
+115
+00:06:43.130 --> 00:06:44.594
+Right, here's how I'd work it.
+
+116
+00:06:45.414 --> 00:06:51.899
+First, clean CFO = 390 − 45 = 345.
+
+117
+00:06:52.519 --> 00:07:01.083
+Then, 345 ÷ 1,585.01 = 21.8%
+
+118
+00:07:02.253 --> 00:07:03.487
+Which one would you pick?
+
+119
+00:07:03.487 --> 00:07:05.115
+Let us check each option in turn.
+
+120
+00:07:06.935 --> 00:07:18.188
+A is correct because clean CFO of 345 over adjusted debt of 1,585.01 is 21.8%.
+
+121
+00:07:18.808 --> 00:07:25.334
+B is incorrect because 24.6% adjusts the debt but keeps the refund in CFO.
+
+122
+00:07:25.954 --> 00:07:32.230
+C is incorrect because 32.5% is reported CFO over reported debt.
+
+123
+00:07:32.849 --> 00:07:34.108
+So the answer is A.
+
+124
+00:07:34.728 --> 00:07:36.632
+Remember it: Adjust both sides.
+
+125
+00:07:37.252 --> 00:07:38.611
+Time: 30 seconds.
+
+126
+00:07:40.381 --> 00:07:41.189
+Question 4.
+
+127
+00:07:41.189 --> 00:07:44.053
+Which of Vance’s statements is correct?
+
+128
+00:07:44.053 --> 00:07:45.522
+A, Statement 1 only.
+
+129
+00:07:45.522 --> 00:07:46.990
+B, Statement 2 only.
+
+130
+00:07:46.990 --> 00:07:48.386
+C, Both statements.
+
+131
+00:07:49.006 --> 00:07:50.983
+So what is it really asking?
+
+132
+00:07:50.983 --> 00:07:52.325
+Policy or estimate?
+
+133
+00:07:52.325 --> 00:07:54.726
+And is depreciation inside EBITDA?
+
+134
+00:07:55.346 --> 00:07:56.452
+Where do we look?
+
+135
+00:07:56.452 --> 00:07:57.624
+Paragraphs 4 to 6.
+
+136
+00:07:58.244 --> 00:07:59.713
+So, the numbers we need.
+
+137
+00:08:00.333 --> 00:08:03.873
+Kilns: 10 years → 14 years, from paragraph 4.
+
+138
+00:08:05.043 --> 00:08:05.557
+The rule.
+
+139
+00:08:05.557 --> 00:08:06.816
+Estimate: from now on.
+
+140
+00:08:06.816 --> 00:08:08.817
+And our numbers are right under it.
+
+141
+00:08:09.437 --> 00:08:10.299
+Your turn first.
+
+142
+00:08:10.299 --> 00:08:14.394
+Have a go with these numbers, then press play and we will check it together.
+
+143
+00:08:17.514 --> 00:08:18.978
+Right, here's how I'd work it.
+
+144
+00:08:19.798 --> 00:08:24.030
+First, Statement 1: a new useful life is a change in estimate,
+
+145
+00:08:24.030 --> 00:08:26.966
+applied prospectively; nothing is restated.
+
+146
+00:08:26.966 --> 00:08:27.649
+Incorrect.
+
+147
+00:08:28.269 --> 00:08:31.955
+Then, Statement 2: lower depreciation raises EBIT;
+
+148
+00:08:31.955 --> 00:08:35.715
+EBITDA is before depreciation, so it does not move.
+
+149
+00:08:35.715 --> 00:08:36.305
+Correct.
+
+150
+00:08:37.475 --> 00:08:38.709
+Which one would you pick?
+
+151
+00:08:38.709 --> 00:08:40.337
+Let us check each option in turn.
+
+152
+00:08:42.157 --> 00:08:47.144
+A is incorrect because Statement 1 is wrong: a change in estimate is not restated.
+
+153
+00:08:47.764 --> 00:08:51.416
+B is correct because lower depreciation lifts EBIT but
+
+154
+00:08:51.416 --> 00:08:55.405
+sits below EBITDA, and a new life applies only from now on.
+
+155
+00:08:56.025 --> 00:08:58.540
+C is incorrect because Statement 1 is wrong.
+
+156
+00:08:59.160 --> 00:09:00.464
+So the answer is B.
+
+157
+00:09:01.084 --> 00:09:02.999
+Remember it: Estimate: from now on.
+
+158
+00:09:03.619 --> 00:09:04.928
+Time: about a minute.
+
+159
+00:09:05.548 --> 00:09:06.308
+Still unsure?
+
+160
+00:09:06.308 --> 00:09:07.886
+Rewatch the lesson on this.
+
+161
+00:09:09.656 --> 00:09:11.033
+That's practice item set.
+
+162
+00:09:11.033 --> 00:09:12.851
+Check your answers against these.
+
+163
+00:09:13.471 --> 00:09:15.239
+Here is what this item set trained.
+
+164
+00:09:17.409 --> 00:09:21.457
+A take-or-pay contract is debt at its present value, not its total.
+
+165
+00:09:22.077 --> 00:09:26.597
+Divide adjusted debt by EBITDA, and clean CFO by adjusted debt.
+
+166
+00:09:27.217 --> 00:09:30.656
+A one-off refund is not operating cash you can count on.
+
+167
+00:09:31.276 --> 00:09:36.385
+A new useful life applies from now on: EBIT rises, EBITDA does not move.
+
+168
+00:09:37.005 --> 00:09:40.714
+Next: rapid recall of the patterns and traps in this module.

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employee Compensation calculation drill</title>
+<meta name="claude:search" content="CFA Level II FSA Employee Compensation calculation drill: share award expense with forfeitures, a change in expected forfeitures, cash-settled share appreciation rights, windfalls and shortfalls with the US GAAP effective tax rate, diluted shares with the treasury stock method, a valuation with share-based pay and a pension deficit, rolling a pension plan forward, and pension cost under IFRS and US GAAP, with new numbers every time and BA II Plus keys.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap"><style id="site-white">:root,:root[data-theme]{color-scheme:light!important;--head:#ffffff;--panel:#f5f6f8;--teal:#1f4e8c}.top{background:#fff!important;border-bottom:1px solid #dcdfe3}.top,.top *{color:#1b1b1b!important}*{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif!important}</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Financial Statement Analysis: Employee Compensation</p><h1>Employee Compensation calculation drill</h1>
+<p class="lede">Eight kinds of calculation from this module, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="sbc">Share award expense</button><button type="button" class="chip" data-t="forf">A change in forfeitures</button><button type="button" class="chip" data-t="cash">Cash-settled rights</button><button type="button" class="chip" data-t="tax">Windfall or shortfall</button><button type="button" class="chip" data-t="tsm">Diluted shares</button><button type="button" class="chip" data-t="val">Valuation with share pay and a pension</button><button type="button" class="chip" data-t="dbo">Rolling the plan forward</button><button type="button" class="chip" data-t="cost">Pension cost: IFRS and US GAAP</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 1,250,000, 1.25m or 12.5% all work. A minus sign works for income or a fall.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'ec-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '−');
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+
+const G = {
+  sbc() {
+    const N = R(20000, 400000, 10000), P = R(8, 60, 0.5), Y = pick([3, 4, 5]), fo = pick([0, 0.05, 0.08, 0.1, 0.15]);
+    const unit = pick(['restricted share units', 'share options']), val = unit === 'share options' ? +(P * R(0.15, 0.35, 0.01)).toFixed(2) : P;
+    const e = N * val * (1 - fo) / Y;
+    const what = unit === 'share options' ? `with a grant-date fair value of <b>£${f(val, 2)}</b> each (the share price was £${f(P, 2)})` : `when the share price was <b>£${f(P, 2)}</b>`;
+    return { los: 2, q: `A company grants <b>${f(N, 0)}</b> ${unit} ${what}. They vest after <b>${Y}</b> years of service, and the company expects <b>${f(fo * 100, 0)}%</b> of the holders to leave before then. What is the expense each year, and the cumulative expense after two years?`,
+      a: [{ lab: 'Expense each year (£)', v: e, tol: 1 }, { lab: 'Cumulative after two years (£)', v: 2 * e, tol: 1.5 }],
+      steps: [`Grant value = ${f(N, 0)} × £${f(val, 2)} = £${f(N * val, 0)}; expected to vest: ${f((1 - fo) * 100, 0)}%.`,
+        `Each year = ${f(N * val, 0)} × ${f(1 - fo, 2)} ÷ ${Y} = <b>£${f(e, 0)}</b>; after two years, <b>£${f(2 * e, 0)}</b>.`],
+      keys: `${N} [×] ${val} [×] ${+(1 - fo).toFixed(2)} [÷] ${Y} [=]; then [×] 2 [=]`,
+      trap: 'Use the grant-date value and the share expected to vest; later share prices do not matter.' };
+  },
+  forf() {
+    const N = R(50000, 600000, 10000), V = R(2, 20, 0.25), Y = pick([3, 4]), f0 = pick([0, 0.05, 0.1]), f1 = +(f0 + pick([0.05, 0.1, 0.15])).toFixed(2);
+    const e1 = N * V * (1 - f0) / Y, c2 = N * V * (1 - f1) * 2 / Y, e2 = c2 - e1;
+    return { los: 2, q: `A company grants <b>${f(N, 0)}</b> options with a grant-date fair value of <b>£${f(V, 2)}</b>, vesting after <b>${Y}</b> years. At grant it expects <b>${f(f0 * 100, 0)}%</b> of the holders to leave. At the end of year 2 it raises that estimate to <b>${f(f1 * 100, 0)}%</b>. What is the expense in year 1, and in year 2?`,
+      a: [{ lab: 'Year 1 expense (£)', v: e1, tol: 1 }, { lab: 'Year 2 expense (£)', v: e2, tol: 1.5 }],
+      steps: [`Year 1 = ${f(N, 0)} × ${f(V, 2)} × ${f(1 - f0, 2)} ÷ ${Y} = <b>£${f(e1, 0)}</b>.`,
+        `Cumulative at the end of year 2 on the new estimate = ${f(N, 0)} × ${f(V, 2)} × ${f(1 - f1, 2)} × 2 ÷ ${Y} = £${f(c2, 0)}; year 2 = ${f(c2, 0)} − ${f(e1, 0)} = <b>£${f(e2, 0)}</b>.`],
+      keys: `${N} [×] ${V} [×] ${+(1 - f0).toFixed(2)} [÷] ${Y} [=] [STO] 1; then ${N} [×] ${V} [×] ${+(1 - f1).toFixed(2)} [×] 2 [÷] ${Y} [−] [RCL] 1 [=]`,
+      trap: 'Catch up: cumulative to date on the new estimate, less what is already expensed. Don\u2019t just apply the new rate to one year.' };
+  },
+  cash() {
+    const N = R(10000, 200000, 5000), Y = pick([2, 3]), F1 = R(2, 15, 0.25), F2 = +(F1 * R(0.6, 1.8, 0.05)).toFixed(2);
+    const L1 = N * F1 / Y, L2 = N * F2 * 2 / Y, e2 = L2 - L1;
+    return { los: 2, q: `A company grants <b>${f(N, 0)}</b> share appreciation rights, settled in cash, vesting over <b>${Y}</b> years. Their fair value is <b>£${f(F1, 2)}</b> each at the end of year 1 and <b>£${f(F2, 2)}</b> at the end of year 2. What is the liability at the end of year 1, and the expense in year 2? (A negative expense is income.)`,
+      a: [{ lab: 'Liability, end of year 1 (£)', v: L1, tol: 1 }, { lab: 'Year 2 expense (£)', v: e2, tol: 1.5 }],
+      steps: [`Year 1 liability = ${f(N, 0)} × ${f(F1, 2)} × 1 ÷ ${Y} = <b>£${f(L1, 0)}</b>.`,
+        `Year 2 liability = ${f(N, 0)} × ${f(F2, 2)} × 2 ÷ ${Y} = £${f(L2, 0)}; expense = ${f(L2, 0)} − ${f(L1, 0)} = <b>£${f(e2, 0)}</b>.`],
+      keys: `${N} [×] ${F1} [÷] ${Y} [=] [STO] 1; then ${N} [×] ${F2} [×] 2 [÷] ${Y} [−] [RCL] 1 [=]`,
+      trap: 'A cash-settled award is remeasured at fair value every year: the expense is the change in the liability.' };
+  },
+  tax() {
+    const N = R(100000, 2000000, 50000), G0 = R(10, 50, 0.5), up = Math.random() < 0.6, V = +(G0 * (up ? R(1.1, 1.8, 0.05) : R(0.55, 0.9, 0.05))).toFixed(2);
+    const t = pick([0.2, 0.21, 0.24, 0.25, 0.28, 0.3]), PTI = Math.max(R(20, 400, 5) * 1e6, Math.ceil(Math.abs(N * (V - G0)) * 4 / 5e6) * 5e6), TB = PTI * t;
+    const w = (N * V - N * G0) * t, etr = (TB - w) / PTI * 100;
+    return { los: 2, q: `A US GAAP company's <b>${f(N, 0)}</b> restricted stock units, granted when the share price was <b>$${f(G0, 2)}</b>, vest when the price is <b>$${f(V, 2)}</b>. It gets a tax deduction equal to their value then. The tax rate is <b>${f(t * 100, 0)}%</b>, pre-tax income is <b>$${f(PTI / 1e6, 0)} million</b>, and tax expense before this effect would have been <b>$${f(TB / 1e6, 2)} million</b>. Is it a windfall or a shortfall, how big is it, and what is the effective tax rate (%)?`,
+      a: [{ lab: 'Windfall or shortfall', v: w >= 0 ? 'Windfall' : 'Shortfall', choice: ['Windfall', 'Shortfall'] }, { lab: 'Size ($)', v: Math.abs(w), tol: 1, abs: true }, { lab: 'Effective tax rate (%)', v: etr, tol: 0.06 }],
+      steps: [`Book expense = ${f(N, 0)} × ${f(G0, 2)} = $${f(N * G0, 0)}; deduction = ${f(N, 0)} × ${f(V, 2)} = $${f(N * V, 0)}.`,
+        `(${f(N * V, 0)} − ${f(N * G0, 0)}) × ${f(t * 100, 0)}% = <b>$${f(w, 0)}</b>: a <b>${w >= 0 ? 'windfall' : 'shortfall'}</b>. US GAAP takes it through tax expense: (${f(TB, 0)} − ${f(w, 0)}) ÷ ${f(PTI, 0)} = <b>${f(etr, 2)}%</b>.`],
+      keys: `[(] ${V} [−] ${G0} [)] [×] ${N} [×] ${t} [=] [STO] 1; then ${+TB.toFixed(0)} [−] [RCL] 1 [=] [÷] ${PTI} [×] 100 [=]`,
+      trap: 'Only the gap over the book expense is the windfall. US GAAP moves the tax rate; IFRS puts the excess in equity.' };
+  },
+  tsm() {
+    const B = R(20, 500, 5), P = R(10, 80, 0.5), U = +(B * R(0.01, 0.05, 0.005)).toFixed(2), Cu = +(U * P * R(0.2, 0.7, 0.05)).toFixed(1);
+    const O = +(B * R(0.01, 0.06, 0.005)).toFixed(2), K = +(P * pick([0.6, 0.7, 0.8, 0.9, 1.1, 1.2])).toFixed(2);
+    const iu = U - Cu / P, io = K < P ? O - O * K / P : 0, D = B + iu + io;
+    return { los: 2, q: `A company has <b>${f(B, 0)} million</b> basic shares and an average share price of <b>£${f(P, 2)}</b>. It has <b>${f(U, 2)} million</b> unvested share units with an average unrecognised cost of <b>£${f(Cu, 1)} million</b>, and <b>${f(O, 2)} million</b> vested options with an exercise price of <b>£${f(K, 2)}</b>. How many extra shares come from the units, and what are the diluted shares (millions)?`,
+      a: [{ lab: 'Extra shares from the units (m)', v: iu, tol: 0.006 }, { lab: 'Diluted shares (m)', v: D, tol: 0.011 }],
+      steps: [`Units: ${f(U, 2)} − ${f(Cu, 1)} ÷ ${f(P, 2)} = <b>${f(iu, 3)} million</b>.`,
+        K < P ? `Options: ${f(O, 2)} − ${f(O, 2)} × ${f(K, 2)} ÷ ${f(P, 2)} = ${f(io, 3)} million. Diluted = ${f(B, 0)} + ${f(iu, 3)} + ${f(io, 3)} = <b>${f(D, 3)} million</b>.`
+              : `Options: the strike of £${f(K, 2)} is above the average price, so they are anti-dilutive and left out. Diluted = ${f(B, 0)} + ${f(iu, 3)} = <b>${f(D, 3)} million</b>.`],
+      keys: `${U} [−] [(] ${Cu} [÷] ${P} [)] [=]` + (K < P ? `; then ${O} [−] [(] ${O} [×] ${K} [÷] ${P} [)] [=]` : ''),
+      trap: 'Unrecognised cost counts as proceeds; an option with a strike above the average price is left out.' };
+  },
+  val() {
+    const SB = R(10, 80, 5), F = SB + R(80, 500, 10), W = pick([0.08, 0.085, 0.09, 0.095, 0.1]), g = pick([0.02, 0.025, 0.03, 0.035, 0.04]);
+    const EV = (F - SB) / (W - g), ND = +(EV * R(0.15, 0.4, 0.01)).toFixed(0), DEF = +(EV * R(0.03, 0.12, 0.01)).toFixed(0), SH = R(50, 400, 5);
+    const ps = (EV - ND - DEF) / SH;
+    return { los: 3, q: `Next year's free cash flow to the firm is <b>${f(F, 0)}</b>, after adding back share-based pay of <b>${f(SB, 0)}</b>; pension service cost is already deducted, and no net interest is included. The cost of capital is <b>${f(W * 100, 1)}%</b> and growth <b>${f(g * 100, 1)}%</b>. Net debt is <b>${f(ND, 0)}</b>, the pension deficit is <b>${f(DEF, 0)}</b>, and there are <b>${f(SH, 0)} million</b> diluted shares. What are the enterprise value and the value per share?`,
+      a: [{ lab: 'Enterprise value', v: EV, tol: 0.6 }, { lab: 'Value per share', v: ps, tol: 0.006 }],
+      steps: [`Deduct the share-based pay: ${f(F, 0)} − ${f(SB, 0)} = ${f(F - SB, 0)}; EV = ${f(F - SB, 0)} ÷ (${f(W, 3)} − ${f(g, 3)}) = <b>${f(EV, 2)}</b>.`,
+        `Equity = ${f(EV, 2)} − ${f(ND, 0)} − ${f(DEF, 0)} = ${f(EV - ND - DEF, 2)}; per share = <b>${f(ps, 2)}</b>.`],
+      keys: `[(] ${F} [−] ${SB} [)] [÷] [(] ${W} [−] ${g} [)] [=]; then [−] ${ND} [−] ${DEF} [=] [÷] ${SH} [=]`,
+      trap: 'Deduct future share pay from free cash flow and the pension deficit from the value; divide by diluted shares.' };
+  },
+  dbo() {
+    let O, r, SC, act, PD, A, RET, CON, O1, A1;
+    do {
+      O = R(500, 5000, 50); r = pick([0.035, 0.04, 0.045, 0.05, 0.055]); SC = +(O * R(0.02, 0.05, 0.005)).toFixed(0); act = +(O * R(-0.04, 0.06, 0.005)).toFixed(0);
+      PD = +(O * R(0.03, 0.07, 0.005)).toFixed(0); A = +(O * R(0.7, 0.92, 0.01)).toFixed(0); RET = +(A * R(-0.02, 0.1, 0.005)).toFixed(0); CON = +(SC * R(0.8, 2, 0.1)).toFixed(0);
+      O1 = O + SC + r * O + act - PD; A1 = A + RET + CON - PD;
+    } while (O1 - A1 < 20);
+    return { los: 4, q: `A plan starts the year with an obligation of <b>${f(O, 0)}</b> and assets of <b>${f(A, 0)}</b>. The discount rate is <b>${f(r * 100, 1)}%</b>. Service cost is <b>${f(SC, 0)}</b>, the actuarial ${act >= 0 ? 'loss' : 'gain'} is <b>${f(Math.abs(act), 0)}</b>, benefits paid are <b>${f(PD, 0)}</b>, the actual return is <b>${f(RET, 0)}</b> and contributions are <b>${f(CON, 0)}</b>. What are the obligation and the net liability at year-end?`,
+      a: [{ lab: 'Obligation at year-end', v: O1, tol: 0.6 }, { lab: 'Net liability at year-end', v: O1 - A1, tol: 0.6 }],
+      steps: [`Obligation = ${f(O, 0)} + ${f(SC, 0)} + ${f(r * 100, 1)}% × ${f(O, 0)} ${act >= 0 ? '+' : '−'} ${f(Math.abs(act), 0)} − ${f(PD, 0)} = <b>${f(O1, 1)}</b>.`,
+        `Assets = ${f(A, 0)} + ${f(RET, 0)} + ${f(CON, 0)} − ${f(PD, 0)} = ${f(A1, 0)}; net liability = <b>${f(O1 - A1, 1)}</b>.`],
+      keys: `${O} [×] ${+(1 + r).toFixed(3)} [+] ${SC} ${act >= 0 ? '[+] ' + act : '[−] ' + (-act)} [−] ${PD} [=]; then ${A} ${RET >= 0 ? '[+] ' + RET : '[−] ' + (-RET)} [+] ${CON} [−] ${PD} [=]`,
+      trap: 'Interest cost is the rate on the opening obligation; benefits paid come out of both sides.' };
+  },
+  cost() {
+    let O, A, r, er, SC, AM, ip, gp;
+    do {
+      O = R(800, 6000, 50); A = +(O * R(0.7, 0.98, 0.01)).toFixed(0); r = pick([0.035, 0.04, 0.045, 0.05]); er = +(r + pick([0.01, 0.015, 0.02, 0.025])).toFixed(3);
+      SC = +(O * R(0.02, 0.05, 0.005)).toFixed(0); AM = +(O * R(0, 0.01, 0.001)).toFixed(0);
+      ip = SC + r * (O - A); gp = SC + r * O - er * A + AM;
+    } while (gp < 5);
+    return { los: 4, q: `A plan has an opening obligation of <b>${f(O, 0)}</b> and plan assets of <b>${f(A, 0)}</b>. The discount rate is <b>${f(r * 100, 1)}%</b> and the expected return <b>${f(er * 100, 1)}%</b>. Service cost is <b>${f(SC, 0)}</b>, and US GAAP amortisation from OCI is <b>${f(AM, 0)}</b>. What is the pension cost in profit under IFRS, and under US GAAP?`,
+      a: [{ lab: 'IFRS cost in profit', v: ip, tol: 0.06 }, { lab: 'US GAAP cost in profit', v: gp, tol: 0.06 }],
+      steps: [`IFRS = ${f(SC, 0)} + ${f(r * 100, 1)}% × (${f(O, 0)} − ${f(A, 0)}) = <b>${f(ip, 2)}</b>.`,
+        `US GAAP = ${f(SC, 0)} + ${f(r * 100, 1)}% × ${f(O, 0)} − ${f(er * 100, 1)}% × ${f(A, 0)} + ${f(AM, 0)} = <b>${f(gp, 2)}</b>.`],
+      keys: `[(] ${O} [−] ${A} [)] [×] ${r} [+] ${SC} [=]; then ${O} [×] ${r} [−] [(] ${A} [×] ${er} [)] [+] ${SC} [+] ${AM} [=]`,
+      trap: 'IFRS: one rate, on the net. US GAAP: interest on the whole obligation, less the expected return, plus amortisation.' };
+  },
+};
+const NAMES = {"sbc": "Share award expense", "forf": "A change in forfeitures", "cash": "Cash-settled rights", "tax": "Windfall or shortfall", "tsm": "Diluted shares", "val": "Valuation with share pay and a pension", "dbo": "Rolling the plan forward", "cost": "Pension cost: IFRS and US GAAP"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['Employee Compensation calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>
