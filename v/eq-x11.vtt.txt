@@ -1,0 +1,1293 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.125
+Evaluating Quality of Financial Reports, LOS 11: exam cases.
+
+2
+00:00:05.745 --> 00:00:09.251
+The LOS: evaluate the balance sheet quality of a company.
+
+3
+00:00:09.871 --> 00:00:12.985
+In plain words: adjust the balance sheet for what
+
+4
+00:00:12.985 --> 00:00:16.226
+is missing or mismeasured, then recompute leverage.
+
+5
+00:00:16.226 --> 00:00:20.675
+Add commitments at their present value and guarantees at their amount;
+
+6
+00:00:20.675 --> 00:00:25.060
+take goodwill out for tangible ratios; move a LIFO company to FIFO by
+
+7
+00:00:25.060 --> 00:00:29.382
+adding the reserve to inventory and the after-tax reserve to equity.
+
+8
+00:00:30.002 --> 00:00:34.685
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+9
+00:00:34.685 --> 00:00:39.434
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+10
+00:00:39.434 --> 00:00:44.313
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+11
+00:00:46.283 --> 00:00:47.702
+Adjusted debt-to-equity.
+
+12
+00:00:47.702 --> 00:00:49.416
+Present value, not the total.
+
+13
+00:00:50.036 --> 00:00:51.507
+Debt to tangible equity.
+
+14
+00:00:51.507 --> 00:00:53.469
+Goodwill is the first to vanish.
+
+15
+00:00:54.089 --> 00:00:54.975
+LIFO to FIFO.
+
+16
+00:00:54.975 --> 00:00:57.972
+Split the reserve between owners and taxman.
+
+17
+00:00:59.142 --> 00:01:03.820
+A take-or-pay contract is debt-like: add the present value of its payments.
+
+18
+00:01:03.820 --> 00:01:06.501
+To remember it: PV of the payments goes on.
+
+19
+00:01:07.121 --> 00:01:10.199
+The payments are at the end of each year unless
+
+20
+00:01:10.199 --> 00:01:13.145
+the case says otherwise: an ordinary annuity.
+
+21
+00:01:13.145 --> 00:01:15.829
+To remember it: End of year: no ×(1 + r).
+
+22
+00:01:16.449 --> 00:01:21.931
+The LIFO reserve raises current assets in full, but equity only after tax.
+
+23
+00:01:21.931 --> 00:01:25.561
+To remember it: Owners get (1 − t), the taxman t.
+
+24
+00:01:26.181 --> 00:01:30.308
+Adding hidden debt raises leverage; moving to FIFO lowers it.
+
+25
+00:01:30.308 --> 00:01:32.811
+To remember it: Debt up vs equity up.
+
+26
+00:01:33.981 --> 00:01:40.066
+When it says “present value of the commitment”: N, I/Y, PMT, FV 0, CPT PV.
+
+27
+00:01:40.686 --> 00:01:45.177
+When it says “adjusted debt-to-equity”: Add the PV to debt; equity unchanged.
+
+28
+00:01:45.797 --> 00:01:49.961
+When it says “debt to tangible equity”: Take goodwill out of the denominator.
+
+29
+00:01:50.581 --> 00:01:57.095
+When it says “on a FIFO basis”: Inventory + reserve; equity + reserve × (1 − t).
+
+30
+00:01:58.265 --> 00:02:01.746
+LOS 10: the indicators that point to these adjustments.
+
+31
+00:02:02.366 --> 00:02:07.426
+Integration LOS 3 and 5: comparability and balance sheet modifications.
+
+32
+00:02:08.046 --> 00:02:11.965
+Level I FSA: LIFO, leases and the time value of money.
+
+33
+00:02:12.585 --> 00:02:15.648
+Credit analysis: leverage ratios in ratings.
+
+34
+00:02:16.818 --> 00:02:18.691
+Case 1: Redbourn Airlines.
+
+35
+00:02:18.691 --> 00:02:22.799
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+36
+00:02:23.419 --> 00:02:26.386
+Read the four questions first, so you know what to hunt for.
+
+37
+00:02:27.006 --> 00:02:30.632
+Then read the case once, marking the numbers each question needs.
+
+38
+00:02:31.252 --> 00:02:33.154
+Budget 3 minutes a question.
+
+39
+00:02:33.154 --> 00:02:37.842
+A long calculation can take 4; a concept question should take 1 or 2.
+
+40
+00:02:38.462 --> 00:02:39.784
+Stuck after 4 minutes?
+
+41
+00:02:39.784 --> 00:02:41.826
+Pick your best answer and move on.
+
+42
+00:02:41.826 --> 00:02:44.168
+There is no penalty for a wrong answer.
+
+43
+00:02:45.338 --> 00:02:46.509
+Redbourn Airlines.
+
+44
+00:02:46.509 --> 00:02:50.604
+The present value of a take-or-pay contract, adjusted leverage,
+
+45
+00:02:50.604 --> 00:02:55.415
+debt to tangible equity, and which quality attribute the adjustment fixes.
+
+46
+00:02:56.035 --> 00:02:57.386
+Read the whole case now.
+
+47
+00:02:57.386 --> 00:03:00.088
+Pause the video if you need longer on this page.
+
+48
+00:03:02.758 --> 00:03:04.151
+And the four questions.
+
+49
+00:03:04.151 --> 00:03:07.544
+Do them now, at exam pace: about 12 minutes for the set.
+
+50
+00:03:08.714 --> 00:03:12.321
+Here is the whole case and all four questions on one screen.
+
+51
+00:03:12.321 --> 00:03:15.025
+Pause the video now and do them at exam pace.
+
+52
+00:03:15.025 --> 00:03:19.052
+Write down your answers, and how sure you are, before you carry on.
+
+53
+00:03:23.672 --> 00:03:23.944
+Done?
+
+54
+00:03:23.944 --> 00:03:27.536
+Let's go through it together, the way you'd tackle it in the exam.
+
+55
+00:03:29.006 --> 00:03:30.671
+Let's read the case together.
+
+56
+00:03:30.671 --> 00:03:34.290
+As we go, I'll mark what matters, and which question it is for.
+
+57
+00:03:35.310 --> 00:03:37.879
+Paragraph 1: debt, equity and goodwill.
+
+58
+00:03:38.799 --> 00:03:41.468
+Paragraph 2: payments, timing and the rate.
+
+59
+00:03:42.388 --> 00:03:43.242
+Paragraph 3.
+
+60
+00:03:43.242 --> 00:03:46.798
+Mark: brings onto the balance sheet an obligation.
+
+61
+00:03:46.798 --> 00:03:48.434
+That is for Question 4.
+
+62
+00:03:49.354 --> 00:03:51.011
+That is everything we need.
+
+63
+00:03:51.011 --> 00:03:52.606
+Now, question by question.
+
+64
+00:03:54.176 --> 00:03:55.519
+Question 1.
+
+65
+00:03:55.519 --> 00:04:05.284
+The present value of the take-or-pay contract is closest to: A, $406.47 million.
+
+66
+00:04:05.284 --> 00:04:07.603
+B, $434.92 million.
+
+67
+00:04:07.603 --> 00:04:09.922
+C, $480.00 million.
+
+68
+00:04:10.542 --> 00:04:12.834
+So what is it really asking?
+
+69
+00:04:12.834 --> 00:04:16.026
+Four end-of-year payments of 120 at 7%.
+
+70
+00:04:16.646 --> 00:04:17.686
+Where do we look?
+
+71
+00:04:17.686 --> 00:04:18.419
+Paragraph 2.
+
+72
+00:04:19.039 --> 00:04:20.508
+So, the numbers we need.
+
+73
+00:04:21.128 --> 00:04:26.716
+Payments: $120m a year, 4 years, end of year, from paragraph 2.
+
+74
+00:04:27.336 --> 00:04:29.755
+Rate: 7%, from paragraph 2.
+
+75
+00:04:30.925 --> 00:04:32.140
+The formula.
+
+76
+00:04:32.140 --> 00:04:37.103
+PV = PMT × [1 − (1 + r) to the power of −N ] ÷ r.
+
+77
+00:04:37.103 --> 00:04:40.648
+And our numbers are right under it.
+
+78
+00:04:41.268 --> 00:04:42.130
+Your turn first.
+
+79
+00:04:42.130 --> 00:04:46.225
+Have a go with these numbers, then press play and we will check it together.
+
+80
+00:04:49.345 --> 00:04:50.809
+Right, here's how I'd work it.
+
+81
+00:04:51.628 --> 00:05:02.578
+PV = 120 × [1 − 1.07⁻⁴] ÷ 0.07 = 406.47
+
+82
+00:05:03.748 --> 00:05:04.982
+Which one would you pick?
+
+83
+00:05:04.982 --> 00:05:06.610
+Let us check each option in turn.
+
+84
+00:05:08.430 --> 00:05:13.131
+A is correct because four end-of-year payments
+
+85
+00:05:13.131 --> 00:05:17.320
+of 120 discounted at 7% are worth 406.47.
+
+86
+00:05:17.940 --> 00:05:21.783
+B is incorrect because $434.92 million treats
+
+87
+00:05:21.783 --> 00:05:25.711
+the payments as due at the start of each year.
+
+88
+00:05:26.331 --> 00:05:31.776
+C is incorrect because $480 million is the undiscounted total.
+
+89
+00:05:32.396 --> 00:05:33.655
+So the answer is A.
+
+90
+00:05:34.275 --> 00:05:37.262
+Remember it: End of year: no ×(1 + r).
+
+91
+00:05:37.882 --> 00:05:39.549
+Time: 45 seconds.
+
+92
+00:05:41.319 --> 00:05:42.517
+Question 2.
+
+93
+00:05:42.517 --> 00:05:49.482
+Redbourn’s adjusted debt-to-equity ratio is closest to: A, 1.50.
+
+94
+00:05:49.482 --> 00:05:50.353
+B, 1.90.
+
+95
+00:05:50.353 --> 00:05:51.224
+C, 1.84.
+
+96
+00:05:51.844 --> 00:05:53.561
+So what is it really asking?
+
+97
+00:05:53.561 --> 00:05:55.524
+Add the PV to debt, over equity.
+
+98
+00:05:56.144 --> 00:05:57.230
+Where do we look?
+
+99
+00:05:57.230 --> 00:05:57.996
+Paragraph 1.
+
+100
+00:05:58.616 --> 00:06:00.085
+So, the numbers we need.
+
+101
+00:06:00.705 --> 00:06:04.252
+Debt: $1,800m, from paragraph 1.
+
+102
+00:06:04.872 --> 00:06:08.500
+Equity: $1,200m, from paragraph 1.
+
+103
+00:06:09.120 --> 00:06:12.985
+PV: 406.47, from question 1.
+
+104
+00:06:14.155 --> 00:06:15.243
+The formula.
+
+105
+00:06:15.243 --> 00:06:18.507
+Adjusted D/E = (debt + PV) ÷ equity.
+
+106
+00:06:18.507 --> 00:06:21.681
+And our numbers are right under it.
+
+107
+00:06:22.301 --> 00:06:23.163
+Your turn first.
+
+108
+00:06:23.163 --> 00:06:27.258
+Have a go with these numbers, then press play and we will check it together.
+
+109
+00:06:30.378 --> 00:06:31.841
+Right, here's how I'd work it.
+
+110
+00:06:32.661 --> 00:06:40.568
+(1,800 + 406.47) ÷ 1,200 = 1.84
+
+111
+00:06:41.738 --> 00:06:42.971
+Which one would you pick?
+
+112
+00:06:42.971 --> 00:06:44.600
+Let us check each option in turn.
+
+113
+00:06:46.420 --> 00:06:50.083
+A is incorrect because 1.50 leaves the contract out.
+
+114
+00:06:50.703 --> 00:06:55.884
+B is incorrect because 1.90 adds the undiscounted 480.
+
+115
+00:06:56.504 --> 00:07:05.873
+C is correct because (1,800 + 406.47) ÷ 1,200 = 1.84.
+
+116
+00:07:06.493 --> 00:07:07.764
+So the answer is C.
+
+117
+00:07:08.384 --> 00:07:10.796
+Remember it: PV of the payments goes on.
+
+118
+00:07:11.416 --> 00:07:12.775
+Time: 30 seconds.
+
+119
+00:07:14.545 --> 00:07:15.659
+Question 3.
+
+120
+00:07:15.659 --> 00:07:22.444
+Redbourn’s adjusted debt to tangible equity is closest to: A, 1.84.
+
+121
+00:07:22.444 --> 00:07:23.254
+B, 2.45.
+
+122
+00:07:23.254 --> 00:07:24.064
+C, 2.00.
+
+123
+00:07:24.684 --> 00:07:26.214
+So what is it really asking?
+
+124
+00:07:26.214 --> 00:07:27.744
+Take goodwill out of equity.
+
+125
+00:07:28.364 --> 00:07:29.450
+Where do we look?
+
+126
+00:07:29.450 --> 00:07:30.216
+Paragraph 1.
+
+127
+00:07:30.836 --> 00:07:32.305
+So, the numbers we need.
+
+128
+00:07:32.925 --> 00:07:36.225
+Goodwill: $300m, from paragraph 1.
+
+129
+00:07:36.845 --> 00:07:41.768
+Adjusted debt: 2,206.47, from question 2.
+
+130
+00:07:42.938 --> 00:07:43.813
+The formula.
+
+131
+00:07:43.813 --> 00:07:45.781
+Debt ÷ (equity − goodwill).
+
+132
+00:07:45.781 --> 00:07:48.331
+And our numbers are right under it.
+
+133
+00:07:48.951 --> 00:07:49.813
+Your turn first.
+
+134
+00:07:49.813 --> 00:07:53.908
+Have a go with these numbers, then press play and we will check it together.
+
+135
+00:07:57.028 --> 00:07:58.492
+Right, here's how I'd work it.
+
+136
+00:07:59.312 --> 00:08:04.901
+First, tangible equity = 1,200 − 300 = 900.
+
+137
+00:08:05.521 --> 00:08:12.509
+Then, 2,206.47 ÷ 900 = 2.45
+
+138
+00:08:13.679 --> 00:08:14.912
+Which one would you pick?
+
+139
+00:08:14.912 --> 00:08:16.541
+Let us check each option in turn.
+
+140
+00:08:18.361 --> 00:08:22.216
+A is incorrect because 1.84 keeps goodwill in equity.
+
+141
+00:08:22.836 --> 00:08:32.451
+B is correct because adjusted debt of 2,206.47 over tangible equity of 900 is 2.45.
+
+142
+00:08:33.071 --> 00:08:37.257
+C is incorrect because 2.00 uses reported debt, without the contract.
+
+143
+00:08:37.877 --> 00:08:39.181
+So the answer is B.
+
+144
+00:08:39.801 --> 00:08:42.172
+Remember it: Goodwill is the first to vanish.
+
+145
+00:08:42.792 --> 00:08:44.151
+Time: 30 seconds.
+
+146
+00:08:45.921 --> 00:08:46.714
+Question 4.
+
+147
+00:08:46.714 --> 00:08:52.268
+Barton’s adjustment mainly improves which attribute of balance sheet quality?
+
+148
+00:08:52.268 --> 00:08:53.855
+A, Clear presentation.
+
+149
+00:08:53.855 --> 00:08:55.586
+B, Unbiased measurement.
+
+150
+00:08:55.586 --> 00:08:56.740
+C, Completeness.
+
+151
+00:08:57.360 --> 00:08:59.020
+So what is it really asking?
+
+152
+00:08:59.020 --> 00:09:02.637
+Was the obligation mismeasured, hidden in a line, or missing?
+
+153
+00:09:03.257 --> 00:09:04.331
+Where do we look?
+
+154
+00:09:04.331 --> 00:09:05.089
+Paragraph 3.
+
+155
+00:09:06.259 --> 00:09:06.743
+The rule.
+
+156
+00:09:06.743 --> 00:09:08.733
+Adding what is missing: completeness.
+
+157
+00:09:09.353 --> 00:09:10.215
+Your turn first.
+
+158
+00:09:10.215 --> 00:09:14.310
+Have a go with these numbers, then press play and we will check it together.
+
+159
+00:09:17.430 --> 00:09:18.893
+Right, here's how I'd work it.
+
+160
+00:09:19.713 --> 00:09:22.472
+First, the contract was not on the balance sheet at all.
+
+161
+00:09:23.092 --> 00:09:25.092
+Then, adding it fixes completeness.
+
+162
+00:09:26.262 --> 00:09:27.496
+Which one would you pick?
+
+163
+00:09:27.496 --> 00:09:29.124
+Let us check each option in turn.
+
+164
+00:09:30.944 --> 00:09:34.611
+A is incorrect because the obligation was not shown anywhere,
+
+165
+00:09:34.611 --> 00:09:36.656
+so it is not a presentation issue.
+
+166
+00:09:37.276 --> 00:09:41.582
+B is incorrect because the obligation was not mismeasured; it was missing.
+
+167
+00:09:42.202 --> 00:09:44.583
+C is correct because bringing a committed
+
+168
+00:09:44.583 --> 00:09:47.602
+obligation onto the balance sheet makes it complete.
+
+169
+00:09:48.222 --> 00:09:49.492
+So the answer is C.
+
+170
+00:09:50.112 --> 00:09:52.912
+Remember it: Off the balance sheet is not off the risk.
+
+171
+00:09:53.532 --> 00:09:54.982
+Time: 15 seconds.
+
+172
+00:09:56.752 --> 00:09:57.538
+That's case 1.
+
+173
+00:09:57.538 --> 00:09:59.392
+Check your answers against these.
+
+174
+00:10:00.012 --> 00:10:01.542
+Here is what this case trained.
+
+175
+00:10:03.712 --> 00:10:05.516
+Case 2: Penhaligon Foods.
+
+176
+00:10:05.516 --> 00:10:09.629
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+177
+00:10:10.249 --> 00:10:14.062
+Same routine: questions first, then the case, 3 minutes a question.
+
+178
+00:10:15.232 --> 00:10:16.354
+Penhaligon Foods.
+
+179
+00:10:16.354 --> 00:10:19.783
+Equity on FIFO, the current ratio, leverage with the
+
+180
+00:10:19.783 --> 00:10:23.345
+guarantee added, and which adjustment lowers leverage.
+
+181
+00:10:23.965 --> 00:10:25.316
+Read the whole case now.
+
+182
+00:10:25.316 --> 00:10:28.017
+Pause the video if you need longer on this page.
+
+183
+00:10:30.687 --> 00:10:32.081
+And the four questions.
+
+184
+00:10:32.081 --> 00:10:35.474
+Do them now, at exam pace: about 12 minutes for the set.
+
+185
+00:10:36.644 --> 00:10:40.250
+Here is the whole case and all four questions on one screen.
+
+186
+00:10:40.250 --> 00:10:42.955
+Pause the video now and do them at exam pace.
+
+187
+00:10:42.955 --> 00:10:46.982
+Write down your answers, and how sure you are, before you carry on.
+
+188
+00:10:51.602 --> 00:10:51.874
+Done?
+
+189
+00:10:51.874 --> 00:10:55.465
+Let's go through it together, the way you'd tackle it in the exam.
+
+190
+00:10:56.935 --> 00:10:58.601
+Let's read the case together.
+
+191
+00:10:58.601 --> 00:11:02.220
+As we go, I'll mark what matters, and which question it is for.
+
+192
+00:11:03.240 --> 00:11:06.485
+Paragraph 2: the reserve, the tax rate and the balance sheet.
+
+193
+00:11:07.405 --> 00:11:09.210
+Paragraph 3: a guarantee.
+
+194
+00:11:10.130 --> 00:11:12.685
+Paragraph 4: where the deferred tax goes.
+
+195
+00:11:13.605 --> 00:11:15.261
+That is everything we need.
+
+196
+00:11:15.261 --> 00:11:16.856
+Now, question by question.
+
+197
+00:11:18.426 --> 00:11:19.977
+Question 5.
+
+198
+00:11:19.977 --> 00:11:29.844
+On a FIFO basis, Penhaligon’s equity is closest to: A, $1,545 million.
+
+199
+00:11:29.844 --> 00:11:32.382
+B, $1,635 million.
+
+200
+00:11:32.382 --> 00:11:34.919
+C, $1,680 million.
+
+201
+00:11:35.539 --> 00:11:37.244
+So what is it really asking?
+
+202
+00:11:37.244 --> 00:11:38.827
+Add the reserve after tax.
+
+203
+00:11:39.447 --> 00:11:40.487
+Where do we look?
+
+204
+00:11:40.487 --> 00:11:41.221
+Paragraph 2.
+
+205
+00:11:41.841 --> 00:11:43.309
+So, the numbers we need.
+
+206
+00:11:43.929 --> 00:11:48.075
+LIFO reserve: $180m, from paragraph 2.
+
+207
+00:11:48.695 --> 00:11:51.447
+Tax: 25%, from paragraph 2.
+
+208
+00:11:52.067 --> 00:11:55.793
+Equity: $1,500m, from paragraph 2.
+
+209
+00:11:56.963 --> 00:11:57.845
+The formula.
+
+210
+00:11:57.845 --> 00:11:59.828
+Equity + reserve × (1 − t).
+
+211
+00:11:59.828 --> 00:12:02.399
+And our numbers are right under it.
+
+212
+00:12:03.019 --> 00:12:03.881
+Your turn first.
+
+213
+00:12:03.881 --> 00:12:07.976
+Have a go with these numbers, then press play and we will check it together.
+
+214
+00:12:11.096 --> 00:12:12.559
+Right, here's how I'd work it.
+
+215
+00:12:13.379 --> 00:12:18.842
+First, 180 × 0.75 = 135.
+
+216
+00:12:19.462 --> 00:12:26.916
+Then, 1,500 + 135 = $1,635 million
+
+217
+00:12:28.086 --> 00:12:29.320
+Which one would you pick?
+
+218
+00:12:29.320 --> 00:12:30.948
+Let us check each option in turn.
+
+219
+00:12:32.768 --> 00:12:39.971
+A is incorrect because $1,545 million adds only the tax part of the reserve.
+
+220
+00:12:40.591 --> 00:12:46.091
+B is correct because equity rises by the
+
+221
+00:12:46.091 --> 00:12:52.417
+reserve after tax: 1,500 + 180 × 0.75 = 1,635.
+
+222
+00:12:53.037 --> 00:12:59.826
+C is incorrect because $1,680 million adds the whole reserve, ignoring tax.
+
+223
+00:13:00.446 --> 00:13:01.750
+So the answer is B.
+
+224
+00:13:02.370 --> 00:13:04.672
+Remember it: Owners get (1 − t).
+
+225
+00:13:05.292 --> 00:13:06.651
+Time: 30 seconds.
+
+226
+00:13:08.421 --> 00:13:09.700
+Question 6.
+
+227
+00:13:09.700 --> 00:13:17.488
+On a FIFO basis, Penhaligon’s current ratio is closest to: A, 1.50.
+
+228
+00:13:17.488 --> 00:13:18.418
+B, 1.67.
+
+229
+00:13:18.418 --> 00:13:19.348
+C, 1.73.
+
+230
+00:13:19.968 --> 00:13:21.773
+So what is it really asking?
+
+231
+00:13:21.773 --> 00:13:26.350
+Inventory rises by the full reserve; current liabilities do not change.
+
+232
+00:13:26.970 --> 00:13:28.043
+Where do we look?
+
+233
+00:13:28.043 --> 00:13:29.243
+Paragraphs 2 and 4.
+
+234
+00:13:29.863 --> 00:13:31.331
+So, the numbers we need.
+
+235
+00:13:31.951 --> 00:13:36.002
+Current assets: $1,200m, from paragraph 2.
+
+236
+00:13:36.622 --> 00:13:40.501
+Current liabilities: $800m, from paragraph 2.
+
+237
+00:13:41.671 --> 00:13:42.247
+The rule.
+
+238
+00:13:42.247 --> 00:13:43.527
+Inventory + reserve.
+
+239
+00:13:43.527 --> 00:13:45.766
+And our numbers are right under it.
+
+240
+00:13:46.386 --> 00:13:47.248
+Your turn first.
+
+241
+00:13:47.248 --> 00:13:51.343
+Have a go with these numbers, then press play and we will check it together.
+
+242
+00:13:54.463 --> 00:13:55.926
+Right, here's how I'd work it.
+
+243
+00:13:56.746 --> 00:14:05.918
+First, current assets = 1,200 + 180 = 1,380; current liabilities stay 800.
+
+244
+00:14:06.538 --> 00:14:12.349
+Then, 1,380 ÷ 800 = 1.73
+
+245
+00:14:13.519 --> 00:14:14.753
+Which one would you pick?
+
+246
+00:14:14.753 --> 00:14:16.381
+Let us check each option in turn.
+
+247
+00:14:18.201 --> 00:14:22.267
+A is incorrect because 1.50 is the LIFO current ratio.
+
+248
+00:14:22.887 --> 00:14:27.497
+B is incorrect because 1.67 adds only the after-tax reserve
+
+249
+00:14:27.497 --> 00:14:31.793
+to current assets; inventory rises by the full reserve.
+
+250
+00:14:32.413 --> 00:14:42.349
+C is correct because inventory rises by 180, so 1,380 ÷ 800 = 1.73.
+
+251
+00:14:42.969 --> 00:14:44.240
+So the answer is C.
+
+252
+00:14:44.860 --> 00:14:47.528
+Remember it: Inventory takes the whole reserve.
+
+253
+00:14:48.148 --> 00:14:49.507
+Time: 30 seconds.
+
+254
+00:14:51.277 --> 00:14:52.370
+Question 7.
+
+255
+00:14:52.370 --> 00:14:57.143
+With both the FIFO adjustment and the guarantee,
+
+256
+00:14:57.143 --> 00:15:02.810
+Penhaligon’s debt-to-equity ratio is closest to: A, 0.55.
+
+257
+00:15:02.810 --> 00:15:03.606
+B, 0.61.
+
+258
+00:15:03.606 --> 00:15:04.401
+C, 0.67.
+
+259
+00:15:05.021 --> 00:15:06.798
+So what is it really asking?
+
+260
+00:15:06.798 --> 00:15:09.463
+Debt plus the guarantee, over FIFO equity.
+
+261
+00:15:10.083 --> 00:15:11.135
+Where do we look?
+
+262
+00:15:11.135 --> 00:15:12.310
+Paragraphs 2 and 3.
+
+263
+00:15:12.930 --> 00:15:14.399
+So, the numbers we need.
+
+264
+00:15:15.019 --> 00:15:18.028
+Debt: $900m, from paragraph 2.
+
+265
+00:15:18.648 --> 00:15:21.944
+Guarantee: $100m, from paragraph 3.
+
+266
+00:15:22.564 --> 00:15:28.070
+FIFO equity: $1,635m, from question 5.
+
+267
+00:15:29.240 --> 00:15:30.125
+The formula.
+
+268
+00:15:30.125 --> 00:15:32.561
+(Debt + guarantee) ÷ FIFO equity.
+
+269
+00:15:32.561 --> 00:15:35.145
+And our numbers are right under it.
+
+270
+00:15:35.765 --> 00:15:36.627
+Your turn first.
+
+271
+00:15:36.627 --> 00:15:40.721
+Have a go with these numbers, then press play and we will check it together.
+
+272
+00:15:43.841 --> 00:15:45.305
+Right, here's how I'd work it.
+
+273
+00:15:46.125 --> 00:15:51.252
+First, debt = 900 + 100 = 1,000.
+
+274
+00:15:51.252 --> 00:15:53.656
+Equity = 1,635.
+
+275
+00:15:54.276 --> 00:16:00.359
+Then, 1,000 ÷ 1,635 = 0.61
+
+276
+00:16:01.529 --> 00:16:02.762
+Which one would you pick?
+
+277
+00:16:02.762 --> 00:16:04.391
+Let us check each option in turn.
+
+278
+00:16:06.211 --> 00:16:12.263
+A is incorrect because 0.55 makes the FIFO adjustment but leaves out the guarantee.
+
+279
+00:16:12.883 --> 00:16:21.752
+B is correct because adjusted debt of 1,000 over FIFO equity of 1,635 is 0.61.
+
+280
+00:16:22.372 --> 00:16:27.918
+C is incorrect because 0.67 adds the guarantee but keeps LIFO equity.
+
+281
+00:16:28.538 --> 00:16:29.841
+So the answer is B.
+
+282
+00:16:30.461 --> 00:16:32.632
+Remember it: Debt up vs equity up.
+
+283
+00:16:33.252 --> 00:16:34.611
+Time: 30 seconds.
+
+284
+00:16:36.381 --> 00:16:37.165
+Question 8.
+
+285
+00:16:37.165 --> 00:16:41.937
+Which adjustment, on its own, makes Penhaligon look less leveraged?
+
+286
+00:16:41.937 --> 00:16:43.931
+A, Moving from LIFO to FIFO.
+
+287
+00:16:43.931 --> 00:16:46.211
+B, Adding the guarantee to debt.
+
+288
+00:16:46.211 --> 00:16:47.778
+C, Neither adjustment.
+
+289
+00:16:48.398 --> 00:16:50.025
+So what is it really asking?
+
+290
+00:16:50.025 --> 00:16:52.756
+Which one raises equity, and which raises debt?
+
+291
+00:16:53.376 --> 00:16:54.428
+Where do we look?
+
+292
+00:16:54.428 --> 00:16:55.604
+Paragraphs 2 and 3.
+
+293
+00:16:56.774 --> 00:16:57.338
+The rule.
+
+294
+00:16:57.338 --> 00:16:59.659
+FIFO: equity up · guarantee: debt up.
+
+295
+00:17:00.279 --> 00:17:01.141
+Your turn first.
+
+296
+00:17:01.141 --> 00:17:05.236
+Have a go with these numbers, then press play and we will check it together.
+
+297
+00:17:08.356 --> 00:17:09.819
+Right, here's how I'd work it.
+
+298
+00:17:10.639 --> 00:17:14.690
+First, FIFO adds the after-tax reserve to equity,
+
+299
+00:17:14.690 --> 00:17:17.914
+lowering debt-to-equity (0.60 to 0.55).
+
+300
+00:17:18.534 --> 00:17:21.257
+Then, the guarantee adds debt, raising it.
+
+301
+00:17:21.257 --> 00:17:23.461
+So moving to FIFO lowers leverage.
+
+302
+00:17:24.631 --> 00:17:25.865
+Which one would you pick?
+
+303
+00:17:25.865 --> 00:17:27.493
+Let us check each option in turn.
+
+304
+00:17:29.313 --> 00:17:32.390
+A is correct because moving to FIFO raises equity
+
+305
+00:17:32.390 --> 00:17:35.404
+while leaving debt unchanged, so leverage falls.
+
+306
+00:17:36.024 --> 00:17:40.691
+B is incorrect because adding the guarantee raises debt, so leverage rises.
+
+307
+00:17:41.311 --> 00:17:45.390
+C is incorrect because the FIFO adjustment does lower leverage.
+
+308
+00:17:46.010 --> 00:17:47.269
+So the answer is A.
+
+309
+00:17:47.889 --> 00:17:50.059
+Remember it: Debt up vs equity up.
+
+310
+00:17:50.679 --> 00:17:52.057
+Time: 20 seconds.
+
+311
+00:17:52.677 --> 00:17:53.437
+Still unsure?
+
+312
+00:17:53.437 --> 00:17:55.016
+Rewatch the lesson on this.
+
+313
+00:17:56.786 --> 00:17:57.572
+That's case 2.
+
+314
+00:17:57.572 --> 00:17:59.426
+Check your answers against these.
+
+315
+00:18:00.046 --> 00:18:01.575
+Here is what this case trained.
+
+316
+00:18:03.745 --> 00:18:05.838
+Commitments: add the present value.
+
+317
+00:18:05.838 --> 00:18:08.350
+End-of-year payments: an ordinary annuity.
+
+318
+00:18:08.970 --> 00:18:11.574
+Debt to tangible equity: take goodwill out.
+
+319
+00:18:11.574 --> 00:18:13.875
+Goodwill is the first asset to vanish.
+
+320
+00:18:14.495 --> 00:18:20.187
+LIFO to FIFO: inventory + reserve, equity + reserve × (1 − t).
+
+321
+00:18:20.807 --> 00:18:22.359
+Then recompute leverage.
+
+322
+00:18:22.359 --> 00:18:24.817
+Hidden debt raises it; FIFO lowers it.
+
+323
+00:18:25.437 --> 00:18:28.904
+Next: LOS 12, indicators of cash flow quality.
