@@ -1,0 +1,385 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:01.682
+Refresher three: leases.
+
+2
+00:00:01.682 --> 00:00:05.261
+Since 2019, a company that leases an asset, the lessee,
+
+3
+00:00:05.261 --> 00:00:08.189
+puts almost every lease on its balance sheet.
+
+4
+00:00:08.809 --> 00:00:11.182
+On the asset side, a right-of-use asset:
+
+5
+00:00:11.182 --> 00:00:14.800
+the right to use the store, or the truck, for the lease term.
+
+6
+00:00:14.800 --> 00:00:16.698
+It's depreciated over the lease.
+
+7
+00:00:17.318 --> 00:00:21.969
+On the other side, a lease liability: the present value of the lease payments.
+
+8
+00:00:21.969 --> 00:00:23.579
+It's paid down like a loan.
+
+9
+00:00:23.579 --> 00:00:25.487
+At the start, the two are equal.
+
+10
+00:00:26.107 --> 00:00:27.513
+There are exemptions.
+
+11
+00:00:27.513 --> 00:00:31.127
+Leases of twelve months or less, under both standards.
+
+12
+00:00:31.127 --> 00:00:33.671
+And low-value assets, under IFRS only.
+
+13
+00:00:34.291 --> 00:00:37.993
+So think of a lease as a loan to buy the right to use something.
+
+14
+00:00:37.993 --> 00:00:40.307
+An asset on one side, debt on the other.
+
+15
+00:00:41.677 --> 00:00:45.664
+Both standards put the same asset and liability on the balance sheet.
+
+16
+00:00:45.664 --> 00:00:49.709
+Where they differ is the income statement and the cash flow statement.
+
+17
+00:00:50.329 --> 00:00:53.200
+IFRS 16 has one model for every lease:
+
+18
+00:00:53.200 --> 00:00:57.581
+depreciation on the asset, plus interest on the liability.
+
+19
+00:00:57.581 --> 00:01:00.829
+A US GAAP finance lease works the same way.
+
+20
+00:01:01.449 --> 00:01:03.972
+But a US GAAP operating lease shows one
+
+21
+00:01:03.972 --> 00:01:07.336
+straight-line lease cost, inside operating expenses.
+
+22
+00:01:07.956 --> 00:01:12.449
+In the cash flow statement, IFRS puts the principal in financing,
+
+23
+00:01:12.449 --> 00:01:17.079
+and the interest in operating or financing, as the company chooses.
+
+24
+00:01:17.079 --> 00:01:21.364
+A US GAAP operating lease puts the whole payment in operating.
+
+25
+00:01:21.984 --> 00:01:24.933
+So, IFRS 16 is two lines, like a loan.
+
+26
+00:01:24.933 --> 00:01:27.882
+A US GAAP operating lease is one line,
+
+27
+00:01:27.882 --> 00:01:31.606
+like rent, and all of it is operating cash flow.
+
+28
+00:01:32.976 --> 00:01:34.463
+Here's a worked example.
+
+29
+00:01:34.463 --> 00:01:37.807
+Brixton Stores signs a three-year lease at 100 a year,
+
+30
+00:01:37.807 --> 00:01:41.212
+paid at the end of each year, with a five percent rate.
+
+31
+00:01:41.832 --> 00:01:48.019
+The lease liability is the present value of the three payments: 272.32.
+
+32
+00:01:48.639 --> 00:01:51.762
+On the BA II Plus: 3, N.
+
+33
+00:01:51.762 --> 00:01:53.453
+5, I slash Y.
+
+34
+00:01:53.453 --> 00:01:56.185
+100, plus minus, PMT.
+
+35
+00:01:56.185 --> 00:01:56.966
+0, FV.
+
+36
+00:01:56.966 --> 00:01:59.438
+Compute PV: 272.32.
+
+37
+00:02:00.058 --> 00:02:09.157
+Under IFRS, in year one, interest is 272.32 times five percent: 13.62.
+
+38
+00:02:09.157 --> 00:02:15.267
+Depreciation is 272.32 over three years: 90.77.
+
+39
+00:02:15.887 --> 00:02:21.090
+So the total expense is 104.39, more than the 100 actually paid.
+
+40
+00:02:21.090 --> 00:02:25.968
+Under a US GAAP operating lease, the lease cost is just 100.
+
+41
+00:02:26.588 --> 00:02:28.858
+So IFRS front-loads the expense.
+
+42
+00:02:28.858 --> 00:02:32.688
+Interest is highest in the first year and falls as the
+
+43
+00:02:32.688 --> 00:02:36.801
+liability is paid down, while the US GAAP cost stays flat.
+
+44
+00:02:38.171 --> 00:02:39.471
+Now follow the cash.
+
+45
+00:02:39.471 --> 00:02:42.070
+Brixton pays 100 at the end of year one.
+
+46
+00:02:42.690 --> 00:02:50.014
+Under IFRS, 13.62 is interest, which the company can put in operating or financing.
+
+47
+00:02:50.014 --> 00:02:54.867
+The other 86.38 repays principal, and that's financing.
+
+48
+00:02:55.487 --> 00:03:00.044
+Under a US GAAP operating lease, the whole 100 is operating cash flow.
+
+49
+00:03:00.664 --> 00:03:04.573
+So for exactly the same leases, an IFRS company reports
+
+50
+00:03:04.573 --> 00:03:08.624
+higher operating cash flow and lower financing cash flow.
+
+51
+00:03:08.624 --> 00:03:13.102
+If you compare an IFRS retailer's operating cash flow with a US
+
+52
+00:03:13.102 --> 00:03:17.723
+GAAP retailer's, put the lease principal in the same place first.
+
+53
+00:03:19.093 --> 00:03:22.402
+What does putting leases on the balance sheet do to the ratios,
+
+54
+00:03:22.402 --> 00:03:26.027
+compared with the old treatment, when operating leases stayed off it?
+
+55
+00:03:26.647 --> 00:03:29.999
+Assets and debt both rise, so debt-to-equity rises.
+
+56
+00:03:29.999 --> 00:03:32.956
+And asset turnover and return on assets fall,
+
+57
+00:03:32.956 --> 00:03:37.227
+because the same sales and profit now sit on a bigger asset base.
+
+58
+00:03:37.847 --> 00:03:42.198
+EBITDA rises under IFRS, and for US GAAP finance leases,
+
+59
+00:03:42.198 --> 00:03:45.694
+because the lease expense is now depreciation
+
+60
+00:03:45.694 --> 00:03:48.802
+and interest, and both sit below EBITDA.
+
+61
+00:03:49.422 --> 00:03:53.421
+And under IFRS, operating cash flow rises and financing
+
+62
+00:03:53.421 --> 00:03:57.638
+cash flow falls, because the principal moved to financing.
+
+63
+00:03:59.008 --> 00:04:00.132
+The quality flags.
+
+64
+00:04:00.752 --> 00:04:03.468
+One: leases written for just under twelve months,
+
+65
+00:04:03.468 --> 00:04:07.238
+so they use the short-term exemption and stay off the balance sheet.
+
+66
+00:04:07.858 --> 00:04:09.454
+Two: a high discount rate.
+
+67
+00:04:09.454 --> 00:04:13.688
+A higher rate makes the present value, and so the liability, smaller.
+
+68
+00:04:14.308 --> 00:04:16.140
+Three: leases in all but name,
+
+69
+00:04:16.140 --> 00:04:19.619
+like a service contract with a dedicated asset inside it.
+
+70
+00:04:20.239 --> 00:04:24.144
+And four: comparing operating cash flow across standards.
+
+71
+00:04:24.144 --> 00:04:27.775
+For the same leases, the IFRS company's looks better.
+
+72
+00:04:29.145 --> 00:04:29.804
+Your turn.
+
+73
+00:04:29.804 --> 00:04:35.145
+A four-year lease costs 80 a year, paid at the end of each year, at four percent.
+
+74
+00:04:35.145 --> 00:04:37.782
+What's the lease liability at the start?
+
+75
+00:04:37.782 --> 00:04:41.013
+Under IFRS, what's the total expense in year one?
+
+76
+00:04:41.013 --> 00:04:44.442
+And how much of the first 80 is financing cash flow?
+
+77
+00:05:00.582 --> 00:05:03.143
+The liability: 4, N.
+
+78
+00:05:03.143 --> 00:05:04.808
+4, I slash Y.
+
+79
+00:05:04.808 --> 00:05:07.370
+80, plus minus, PMT.
+
+80
+00:05:07.370 --> 00:05:08.138
+0, FV.
+
+81
+00:05:08.138 --> 00:05:10.572
+Compute PV: 290.39.
+
+82
+00:05:11.192 --> 00:05:18.387
+Year one interest is 290.39 times four percent: 11.62.
+
+83
+00:05:18.387 --> 00:05:23.717
+Depreciation is 290.39 over four: 72.60.
+
+84
+00:05:23.717 --> 00:05:26.515
+Total expense: 84.21.
+
+85
+00:05:27.135 --> 00:05:33.411
+The principal repaid is 80 minus 11.62: 68.38, and that's financing.
+
+86
+00:05:33.411 --> 00:05:38.487
+The 11.62 of interest can go in operating or financing.
+
+87
+00:05:39.857 --> 00:05:40.400
+To recap.
+
+88
+00:05:40.400 --> 00:05:44.140
+Almost every lease goes on the balance sheet as a right-of-use
+
+89
+00:05:44.140 --> 00:05:47.940
+asset and a lease liability, the present value of the payments.
+
+90
+00:05:48.560 --> 00:05:53.828
+IFRS 16 charges depreciation plus interest, which is front-loaded.
+
+91
+00:05:53.828 --> 00:05:58.377
+A US GAAP operating lease charges one straight-line cost.
+
+92
+00:05:58.997 --> 00:06:04.472
+IFRS puts the principal in financing, so its operating cash flow looks higher.
+
+93
+00:06:04.472 --> 00:06:08.052
+A US GAAP operating lease puts it all in operating.
+
+94
+00:06:08.672 --> 00:06:11.781
+Leases on the balance sheet raise debt-to-equity
+
+95
+00:06:11.781 --> 00:06:14.307
+and EBITDA, and lower return on assets.
+
+96
+00:06:14.307 --> 00:06:16.185
+Next refresher: deferred tax.

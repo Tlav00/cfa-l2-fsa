@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.259
+Refresher two: long-lived assets.
+
+2
+00:00:02.259 --> 00:00:07.249
+Every one of them starts with one choice: capitalise the cost, or expense it.
+
+3
+00:00:07.869 --> 00:00:12.250
+Capitalise it, and the cost goes onto the balance sheet as an asset,
+
+4
+00:00:12.250 --> 00:00:16.502
+then comes through profit slowly, as depreciation or amortisation.
+
+5
+00:00:17.122 --> 00:00:19.791
+Expense it, and the whole cost hits profit now.
+
+6
+00:00:20.411 --> 00:00:25.415
+The rule is simple: a cost that brings benefits beyond this year is capitalised.
+
+7
+00:00:25.415 --> 00:00:27.228
+One that doesn't is expensed.
+
+8
+00:00:27.228 --> 00:00:32.420
+And where a company draws that line is one of the easiest places to flatter profit.
+
+9
+00:00:33.040 --> 00:00:36.402
+Think of capitalising as buy now, pay later, for profit.
+
+10
+00:00:36.402 --> 00:00:39.944
+This year looks better, and the later years carry the cost.
+
+11
+00:00:41.314 --> 00:00:45.138
+So what does capitalising do in year one, compared with expensing?
+
+12
+00:00:45.758 --> 00:00:48.817
+Net income is higher now, because only a slice of the
+
+13
+00:00:48.817 --> 00:00:52.108
+cost comes through, and lower later, as the rest follows.
+
+14
+00:00:52.728 --> 00:00:56.684
+Total assets are higher, because the cost sits on the balance sheet.
+
+15
+00:00:56.684 --> 00:00:59.186
+And so is equity, through the extra profit.
+
+16
+00:00:59.806 --> 00:01:01.703
+Here's the part Level II loves.
+
+17
+00:01:01.703 --> 00:01:03.783
+Operating cash flow is higher too.
+
+18
+00:01:03.783 --> 00:01:08.495
+The cash still went out, but it's reported in investing instead of operating.
+
+19
+00:01:09.115 --> 00:01:11.819
+That's how WorldCom's fraud worked.
+
+20
+00:01:11.819 --> 00:01:15.529
+In 2002 it emerged that it had capitalised about
+
+21
+00:01:15.529 --> 00:01:19.083
+3.8 billion dollars of ordinary network costs.
+
+22
+00:01:19.083 --> 00:01:22.715
+Profit went up, and so did operating cash flow.
+
+23
+00:01:24.085 --> 00:01:25.727
+Here's a worked example.
+
+24
+00:01:25.727 --> 00:01:29.831
+Harlow Freight spends 60 on software that its peers expense.
+
+25
+00:01:29.831 --> 00:01:33.936
+Harlow capitalises the 60 and amortises it over three years.
+
+26
+00:01:34.556 --> 00:01:38.069
+Its peers expense it: all 60 in year one, nothing after.
+
+27
+00:01:38.689 --> 00:01:41.842
+Harlow capitalises it: 20 a year, for three years.
+
+28
+00:01:42.462 --> 00:01:46.217
+So in year one, Harlow's expense is 20 instead of 60.
+
+29
+00:01:46.217 --> 00:01:48.200
+Pre-tax profit is 40 higher.
+
+30
+00:01:48.200 --> 00:01:53.797
+And operating cash flow is 60 higher, because the whole 60 went into investing.
+
+31
+00:01:54.417 --> 00:01:55.862
+But look at the total.
+
+32
+00:01:55.862 --> 00:01:58.619
+Over three years, both report the same 60.
+
+33
+00:01:58.619 --> 00:02:01.048
+Capitalising doesn't remove the cost.
+
+34
+00:02:01.048 --> 00:02:02.557
+It only moves it later.
+
+35
+00:02:03.927 --> 00:02:07.108
+Once an asset is capitalised, it's depreciated.
+
+36
+00:02:07.108 --> 00:02:09.680
+Straight-line spreads the cost evenly.
+
+37
+00:02:09.680 --> 00:02:13.132
+Accelerated methods charge more in the early years.
+
+38
+00:02:13.752 --> 00:02:16.864
+But the estimates matter as much as the method.
+
+39
+00:02:16.864 --> 00:02:19.844
+Say a truck costs 400 with no residual value.
+
+40
+00:02:19.844 --> 00:02:22.095
+Over five years, that's 80 a year.
+
+41
+00:02:22.095 --> 00:02:25.539
+Stretch the life to eight years, and it's 50 a year.
+
+42
+00:02:25.539 --> 00:02:28.585
+Profit is 30 higher, and nothing real changed.
+
+43
+00:02:29.205 --> 00:02:32.591
+So a longer useful life, or a higher residual value,
+
+44
+00:02:32.591 --> 00:02:35.196
+means less depreciation and more profit.
+
+45
+00:02:35.816 --> 00:02:39.085
+Three quick ratios help you judge the asset base.
+
+46
+00:02:39.085 --> 00:02:43.888
+The average age: accumulated depreciation over the depreciation expense.
+
+47
+00:02:44.508 --> 00:02:49.346
+The total useful life: gross PP and E over the depreciation expense.
+
+48
+00:02:49.346 --> 00:02:54.114
+And the remaining life: net PP and E over the depreciation expense.
+
+49
+00:02:55.484 --> 00:02:59.464
+When an asset is worth less than its carrying amount, it's written down.
+
+50
+00:02:59.464 --> 00:03:01.786
+But the two standards test it differently.
+
+51
+00:03:02.406 --> 00:03:03.923
+US GAAP uses two steps.
+
+52
+00:03:03.923 --> 00:03:09.066
+Step one: compare the carrying amount with the undiscounted future cash flows.
+
+53
+00:03:09.066 --> 00:03:13.022
+Only if the carrying amount is higher do you go to step two,
+
+54
+00:03:13.022 --> 00:03:16.649
+where the loss is the carrying amount minus fair value.
+
+55
+00:03:17.269 --> 00:03:18.599
+IFRS uses one step.
+
+56
+00:03:18.599 --> 00:03:22.870
+The loss is the carrying amount minus the recoverable amount,
+
+57
+00:03:22.870 --> 00:03:27.840
+which is the higher of fair value less costs to sell, and value in use.
+
+58
+00:03:28.460 --> 00:03:29.122
+Try it.
+
+59
+00:03:29.122 --> 00:03:35.744
+An asset has a carrying amount of 700, undiscounted cash flows of 650,
+
+60
+00:03:35.744 --> 00:03:40.190
+a fair value of 560, and a value in use of 600.
+
+61
+00:03:40.810 --> 00:03:46.538
+Under US GAAP, 700 is above 650, so step one fails.
+
+62
+00:03:46.538 --> 00:03:52.041
+The loss is 700 minus the fair value of 560: 140.
+
+63
+00:03:52.661 --> 00:03:59.794
+Under IFRS, the recoverable amount is the higher of 560 and 600, so 600.
+
+64
+00:03:59.794 --> 00:04:01.379
+The loss is 100.
+
+65
+00:04:01.999 --> 00:04:07.540
+And later, if the value recovers, IFRS can reverse the loss, except for goodwill.
+
+66
+00:04:07.540 --> 00:04:08.771
+US GAAP never can.
+
+67
+00:04:08.771 --> 00:04:11.234
+One step, and it can bounce back up.
+
+68
+00:04:11.234 --> 00:04:13.765
+Two steps, and it never goes back up.
+
+69
+00:04:15.135 --> 00:04:16.514
+Now the quality flags.
+
+70
+00:04:17.134 --> 00:04:19.967
+One: capitalising costs that peers expense.
+
+71
+00:04:19.967 --> 00:04:23.855
+Watch for a growing line of other assets or deferred costs.
+
+72
+00:04:24.475 --> 00:04:27.915
+Two: useful lives longer than peers', or lengthened this year.
+
+73
+00:04:28.535 --> 00:04:32.022
+Three: depreciation falling while capital spending holds up.
+
+74
+00:04:32.022 --> 00:04:33.940
+The estimates are doing the work.
+
+75
+00:04:34.560 --> 00:04:37.817
+Four: a huge write-down the year a new CEO arrives.
+
+76
+00:04:37.817 --> 00:04:38.966
+That's a big bath.
+
+77
+00:04:38.966 --> 00:04:43.499
+Later years look better against it, because the costs are already gone.
+
+78
+00:04:44.119 --> 00:04:45.955
+And one more difference.
+
+79
+00:04:45.955 --> 00:04:49.702
+IFRS lets a company carry PP and E at fair value,
+
+80
+00:04:49.702 --> 00:04:55.207
+with gains going to a revaluation surplus in other comprehensive income.
+
+81
+00:04:55.207 --> 00:04:57.119
+US GAAP allows cost only.
+
+82
+00:04:58.489 --> 00:04:59.381
+Your turn.
+
+83
+00:04:59.381 --> 00:05:05.892
+An asset has a carrying amount of 900 and undiscounted cash flows of 950.
+
+84
+00:05:05.892 --> 00:05:11.421
+Fair value less costs to sell is 780, and value in use is 820.
+
+85
+00:05:11.421 --> 00:05:16.505
+What's the impairment loss under US GAAP, and under IFRS?
+
+86
+00:05:32.645 --> 00:05:39.265
+Under US GAAP, 900 is below the 950 of undiscounted cash flows, so step one passes.
+
+87
+00:05:39.265 --> 00:05:41.577
+There's no impairment at all.
+
+88
+00:05:42.197 --> 00:05:50.813
+Under IFRS, the recoverable amount is the higher of 780 and 820: 820.
+
+89
+00:05:50.813 --> 00:05:54.558
+The loss is 900 minus 820: 80.
+
+90
+00:05:55.178 --> 00:06:00.282
+That's the trap Level II sets: the same asset can be impaired under IFRS
+
+91
+00:06:00.282 --> 00:06:05.174
+and not under US GAAP, because step one uses undiscounted cash flows.
+
+92
+00:06:06.543 --> 00:06:07.175
+To recap.
+
+93
+00:06:07.175 --> 00:06:10.403
+Capitalising raises profit now, raises assets,
+
+94
+00:06:10.403 --> 00:06:15.315
+and raises operating cash flow, because the cash moves into investing.
+
+95
+00:06:15.935 --> 00:06:19.814
+Longer useful lives and higher residual values flatter profit.
+
+96
+00:06:19.814 --> 00:06:22.379
+Always compare the estimates with peers'.
+
+97
+00:06:22.999 --> 00:06:26.639
+US GAAP impairment is two steps with no reversal.
+
+98
+00:06:26.639 --> 00:06:31.766
+IFRS is one step, against the recoverable amount, and it can reverse.
+
+99
+00:06:32.386 --> 00:06:36.646
+And the flags: capitalised costs, stretched lives, and a big bath.
+
+100
+00:06:36.646 --> 00:06:38.131
+Next refresher: leases.

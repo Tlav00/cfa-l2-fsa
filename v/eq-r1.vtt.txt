@@ -1,0 +1,369 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.997
+This is a Level I refresher, because most of the quality
+
+2
+00:00:03.997 --> 00:00:08.013
+problems in FSA are choices inside a handful of standards.
+
+3
+00:00:08.013 --> 00:00:09.328
+First, inventories.
+
+4
+00:00:09.948 --> 00:00:15.433
+A shop bought three tins at 1.00 last year and three more at 1.20 this year.
+
+5
+00:00:15.433 --> 00:00:16.660
+Now it sells one.
+
+6
+00:00:16.660 --> 00:00:20.557
+Which cost goes into cost of goods sold, 1.00 or 1.20?
+
+7
+00:00:20.557 --> 00:00:22.722
+The answer changes its profit.
+
+8
+00:00:23.342 --> 00:00:29.053
+Under FIFO, first in, first out, the oldest cost goes first: the 1.00 tin.
+
+9
+00:00:29.053 --> 00:00:31.446
+Both IFRS and US GAAP allow it.
+
+10
+00:00:32.066 --> 00:00:38.082
+Under LIFO, last in, first out, the newest cost goes first: the 1.20 tin.
+
+11
+00:00:38.082 --> 00:00:39.978
+Only US GAAP allows it.
+
+12
+00:00:39.978 --> 00:00:41.049
+IFRS bans it.
+
+13
+00:00:41.669 --> 00:00:46.122
+And weighted average uses one average cost for every tin: 1.10.
+
+14
+00:00:46.122 --> 00:00:47.818
+Both standards allow it.
+
+15
+00:00:48.438 --> 00:00:51.091
+An easy way to hold it: FIFO is a queue.
+
+16
+00:00:51.091 --> 00:00:52.417
+First in, first out.
+
+17
+00:00:52.417 --> 00:00:54.141
+LIFO is a stack of plates.
+
+18
+00:00:54.141 --> 00:00:56.727
+The last plate on is the first one off.
+
+19
+00:00:58.097 --> 00:01:02.288
+Level II almost always sets these questions with prices rising.
+
+20
+00:01:02.288 --> 00:01:04.617
+So learn this table that way round.
+
+21
+00:01:05.237 --> 00:01:09.161
+With FIFO, the old, cheaper costs go into cost of goods sold.
+
+22
+00:01:09.161 --> 00:01:11.671
+So COGS is lower, and profit is higher.
+
+23
+00:01:12.291 --> 00:01:15.400
+The newest costs stay in inventory, so FIFO's ending
+
+24
+00:01:15.400 --> 00:01:18.690
+inventory is higher, close to what it would cost today.
+
+25
+00:01:19.310 --> 00:01:21.099
+LIFO is the mirror image.
+
+26
+00:01:21.099 --> 00:01:24.247
+Higher COGS, lower profit, and so lower tax.
+
+27
+00:01:24.247 --> 00:01:26.536
+That's why US companies like it.
+
+28
+00:01:27.156 --> 00:01:30.093
+And because LIFO inventory sits at old costs,
+
+29
+00:01:30.093 --> 00:01:33.877
+it looks small, so LIFO's inventory turnover looks higher.
+
+30
+00:01:34.497 --> 00:01:38.340
+One way to hold it: LIFO gives the truer cost of goods sold,
+
+31
+00:01:38.340 --> 00:01:40.582
+FIFO gives the truer balance sheet.
+
+32
+00:01:41.952 --> 00:01:45.501
+US companies on LIFO have to disclose the LIFO reserve:
+
+33
+00:01:45.501 --> 00:01:50.471
+the gap between what inventory would be under FIFO and what it is under LIFO.
+
+34
+00:01:51.091 --> 00:01:56.431
+So to compare a LIFO company with an IFRS company, you restate it to FIFO.
+
+35
+00:01:56.431 --> 00:01:58.524
+Add the reserve to inventory.
+
+36
+00:01:59.144 --> 00:02:02.953
+And take the change in the reserve out of cost of goods sold.
+
+37
+00:02:02.953 --> 00:02:05.450
+If the reserve rose, FIFO COGS is lower.
+
+38
+00:02:06.070 --> 00:02:08.492
+Kestrel Tools uses LIFO.
+
+39
+00:02:08.492 --> 00:02:13.134
+Inventory is 420, cost of goods sold is 2,600,
+
+40
+00:02:13.134 --> 00:02:19.188
+the LIFO reserve rose from 80 to 110, and tax is 25 percent.
+
+41
+00:02:19.808 --> 00:02:23.428
+FIFO inventory is 420 plus 110: 530.
+
+42
+00:02:23.428 --> 00:02:29.964
+Picture it as the LIFO inventory with the reserve stacked on top.
+
+43
+00:02:30.584 --> 00:02:37.847
+FIFO cost of goods sold is 2,600 minus the 30 rise in the reserve: 2,570.
+
+44
+00:02:37.847 --> 00:02:40.732
+So gross profit is 30 higher.
+
+45
+00:02:41.352 --> 00:02:49.280
+Equity goes up by the reserve after tax: 110 times nought point seven five, 82.5.
+
+46
+00:02:49.280 --> 00:02:51.433
+The other 27.5 is tax.
+
+47
+00:02:52.053 --> 00:02:55.329
+Treat that 27.5 as a deferred tax liability,
+
+48
+00:02:55.329 --> 00:02:59.498
+unless the question tells you the tax was actually paid.
+
+49
+00:03:00.868 --> 00:03:04.909
+When inventory is worth less than it cost, it's written down.
+
+50
+00:03:04.909 --> 00:03:09.679
+Both standards measure it at the lower of cost and net realisable value,
+
+51
+00:03:09.679 --> 00:03:13.124
+with lower of cost or market for LIFO under US GAAP.
+
+52
+00:03:13.744 --> 00:03:17.006
+Net realisable value is simply what you could sell it for,
+
+53
+00:03:17.006 --> 00:03:19.255
+less the costs to finish it and sell it.
+
+54
+00:03:19.875 --> 00:03:23.923
+The difference that Level II tests: if the value recovers,
+
+55
+00:03:23.923 --> 00:03:28.809
+IFRS lets the company reverse the write-down, up to the original cost.
+
+56
+00:03:28.809 --> 00:03:30.135
+US GAAP never does.
+
+57
+00:03:31.505 --> 00:03:34.862
+Now the quality flags, the part that matters for this module.
+
+58
+00:03:35.482 --> 00:03:37.324
+First, a LIFO liquidation.
+
+59
+00:03:37.324 --> 00:03:40.441
+When a LIFO company sells more than it buys,
+
+60
+00:03:40.441 --> 00:03:44.267
+it dips into old inventory layers at old, cheap costs.
+
+61
+00:03:44.267 --> 00:03:48.943
+Cost of goods sold falls and profit jumps, but only for that year.
+
+62
+00:03:49.563 --> 00:03:54.437
+The clue is a falling LIFO reserve while inventory quantities fall.
+
+63
+00:03:54.437 --> 00:04:00.476
+If the reserve drops from 150 to 70, about 80 of extra profit came from old layers.
+
+64
+00:04:00.476 --> 00:04:02.076
+It won't happen again.
+
+65
+00:04:02.696 --> 00:04:05.557
+Second, inventory growing faster than sales.
+
+66
+00:04:05.557 --> 00:04:07.248
+The stock may be obsolete.
+
+67
+00:04:07.248 --> 00:04:11.604
+Or the company may be overproducing, because every extra unit soaks
+
+68
+00:04:11.604 --> 00:04:15.701
+up some fixed overhead and makes cost of goods sold look lower.
+
+69
+00:04:16.321 --> 00:04:18.554
+Third, a change of cost flow method.
+
+70
+00:04:18.554 --> 00:04:22.213
+Always ask why now, and what it does to this year's profit.
+
+71
+00:04:23.583 --> 00:04:24.424
+Your turn.
+
+72
+00:04:24.424 --> 00:04:30.144
+A LIFO company has inventory of 380 and cost of goods sold of 1,900.
+
+73
+00:04:30.144 --> 00:04:33.172
+Its LIFO reserve fell from 60 to 45.
+
+74
+00:04:33.172 --> 00:04:37.546
+What are FIFO inventory and FIFO cost of goods sold?
+
+75
+00:04:37.546 --> 00:04:39.985
+And what might the fall mean?
+
+76
+00:04:56.125 --> 00:05:03.262
+FIFO inventory is 380 plus the ending reserve of 45: 425.
+
+77
+00:05:03.882 --> 00:05:10.916
+The reserve fell by 15, so take minus 15 out of cost of goods sold, which adds 15.
+
+78
+00:05:10.916 --> 00:05:13.747
+FIFO cost of goods sold is 1,915.
+
+79
+00:05:13.747 --> 00:05:16.578
+LIFO COGS was the lower one here.
+
+80
+00:05:17.198 --> 00:05:20.155
+A falling reserve can mean a LIFO liquidation,
+
+81
+00:05:20.155 --> 00:05:22.726
+old cheap layers flowing through profit.
+
+82
+00:05:22.726 --> 00:05:24.397
+Or prices may have fallen.
+
+83
+00:05:24.397 --> 00:05:26.582
+Check whether quantities fell too.
+
+84
+00:05:27.952 --> 00:05:28.692
+To recap.
+
+85
+00:05:28.692 --> 00:05:35.593
+FIFO puts old costs into cost of goods sold, LIFO puts new ones, and IFRS bans LIFO.
+
+86
+00:05:36.213 --> 00:05:40.151
+The LIFO reserve restates LIFO to FIFO: add it to inventory,
+
+87
+00:05:40.151 --> 00:05:43.170
+and take its change out of cost of goods sold.
+
+88
+00:05:43.790 --> 00:05:46.151
+IFRS can reverse a write-down.
+
+89
+00:05:46.151 --> 00:05:47.568
+US GAAP never can.
+
+90
+00:05:48.188 --> 00:05:50.442
+And the flags: a LIFO liquidation,
+
+91
+00:05:50.442 --> 00:05:54.154
+stock growing faster than sales, and a change of method.
+
+92
+00:05:54.154 --> 00:05:56.408
+Next refresher: long-lived assets.

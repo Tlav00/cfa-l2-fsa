@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:01.990
+Refresher four: deferred tax.
+
+2
+00:00:01.990 --> 00:00:03.215
+The idea is simple.
+
+3
+00:00:03.215 --> 00:00:07.020
+The accounts and the tax return measure profit differently.
+
+4
+00:00:07.640 --> 00:00:12.110
+The accounts show profit for shareholders, under IFRS or US GAAP.
+
+5
+00:00:12.730 --> 00:00:16.842
+The tax return shows profit for the tax office, under the tax rules.
+
+6
+00:00:16.842 --> 00:00:18.112
+The two rarely match.
+
+7
+00:00:18.732 --> 00:00:22.904
+When a difference will reverse later, it's a temporary difference.
+
+8
+00:00:22.904 --> 00:00:25.117
+The company books deferred tax now,
+
+9
+00:00:25.117 --> 00:00:28.531
+so that its tax expense matches the profit it reports.
+
+10
+00:00:28.531 --> 00:00:31.502
+Faster tax depreciation is the classic example.
+
+11
+00:00:32.122 --> 00:00:34.151
+When a difference never reverses,
+
+12
+00:00:34.151 --> 00:00:37.533
+like a fine the tax office won't allow, it's permanent.
+
+13
+00:00:37.533 --> 00:00:39.009
+There's no deferred tax.
+
+14
+00:00:39.009 --> 00:00:41.284
+It only moves the effective tax rate.
+
+15
+00:00:42.654 --> 00:00:46.490
+So is it a deferred tax asset or a deferred tax liability?
+
+16
+00:00:46.490 --> 00:00:51.118
+Compare each item's carrying amount in the accounts with its tax base.
+
+17
+00:00:51.118 --> 00:00:52.705
+Two questions decide it.
+
+18
+00:00:53.325 --> 00:00:56.019
+An asset that's bigger in the books than
+
+19
+00:00:56.019 --> 00:00:58.983
+its tax base means a deferred tax liability.
+
+20
+00:00:58.983 --> 00:01:00.464
+More tax to pay later.
+
+21
+00:01:00.464 --> 00:01:02.552
+This is the box exams use most.
+
+22
+00:01:03.172 --> 00:01:06.690
+An asset that's smaller in the books means a deferred tax asset.
+
+23
+00:01:07.310 --> 00:01:09.032
+For a liability, it flips.
+
+24
+00:01:09.032 --> 00:01:13.206
+A liability bigger in the books, like a warranty provision that
+
+25
+00:01:13.206 --> 00:01:17.777
+isn't deductible yet, means a deferred tax asset: a tax saving later.
+
+26
+00:01:17.777 --> 00:01:21.023
+And a smaller one means a deferred tax liability.
+
+27
+00:01:21.643 --> 00:01:25.530
+Tax losses carried forward also create a deferred tax asset.
+
+28
+00:01:25.530 --> 00:01:30.193
+And to remember the main box: asset bigger in the books, tax bill later.
+
+29
+00:01:30.193 --> 00:01:33.950
+You had the tax deduction early, so you owe the tax later.
+
+30
+00:01:35.320 --> 00:01:37.868
+Here's the classic worked example.
+
+31
+00:01:37.868 --> 00:01:40.566
+Calder Haulage buys a truck for 300.
+
+32
+00:01:40.566 --> 00:01:44.238
+In its accounts, it depreciates it by 100 a year.
+
+33
+00:01:44.238 --> 00:01:49.034
+But the tax rules give it 150 of depreciation in the first year.
+
+34
+00:01:49.034 --> 00:01:53.305
+The tax rate is 25 percent, and profit before tax is 500.
+
+35
+00:01:53.925 --> 00:01:58.273
+At the end of year one, the truck's carrying amount is 200.
+
+36
+00:01:58.273 --> 00:01:59.747
+Its tax base is 150.
+
+37
+00:02:00.367 --> 00:02:03.401
+So there's a temporary difference of 50.
+
+38
+00:02:03.401 --> 00:02:07.572
+At 25 percent, that's a deferred tax liability of 12.5.
+
+39
+00:02:08.192 --> 00:02:12.717
+The tax return adds back the 100 of book depreciation
+
+40
+00:02:12.717 --> 00:02:16.303
+and takes off the 150 of tax depreciation.
+
+41
+00:02:16.303 --> 00:02:18.182
+Taxable profit is 450.
+
+42
+00:02:18.802 --> 00:02:24.488
+Current tax is 450 times 25 percent: 112.5.
+
+43
+00:02:25.108 --> 00:02:29.030
+And the tax expense in the income statement
+
+44
+00:02:29.030 --> 00:02:33.044
+is 112.5 plus the 12.5 of deferred tax: 125.
+
+45
+00:02:33.044 --> 00:02:37.604
+Exactly 25 percent of the 500 that Calder reports.
+
+46
+00:02:37.604 --> 00:02:41.162
+That's the whole point of deferred tax.
+
+47
+00:02:41.782 --> 00:02:44.497
+The asset is bigger in the books than for tax,
+
+48
+00:02:44.497 --> 00:02:48.215
+so the liability is the tax still to pay when the gap reverses.
+
+49
+00:02:49.585 --> 00:02:52.087
+One more idea: the valuation allowance.
+
+50
+00:02:52.087 --> 00:02:56.128
+A deferred tax asset is a future tax saving, so it's only worth
+
+51
+00:02:56.128 --> 00:03:00.427
+something if the company will earn enough taxable profit to use it.
+
+52
+00:03:01.047 --> 00:03:06.416
+US GAAP recognises the full asset, then reduces it with a valuation allowance
+
+53
+00:03:06.416 --> 00:03:11.366
+when it's more likely than not, over 50 percent, that it won't be used.
+
+54
+00:03:11.366 --> 00:03:14.713
+IFRS simply recognises the part that's probable.
+
+55
+00:03:15.333 --> 00:03:19.244
+Raising the allowance increases tax expense, and cuts net income.
+
+56
+00:03:19.864 --> 00:03:24.333
+Releasing it does the opposite: tax expense falls, and net income rises.
+
+57
+00:03:24.333 --> 00:03:28.555
+That's why the allowance is a place to look for earnings management.
+
+58
+00:03:29.925 --> 00:03:31.048
+The quality flags.
+
+59
+00:03:31.668 --> 00:03:35.842
+One: a release of the valuation allowance that rescues a weak year.
+
+60
+00:03:35.842 --> 00:03:38.770
+That's a cookie jar hidden inside the tax line.
+
+61
+00:03:39.390 --> 00:03:41.719
+Two: a big increase in the allowance.
+
+62
+00:03:41.719 --> 00:03:45.497
+It can mean management quietly expects lower future profits.
+
+63
+00:03:46.117 --> 00:03:49.524
+Three: a falling effective tax rate from one-off items.
+
+64
+00:03:49.524 --> 00:03:52.621
+It won't recur, so don't build it into a forecast.
+
+65
+00:03:53.241 --> 00:03:55.763
+Four: a deferred tax liability that keeps
+
+66
+00:03:55.763 --> 00:03:58.654
+growing because capital spending keeps growing.
+
+67
+00:03:58.654 --> 00:04:00.500
+It may never actually be paid,
+
+68
+00:04:00.500 --> 00:04:03.822
+so analysts often treat it as equity rather than debt.
+
+69
+00:04:05.192 --> 00:04:06.043
+Your turn.
+
+70
+00:04:06.043 --> 00:04:11.235
+A machine has a carrying amount of 420 and a tax base of 380.
+
+71
+00:04:11.235 --> 00:04:17.363
+There's also a warranty provision of 60, deductible only when it's paid.
+
+72
+00:04:17.363 --> 00:04:19.660
+The tax rate is 25 percent.
+
+73
+00:04:19.660 --> 00:04:23.065
+Is each one a DTA or a DTL, and how big?
+
+74
+00:04:39.205 --> 00:04:42.815
+The machine is an asset that's bigger in the books.
+
+75
+00:04:42.815 --> 00:04:46.496
+40 times 25 percent: a deferred tax liability of 10.
+
+76
+00:04:47.116 --> 00:04:51.091
+The warranty provision is a liability in the books with
+
+77
+00:04:51.091 --> 00:04:54.994
+a tax base of zero, because the deduction comes later.
+
+78
+00:04:54.994 --> 00:04:58.463
+60 times 25 percent: a deferred tax asset of 15.
+
+79
+00:04:59.083 --> 00:05:01.186
+Asset bigger in the books, tax later.
+
+80
+00:05:01.186 --> 00:05:03.800
+Liability bigger in the books, a saving later.
+
+81
+00:05:05.170 --> 00:05:05.754
+To recap.
+
+82
+00:05:05.754 --> 00:05:08.477
+Temporary differences create deferred tax.
+
+83
+00:05:08.477 --> 00:05:11.589
+Permanent ones only move the effective tax rate.
+
+84
+00:05:12.209 --> 00:05:16.874
+An asset bigger in the books than for tax gives a deferred tax liability.
+
+85
+00:05:16.874 --> 00:05:22.051
+A liability bigger in the books gives a deferred tax asset, and so do tax losses.
+
+86
+00:05:22.671 --> 00:05:27.616
+Tax expense is current tax plus deferred tax, so it matches the profit reported.
+
+87
+00:05:28.236 --> 00:05:30.776
+And watch the valuation allowance.
+
+88
+00:05:30.776 --> 00:05:32.493
+A release lifts profit.
+
+89
+00:05:32.493 --> 00:05:35.556
+An increase signals weaker profits ahead.
+
+90
+00:05:35.556 --> 00:05:38.469
+Next: IFRS versus US GAAP, at a glance.
