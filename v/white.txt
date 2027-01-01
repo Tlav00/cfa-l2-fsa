@@ -1,3 +1,7 @@
+eq-e0
+eq-e1
+eq-e2
+eq-e3
 eq-l01
 eq-l02
 eq-l03
@@ -11,6 +15,10 @@ eq-l10
 eq-l11
 eq-l12
 eq-l13
+eq-p1
+eq-p2
+eq-p3
+eq-p4
 eq-r1
 eq-r2
 eq-r3
@@ -28,6 +36,9 @@ eq-x09
 eq-x10
 eq-x11
 eq-x12
+eq-x13
+eq-xm
+in-e0
 in-l01a
 in-l01b
 in-l02

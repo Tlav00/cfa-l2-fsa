@@ -1,0 +1,761 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.837
+End of chapter, item set A for Evaluating
+
+2
+00:00:02.837 --> 00:00:05.885
+Quality of Financial Reports: Conistone Foods.
+
+3
+00:00:06.505 --> 00:00:09.307
+It covers LOS 1 to 4: the quality spectrum,
+
+4
+00:00:09.307 --> 00:00:13.217
+the problems that lower quality, the steps, and the M-score.
+
+5
+00:00:13.837 --> 00:00:17.661
+A new chief executive books record charges in her first year,
+
+6
+00:00:17.661 --> 00:00:20.420
+with a provision that has no plan behind it.
+
+7
+00:00:20.420 --> 00:00:25.248
+Four questions: what the charges are, which step the bonus review belongs to,
+
+8
+00:00:25.248 --> 00:00:28.320
+the M-score, and what it can and cannot tell you.
+
+9
+00:00:28.940 --> 00:00:32.338
+One item set, four questions, laid out like the exam.
+
+10
+00:00:32.338 --> 00:00:35.352
+Do it at exam pace first, about twelve minutes,
+
+11
+00:00:35.352 --> 00:00:38.109
+then we go through every question together.
+
+12
+00:00:40.079 --> 00:00:42.107
+Item set A: Conistone Foods.
+
+13
+00:00:42.107 --> 00:00:46.236
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+14
+00:00:46.856 --> 00:00:49.823
+Read the four questions first, so you know what to hunt for.
+
+15
+00:00:50.443 --> 00:00:54.069
+Then read the case once, marking the numbers each question needs.
+
+16
+00:00:54.689 --> 00:00:56.591
+Budget 3 minutes a question.
+
+17
+00:00:56.591 --> 00:01:01.279
+A long calculation can take 4; a concept question should take 1 or 2.
+
+18
+00:01:01.899 --> 00:01:03.221
+Stuck after 4 minutes?
+
+19
+00:01:03.221 --> 00:01:05.263
+Pick your best answer and move on.
+
+20
+00:01:05.263 --> 00:01:07.605
+There is no penalty for a wrong answer.
+
+21
+00:01:08.776 --> 00:01:09.871
+Conistone Foods.
+
+22
+00:01:09.871 --> 00:01:12.746
+Record charges from a new chief executive,
+
+23
+00:01:12.746 --> 00:01:15.895
+a bonus plan, the M-score, and two statements.
+
+24
+00:01:16.515 --> 00:01:17.866
+Read the whole case now.
+
+25
+00:01:17.866 --> 00:01:20.567
+Pause the video if you need longer on this page.
+
+26
+00:01:23.237 --> 00:01:24.631
+And the four questions.
+
+27
+00:01:24.631 --> 00:01:28.024
+Do them now, at exam pace: about 12 minutes for the set.
+
+28
+00:01:29.194 --> 00:01:32.800
+Here is the whole case and all four questions on one screen.
+
+29
+00:01:32.800 --> 00:01:35.505
+Pause the video now and do them at exam pace.
+
+30
+00:01:35.505 --> 00:01:39.532
+Write down your answers, and how sure you are, before you carry on.
+
+31
+00:01:44.152 --> 00:01:44.424
+Done?
+
+32
+00:01:44.424 --> 00:01:48.015
+Let's go through it together, the way you'd tackle it in the exam.
+
+33
+00:01:49.485 --> 00:01:51.151
+Let's read the case together.
+
+34
+00:01:51.151 --> 00:01:54.770
+As we go, I'll mark what matters, and which question it is for.
+
+35
+00:01:55.790 --> 00:01:59.356
+Paragraph 1: a new chief executive and record charges.
+
+36
+00:02:00.276 --> 00:02:02.236
+Paragraph 2: the bonus plan.
+
+37
+00:02:03.156 --> 00:02:05.095
+Exhibit 1: the eight variables.
+
+38
+00:02:05.095 --> 00:02:06.784
+Note the negative accruals.
+
+39
+00:02:07.704 --> 00:02:08.525
+Paragraph 5.
+
+40
+00:02:08.525 --> 00:02:11.876
+Mark: shows that its reports are of high quality.
+
+41
+00:02:11.876 --> 00:02:13.449
+That is for Question 4.
+
+42
+00:02:14.369 --> 00:02:15.167
+Paragraph 6.
+
+43
+00:02:15.167 --> 00:02:18.224
+Mark: without any improvement in the business.
+
+44
+00:02:18.224 --> 00:02:19.752
+That is for Question 4.
+
+45
+00:02:20.672 --> 00:02:22.328
+That is everything we need.
+
+46
+00:02:22.328 --> 00:02:23.923
+Now, question by question.
+
+47
+00:02:25.493 --> 00:02:26.275
+Question 1.
+
+48
+00:02:26.275 --> 00:02:29.756
+The charges booked in the chief executive’s first
+
+49
+00:02:29.756 --> 00:02:33.664
+year are best described as: A, classification shifting.
+
+50
+00:02:33.664 --> 00:02:34.658
+B, a big bath.
+
+51
+00:02:34.658 --> 00:02:36.079
+C, channel stuffing.
+
+52
+00:02:36.699 --> 00:02:38.352
+So what is it really asking?
+
+53
+00:02:38.352 --> 00:02:42.308
+What does a new chief executive gain from a huge first-year charge?
+
+54
+00:02:42.928 --> 00:02:44.014
+Where do we look?
+
+55
+00:02:44.014 --> 00:02:44.781
+Paragraph 1.
+
+56
+00:02:45.401 --> 00:02:46.870
+So, the numbers we need.
+
+57
+00:02:47.490 --> 00:02:52.139
+Charges: $140m, a record, from paragraph 1.
+
+58
+00:02:52.759 --> 00:02:56.662
+Provision: $60m, no plan, from paragraph 1.
+
+59
+00:02:57.832 --> 00:02:58.378
+The rule.
+
+60
+00:02:58.378 --> 00:03:01.106
+Big bath: dump the charges into one bad year.
+
+61
+00:03:01.106 --> 00:03:03.228
+And our numbers are right under it.
+
+62
+00:03:03.848 --> 00:03:04.710
+Your turn first.
+
+63
+00:03:04.710 --> 00:03:08.805
+Have a go with these numbers, then press play and we will check it together.
+
+64
+00:03:11.925 --> 00:03:13.388
+Right, here's how I'd work it.
+
+65
+00:03:14.208 --> 00:03:18.516
+First, A new chief executive can blame a bad first year on her predecessor.
+
+66
+00:03:19.136 --> 00:03:21.815
+Then, record charges, plus a vague provision,
+
+67
+00:03:21.815 --> 00:03:24.255
+make later years look better: a big bath.
+
+68
+00:03:25.425 --> 00:03:26.659
+Which one would you pick?
+
+69
+00:03:26.659 --> 00:03:28.287
+Let us check each option in turn.
+
+70
+00:03:30.107 --> 00:03:33.318
+A is incorrect because classification shifting moves
+
+71
+00:03:33.318 --> 00:03:36.776
+costs between lines; here the charges reduce net income.
+
+72
+00:03:37.396 --> 00:03:42.076
+B is correct because a new chief executive is booking unusually large charges
+
+73
+00:03:42.076 --> 00:03:46.756
+in her first year, which lowers this year and flatters the years that follow.
+
+74
+00:03:47.376 --> 00:03:50.305
+C is incorrect because channel stuffing pushes
+
+75
+00:03:50.305 --> 00:03:53.107
+extra goods to customers to inflate revenue.
+
+76
+00:03:53.727 --> 00:03:55.031
+So the answer is B.
+
+77
+00:03:55.651 --> 00:03:57.509
+Remember it: New boss, big bath.
+
+78
+00:03:58.129 --> 00:03:59.488
+Time: 30 seconds.
+
+79
+00:04:01.258 --> 00:04:02.045
+Question 2.
+
+80
+00:04:02.045 --> 00:04:05.195
+Reading the chief executive’s bonus terms is
+
+81
+00:04:05.195 --> 00:04:08.632
+part of which step in evaluating report quality?
+
+82
+00:04:08.632 --> 00:04:11.925
+A, Understanding the company and its industry.
+
+83
+00:04:11.925 --> 00:04:13.500
+B, Making comparisons.
+
+84
+00:04:13.500 --> 00:04:15.576
+C, Learning about management.
+
+85
+00:04:16.196 --> 00:04:17.875
+So what is it really asking?
+
+86
+00:04:17.875 --> 00:04:21.173
+Where do pay, bonus targets and related parties belong?
+
+87
+00:04:21.793 --> 00:04:22.833
+Where do we look?
+
+88
+00:04:22.833 --> 00:04:23.567
+Paragraph 2.
+
+89
+00:04:24.187 --> 00:04:25.792
+So, what we need from the case.
+
+90
+00:04:26.412 --> 00:04:30.427
+Bonus: EPS growth, from the proxy statement, from paragraph 2.
+
+91
+00:04:31.597 --> 00:04:32.159
+The rule.
+
+92
+00:04:32.159 --> 00:04:33.783
+Big MAC With Sauce, Quick.
+
+93
+00:04:33.783 --> 00:04:35.969
+And our numbers are right under it.
+
+94
+00:04:36.589 --> 00:04:37.451
+Your turn first.
+
+95
+00:04:37.451 --> 00:04:41.545
+Have a go with these numbers, then press play and we will check it together.
+
+96
+00:04:44.665 --> 00:04:46.129
+Right, here's how I'd work it.
+
+97
+00:04:46.949 --> 00:04:50.660
+First, the seven steps: business, managers, accounting areas,
+
+98
+00:04:50.660 --> 00:04:53.701
+comparisons, warning signs, segments, quant tools.
+
+99
+00:04:54.321 --> 00:04:59.021
+Then, bonus terms from the proxy statement are step 2: learning about management.
+
+100
+00:05:00.191 --> 00:05:01.424
+Which one would you pick?
+
+101
+00:05:01.424 --> 00:05:03.053
+Let us check each option in turn.
+
+102
+00:05:04.873 --> 00:05:07.487
+A is incorrect because step 1 is about how the
+
+103
+00:05:07.487 --> 00:05:10.158
+business earns money and which policies matter.
+
+104
+00:05:10.778 --> 00:05:15.807
+B is incorrect because comparisons set the company against its past and its peers.
+
+105
+00:05:16.427 --> 00:05:19.143
+C is correct because pay and bonus targets,
+
+106
+00:05:19.143 --> 00:05:22.617
+found in the proxy statement, are what step 2 examines.
+
+107
+00:05:23.237 --> 00:05:24.507
+So the answer is C.
+
+108
+00:05:25.127 --> 00:05:27.297
+Remember it: M in MAC: managers.
+
+109
+00:05:27.917 --> 00:05:29.295
+Time: 20 seconds.
+
+110
+00:05:31.065 --> 00:05:32.554
+Question 3.
+
+111
+00:05:32.554 --> 00:05:38.509
+Conistone’s M-score is closest to: A, −1.66.
+
+112
+00:05:38.509 --> 00:05:39.727
+B, −2.82.
+
+113
+00:05:39.727 --> 00:05:40.945
+C, −2.35.
+
+114
+00:05:41.565 --> 00:05:43.159
+So what is it really asking?
+
+115
+00:05:43.159 --> 00:05:46.176
+Weight all eight, keep every sign, add the intercept.
+
+116
+00:05:46.796 --> 00:05:47.856
+Where do we look?
+
+117
+00:05:47.856 --> 00:05:48.479
+Exhibit 1.
+
+118
+00:05:49.099 --> 00:05:50.568
+So, the numbers we need.
+
+119
+00:05:51.188 --> 00:05:54.589
+Intercept: −4.84, from paragraph 3.
+
+120
+00:05:55.209 --> 00:05:58.446
+Accruals: −0.05, from Exhibit 1.
+
+121
+00:05:59.616 --> 00:06:00.614
+The formula.
+
+122
+00:06:00.614 --> 00:06:03.526
+M = −4.84 + the weighted variables.
+
+123
+00:06:03.526 --> 00:06:06.438
+And our numbers are right under it.
+
+124
+00:06:07.058 --> 00:06:07.920
+Your turn first.
+
+125
+00:06:07.920 --> 00:06:12.015
+Have a go with these numbers, then press play and we will check it together.
+
+126
+00:06:15.135 --> 00:06:16.598
+Right, here's how I'd work it.
+
+127
+00:06:17.418 --> 00:06:21.001
+First, point eight seven four, plus point five eight one,
+
+128
+00:06:21.001 --> 00:06:24.333
+plus point three nine six, plus point eight six five,
+
+129
+00:06:24.333 --> 00:06:28.293
+plus point one two, minus point one nine three, minus point two
+
+130
+00:06:28.293 --> 00:06:32.442
+three four for the negative accruals, minus point three eight six.
+
+131
+00:06:32.442 --> 00:06:34.265
+About two point oh two three.
+
+132
+00:06:34.265 --> 00:06:36.465
+In AOS mode it is one line of keys.
+
+133
+00:06:37.085 --> 00:06:46.250
+Then, M = −4.84 + 2.023 = −2.82: well below −1.78.
+
+134
+00:06:47.420 --> 00:06:48.653
+Which one would you pick?
+
+135
+00:06:48.653 --> 00:06:50.282
+Let us check each option in turn.
+
+136
+00:06:52.102 --> 00:06:55.924
+A is incorrect because −1.66 adds the SGAI
+
+137
+00:06:55.924 --> 00:06:59.837
+and LEVI terms instead of subtracting them.
+
+138
+00:07:00.457 --> 00:07:06.992
+B is correct because the weighted variables add to 2.023,
+
+139
+00:07:06.992 --> 00:07:15.018
+including −0.234 for the negative accruals, and −4.84 + 2.023 = −2.82.
+
+140
+00:07:15.638 --> 00:07:20.868
+C is incorrect because −2.35 treats the accruals as positive.
+
+141
+00:07:21.488 --> 00:07:22.791
+So the answer is B.
+
+142
+00:07:23.411 --> 00:07:25.595
+Remember it: Keep the sign of the accruals.
+
+143
+00:07:26.215 --> 00:07:27.640
+Time: about 2 minutes.
+
+144
+00:07:29.410 --> 00:07:30.193
+Question 4.
+
+145
+00:07:30.193 --> 00:07:33.110
+Which of Lindley’s statements is correct?
+
+146
+00:07:33.110 --> 00:07:34.533
+A, Statement 1 only.
+
+147
+00:07:34.533 --> 00:07:35.956
+B, Statement 2 only.
+
+148
+00:07:35.956 --> 00:07:37.308
+C, Both statements.
+
+149
+00:07:37.928 --> 00:07:39.609
+So what is it really asking?
+
+150
+00:07:39.609 --> 00:07:41.471
+Does a low score prove quality?
+
+151
+00:07:41.471 --> 00:07:43.932
+What happens when a cookie jar is opened?
+
+152
+00:07:44.553 --> 00:07:45.698
+Where do we look?
+
+153
+00:07:45.698 --> 00:07:46.977
+Paragraphs 5 and 6.
+
+154
+00:07:47.597 --> 00:07:49.066
+So, the numbers we need.
+
+155
+00:07:49.686 --> 00:07:52.850
+M-score: −2.82, from Question 3.
+
+156
+00:07:53.470 --> 00:07:56.529
+Provision: $60m, from paragraph 1.
+
+157
+00:07:57.699 --> 00:07:58.245
+The rule.
+
+158
+00:07:58.245 --> 00:08:00.184
+M screens for inflated earnings.
+
+159
+00:08:00.184 --> 00:08:02.306
+And our numbers are right under it.
+
+160
+00:08:02.926 --> 00:08:03.788
+Your turn first.
+
+161
+00:08:03.788 --> 00:08:07.882
+Have a go with these numbers, then press play and we will check it together.
+
+162
+00:08:11.002 --> 00:08:12.466
+Right, here's how I'd work it.
+
+163
+00:08:13.286 --> 00:08:15.850
+First, Statement 1: the M-score looks for
+
+164
+00:08:15.850 --> 00:08:18.852
+earnings pushed up; a big bath pushes them down.
+
+165
+00:08:18.852 --> 00:08:20.853
+A low score proves nothing here.
+
+166
+00:08:20.853 --> 00:08:21.478
+Incorrect.
+
+167
+00:08:22.098 --> 00:08:27.068
+Then, Statement 2: releasing an unneeded provision lowers expenses later,
+
+168
+00:08:27.068 --> 00:08:30.268
+so profit rises with no change in the business.
+
+169
+00:08:30.268 --> 00:08:30.813
+Correct.
+
+170
+00:08:31.983 --> 00:08:33.217
+Which one would you pick?
+
+171
+00:08:33.217 --> 00:08:34.845
+Let us check each option in turn.
+
+172
+00:08:36.665 --> 00:08:40.386
+A is incorrect because Statement 1 is wrong: a low M-score does
+
+173
+00:08:40.386 --> 00:08:44.106
+not show high quality, and it is not built to catch a big bath.
+
+174
+00:08:44.726 --> 00:08:48.922
+B is correct because releasing the provision later would raise earnings
+
+175
+00:08:48.922 --> 00:08:53.235
+without any real improvement, while the M-score cannot vouch for quality.
+
+176
+00:08:53.855 --> 00:08:56.370
+C is incorrect because Statement 1 is wrong.
+
+177
+00:08:56.990 --> 00:08:58.294
+So the answer is B.
+
+178
+00:08:58.914 --> 00:09:00.980
+Remember it: Store it now, eat it later.
+
+179
+00:09:01.600 --> 00:09:02.909
+Time: about a minute.
+
+180
+00:09:04.679 --> 00:09:05.670
+That's item set A.
+
+181
+00:09:05.670 --> 00:09:07.487
+Check your answers against these.
+
+182
+00:09:08.107 --> 00:09:09.875
+Here is what this item set trained.
+
+183
+00:09:12.045 --> 00:09:14.867
+A new boss, record charges, a vague provision:
+
+184
+00:09:14.867 --> 00:09:17.320
+a big bath, with a cookie jar inside it.
+
+185
+00:09:17.940 --> 00:09:21.117
+Bonus terms belong to step 2: learn about management.
+
+186
+00:09:21.737 --> 00:09:24.177
+Negative accruals pull the M-score down.
+
+187
+00:09:24.177 --> 00:09:26.129
+Keep the sign when you multiply.
+
+188
+00:09:26.749 --> 00:09:29.512
+A low M-score is not a clean bill of health.
+
+189
+00:09:29.512 --> 00:09:32.840
+It screens for inflated earnings, not for a big bath.
+
+190
+00:09:33.460 --> 00:09:35.988
+Next: item set B, on earnings quality.

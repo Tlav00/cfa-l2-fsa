@@ -1,0 +1,609 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.329
+Practice, warm-up: Littondale Outdoor.
+
+2
+00:00:02.949 --> 00:00:06.612
+It covers a warm-up across the module: the quality spectrum,
+
+3
+00:00:06.612 --> 00:00:10.153
+classification, reading an M-score, and reading a Z-score.
+
+4
+00:00:10.773 --> 00:00:14.850
+Four quick questions to get your eye in before the harder practice sets.
+
+5
+00:00:14.850 --> 00:00:18.022
+Each one is a concept you should spot in under a minute.
+
+6
+00:00:18.642 --> 00:00:21.759
+Do all four at exam pace first, in about five minutes,
+
+7
+00:00:21.759 --> 00:00:23.664
+then we go through them together.
+
+8
+00:00:25.634 --> 00:00:27.628
+Warm-up: Littondale Outdoor.
+
+9
+00:00:27.628 --> 00:00:31.617
+Questions 1 to 4, twelve points, 5 minutes at exam pace.
+
+10
+00:00:32.237 --> 00:00:33.933
+Read the four questions first.
+
+11
+00:00:34.553 --> 00:00:37.613
+Each is a concept question: aim for about a minute each.
+
+12
+00:00:38.783 --> 00:00:40.014
+Littondale Outdoor.
+
+13
+00:00:40.014 --> 00:00:44.418
+A marketing cut, closure costs every year, an M-score and a Z-score.
+
+14
+00:00:45.038 --> 00:00:46.389
+Read the whole case now.
+
+15
+00:00:46.389 --> 00:00:49.090
+Pause the video if you need longer on this page.
+
+16
+00:00:51.760 --> 00:00:53.203
+And the four questions.
+
+17
+00:00:53.203 --> 00:00:56.652
+Do them now, at exam pace: about 5 minutes for the set.
+
+18
+00:00:57.822 --> 00:01:01.429
+Here is the whole case and all four questions on one screen.
+
+19
+00:01:01.429 --> 00:01:04.133
+Pause the video now and do them at exam pace.
+
+20
+00:01:04.133 --> 00:01:08.160
+Write down your answers, and how sure you are, before you carry on.
+
+21
+00:01:12.780 --> 00:01:13.053
+Done?
+
+22
+00:01:13.053 --> 00:01:16.644
+Let's go through it together, the way you'd tackle it in the exam.
+
+23
+00:01:18.114 --> 00:01:19.780
+Let's read the case together.
+
+24
+00:01:19.780 --> 00:01:23.398
+As we go, I'll mark what matters, and which question it is for.
+
+25
+00:01:24.418 --> 00:01:26.321
+Paragraph 2: a spending cut.
+
+26
+00:01:27.241 --> 00:01:29.826
+Paragraph 3: the same one-off, every year.
+
+27
+00:01:30.746 --> 00:01:32.477
+Paragraph 4: two scores.
+
+28
+00:01:33.397 --> 00:01:35.053
+That is everything we need.
+
+29
+00:01:35.053 --> 00:01:36.648
+Now, question by question.
+
+30
+00:01:38.218 --> 00:01:39.005
+Question 1.
+
+31
+00:01:39.005 --> 00:01:44.939
+The December marketing cut is best described as: A, accounting earnings management.
+
+32
+00:01:44.939 --> 00:01:47.870
+B, real earnings management, within GAAP.
+
+33
+00:01:47.870 --> 00:01:49.658
+C, a departure from GAAP.
+
+34
+00:01:50.278 --> 00:01:51.871
+So what is it really asking?
+
+35
+00:01:51.871 --> 00:01:54.888
+Did Littondale change its estimates, or its business?
+
+36
+00:01:55.508 --> 00:01:56.548
+Where do we look?
+
+37
+00:01:56.548 --> 00:01:57.282
+Paragraph 2.
+
+38
+00:01:57.902 --> 00:01:59.370
+So, the numbers we need.
+
+39
+00:01:59.990 --> 00:02:04.442
+Marketing cut: $9m, to meet the forecast, from paragraph 2.
+
+40
+00:02:05.612 --> 00:02:06.379
+The formula.
+
+41
+00:02:06.379 --> 00:02:08.105
+Real = change the business.
+
+42
+00:02:08.105 --> 00:02:10.343
+And our numbers are right under it.
+
+43
+00:02:10.963 --> 00:02:11.825
+Your turn first.
+
+44
+00:02:11.825 --> 00:02:15.920
+Have a go with these numbers, then press play and we will check it together.
+
+45
+00:02:19.040 --> 00:02:20.503
+Right, here's how I'd work it.
+
+46
+00:02:21.323 --> 00:02:24.973
+First, littondale changed what it actually spent, to hit a number.
+
+47
+00:02:25.593 --> 00:02:29.191
+That is real earnings management, and the accounting is still GAAP.
+
+48
+00:02:30.361 --> 00:02:31.594
+Which one would you pick?
+
+49
+00:02:31.594 --> 00:02:33.223
+Let us check each option in turn.
+
+50
+00:02:35.043 --> 00:02:37.937
+A is incorrect because no estimate or accounting
+
+51
+00:02:37.937 --> 00:02:40.349
+choice changed; the spending itself did.
+
+52
+00:02:40.969 --> 00:02:44.607
+B is correct because cutting real spending to meet a forecast
+
+53
+00:02:44.607 --> 00:02:47.828
+is real earnings management, and it stays within GAAP.
+
+54
+00:02:48.448 --> 00:02:51.717
+C is incorrect because the accounting complies with GAAP.
+
+55
+00:02:52.337 --> 00:02:53.641
+So the answer is B.
+
+56
+00:02:54.261 --> 00:02:56.780
+Remember it: Real = change the business.
+
+57
+00:02:57.400 --> 00:02:58.778
+Time: 20 seconds.
+
+58
+00:03:00.548 --> 00:03:01.350
+Question 2.
+
+59
+00:03:01.350 --> 00:03:05.509
+Reporting the closure costs as non-recurring most likely:
+
+60
+00:03:05.509 --> 00:03:09.595
+A, overstates core operating profit, but not net income.
+
+61
+00:03:09.595 --> 00:03:11.419
+B, overstates net income.
+
+62
+00:03:11.419 --> 00:03:14.119
+C, understates core operating profit.
+
+63
+00:03:14.739 --> 00:03:16.318
+So what is it really asking?
+
+64
+00:03:16.318 --> 00:03:18.967
+Which profit figure do the closure costs leave?
+
+65
+00:03:19.587 --> 00:03:20.662
+Where do we look?
+
+66
+00:03:20.662 --> 00:03:21.420
+Paragraph 3.
+
+67
+00:03:22.040 --> 00:03:23.508
+So, the numbers we need.
+
+68
+00:03:24.128 --> 00:03:28.732
+Closure costs: $22m, fourth year running, from paragraph 3.
+
+69
+00:03:29.902 --> 00:03:30.430
+The rule.
+
+70
+00:03:30.430 --> 00:03:31.837
+Right total, wrong line.
+
+71
+00:03:31.837 --> 00:03:33.890
+And our numbers are right under it.
+
+72
+00:03:34.510 --> 00:03:35.372
+Your turn first.
+
+73
+00:03:35.372 --> 00:03:39.467
+Have a go with these numbers, then press play and we will check it together.
+
+74
+00:03:42.587 --> 00:03:44.050
+Right, here's how I'd work it.
+
+75
+00:03:44.870 --> 00:03:49.352
+First, the costs still reduce net income; they are just shown below core profit.
+
+76
+00:03:49.972 --> 00:03:53.881
+So core operating profit is overstated; net income is not.
+
+77
+00:03:55.051 --> 00:03:56.285
+Which one would you pick?
+
+78
+00:03:56.285 --> 00:03:57.913
+Let us check each option in turn.
+
+79
+00:03:59.733 --> 00:04:03.040
+A is correct because moving a recurring cost below core
+
+80
+00:04:03.040 --> 00:04:06.827
+profit flatters core profit while leaving net income unchanged.
+
+81
+00:04:07.447 --> 00:04:11.513
+B is incorrect because the costs are still deducted in net income.
+
+82
+00:04:12.133 --> 00:04:15.989
+C is incorrect because taking costs out of core profit raises it.
+
+83
+00:04:16.609 --> 00:04:17.868
+So the answer is A.
+
+84
+00:04:18.488 --> 00:04:21.073
+Remember it: Special every year is not special.
+
+85
+00:04:21.693 --> 00:04:23.071
+Time: 20 seconds.
+
+86
+00:04:24.841 --> 00:04:25.767
+Question 3.
+
+87
+00:04:25.767 --> 00:04:32.416
+Based on its M-score, Littondale is best described as: A, a likely manipulator.
+
+88
+00:04:32.416 --> 00:04:36.288
+B, not flagged, because its score is negative.
+
+89
+00:04:36.288 --> 00:04:40.076
+C, not flagged, because −2.10 is below −1.78.
+
+90
+00:04:40.696 --> 00:04:43.395
+So what is it really asking?
+
+91
+00:04:43.395 --> 00:04:46.288
+Is −2.10 above or below −1.78?
+
+92
+00:04:46.908 --> 00:04:47.966
+Where do we look?
+
+93
+00:04:47.966 --> 00:04:48.713
+Paragraph 4.
+
+94
+00:04:49.333 --> 00:04:50.801
+So, the numbers we need.
+
+95
+00:04:51.421 --> 00:04:54.462
+M-score: −2.10, from paragraph 4.
+
+96
+00:04:55.082 --> 00:04:58.423
+Cut-off: −1.78, from paragraph 4.
+
+97
+00:04:59.593 --> 00:05:00.394
+The rule.
+
+98
+00:05:00.394 --> 00:05:02.086
+M > −1.78: flagged.
+
+99
+00:05:02.086 --> 00:05:05.202
+And our numbers are right under it.
+
+100
+00:05:05.822 --> 00:05:06.684
+Your turn first.
+
+101
+00:05:06.684 --> 00:05:10.779
+Have a go with these numbers, then press play and we will check it together.
+
+102
+00:05:13.899 --> 00:05:15.362
+Right, here's how I'd work it.
+
+103
+00:05:16.182 --> 00:05:22.518
+First, −2.10 is more negative than −1.78: it sits below the cut-off.
+
+104
+00:05:23.138 --> 00:05:25.010
+So Littondale is not flagged.
+
+105
+00:05:25.010 --> 00:05:28.817
+Almost every score is negative; the test is the comparison.
+
+106
+00:05:29.987 --> 00:05:31.220
+Which one would you pick?
+
+107
+00:05:31.220 --> 00:05:32.849
+Let us check each option in turn.
+
+108
+00:05:34.669 --> 00:05:39.634
+A is incorrect because −2.10 is below the cut-off, so it is not flagged.
+
+109
+00:05:40.254 --> 00:05:43.075
+B is incorrect because a negative score on its
+
+110
+00:05:43.075 --> 00:05:46.142
+own says nothing; flagged scores are negative too.
+
+111
+00:05:46.762 --> 00:05:52.344
+C is correct because −2.10 is below the −1.78 cut-off.
+
+112
+00:05:52.964 --> 00:05:54.234
+So the answer is C.
+
+113
+00:05:54.854 --> 00:05:56.767
+Remember it: Picture the number line.
+
+114
+00:05:57.387 --> 00:05:58.765
+Time: 20 seconds.
+
+115
+00:06:00.535 --> 00:06:01.328
+Question 4.
+
+116
+00:06:01.328 --> 00:06:05.364
+Littondale’s Z-score places it in: A, the distress zone.
+
+117
+00:06:05.364 --> 00:06:06.589
+B, the grey zone.
+
+118
+00:06:06.589 --> 00:06:07.814
+C, the safe zone.
+
+119
+00:06:08.434 --> 00:06:11.228
+So what is it really asking?
+
+120
+00:06:11.228 --> 00:06:14.819
+Where is 1.65 against 1.81 and 2.99?
+
+121
+00:06:15.439 --> 00:06:16.497
+Where do we look?
+
+122
+00:06:16.497 --> 00:06:17.244
+Paragraph 4.
+
+123
+00:06:17.864 --> 00:06:19.333
+So, the numbers we need.
+
+124
+00:06:19.953 --> 00:06:23.167
+Z-score: 1.65, from paragraph 4.
+
+125
+00:06:24.337 --> 00:06:25.077
+The rule.
+
+126
+00:06:25.077 --> 00:06:28.200
+Below 1.81 distress · above 2.99 safe.
+
+127
+00:06:28.200 --> 00:06:31.077
+And our numbers are right under it.
+
+128
+00:06:31.697 --> 00:06:32.559
+Your turn first.
+
+129
+00:06:32.559 --> 00:06:36.654
+Have a go with these numbers, then press play and we will check it together.
+
+130
+00:06:39.774 --> 00:06:41.237
+Right, here's how I'd work it.
+
+131
+00:06:42.057 --> 00:06:45.573
+First, 1.65 is below 1.81.
+
+132
+00:06:46.193 --> 00:06:49.342
+That is the distress zone: a higher risk of bankruptcy.
+
+133
+00:06:50.512 --> 00:06:51.746
+Which one would you pick?
+
+134
+00:06:51.746 --> 00:06:53.374
+Let us check each option in turn.
+
+135
+00:06:55.194 --> 00:06:59.942
+A is correct because a Z-score below 1.81 is in the distress zone.
+
+136
+00:07:00.562 --> 00:07:06.083
+B is incorrect because the grey zone runs from 1.81 to 2.99.
+
+137
+00:07:06.703 --> 00:07:10.705
+C is incorrect because the safe zone is above 2.99.
+
+138
+00:07:11.325 --> 00:07:12.584
+So the answer is A.
+
+139
+00:07:13.204 --> 00:07:15.857
+Remember it: Z low is bad; M high is bad.
+
+140
+00:07:16.477 --> 00:07:17.927
+Time: 15 seconds.
+
+141
+00:07:18.547 --> 00:07:19.307
+Still unsure?
+
+142
+00:07:19.307 --> 00:07:20.885
+Rewatch the lesson on this.
+
+143
+00:07:22.655 --> 00:07:23.433
+That's warm-up.
+
+144
+00:07:23.433 --> 00:07:25.145
+Check your answers against these.
+
+145
+00:07:25.765 --> 00:07:27.533
+Here is what this item set trained.
+
+146
+00:07:29.703 --> 00:07:34.369
+Cutting spending to hit a number is real earnings management, still inside GAAP.
+
+147
+00:07:34.989 --> 00:07:39.279
+Recurring costs called non-recurring flatter core profit, not net income.
+
+148
+00:07:39.899 --> 00:07:42.481
+M-score: above −1.78 is flagged.
+
+149
+00:07:42.481 --> 00:07:46.272
+Below it is not, even though both are negative.
+
+150
+00:07:46.892 --> 00:07:49.692
+Z-score: below 1.81 is distress.
+
+151
+00:07:49.692 --> 00:07:52.842
+Low is bad for Z; high is bad for M.
+
+152
+00:07:53.462 --> 00:07:55.591
+Next: practice item set 2, harder.

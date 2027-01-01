@@ -1,0 +1,697 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.310
+Practice item set: Starbotton Steel.
+
+2
+00:00:02.930 --> 00:00:06.957
+It covers a mixed item set: LIFO to FIFO, a commitment paid at
+
+3
+00:00:06.957 --> 00:00:11.114
+the start of each year, adjusted leverage, and supplier finance.
+
+4
+00:00:11.734 --> 00:00:15.466
+A US steelmaker on LIFO, with an electricity contract paid at
+
+5
+00:00:15.466 --> 00:00:19.382
+the start of each year, and a bank quietly paying its suppliers.
+
+6
+00:00:20.002 --> 00:00:22.505
+Four questions at real exam difficulty.
+
+7
+00:00:22.505 --> 00:00:25.649
+Do them at exam pace first, about twelve minutes,
+
+8
+00:00:25.649 --> 00:00:28.023
+then we go through each one together.
+
+9
+00:00:29.993 --> 00:00:32.437
+Practice item set: Starbotton Steel.
+
+10
+00:00:32.437 --> 00:00:36.306
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+11
+00:00:36.926 --> 00:00:39.893
+Read the four questions first, so you know what to hunt for.
+
+12
+00:00:40.513 --> 00:00:44.139
+Then read the case once, marking the numbers each question needs.
+
+13
+00:00:44.759 --> 00:00:46.662
+Budget 3 minutes a question.
+
+14
+00:00:46.662 --> 00:00:51.350
+A long calculation can take 4; a concept question should take 1 or 2.
+
+15
+00:00:51.970 --> 00:00:53.291
+Stuck after 4 minutes?
+
+16
+00:00:53.291 --> 00:00:55.333
+Pick your best answer and move on.
+
+17
+00:00:55.333 --> 00:00:57.676
+There is no penalty for a wrong answer.
+
+18
+00:00:58.846 --> 00:00:59.949
+Starbotton Steel.
+
+19
+00:00:59.949 --> 00:01:05.270
+Equity on FIFO, a contract paid in advance, adjusted leverage, and two statements.
+
+20
+00:01:05.890 --> 00:01:07.241
+Read the whole case now.
+
+21
+00:01:07.241 --> 00:01:09.942
+Pause the video if you need longer on this page.
+
+22
+00:01:12.612 --> 00:01:14.006
+And the four questions.
+
+23
+00:01:14.006 --> 00:01:17.399
+Do them now, at exam pace: about 12 minutes for the set.
+
+24
+00:01:18.569 --> 00:01:22.175
+Here is the whole case and all four questions on one screen.
+
+25
+00:01:22.175 --> 00:01:24.880
+Pause the video now and do them at exam pace.
+
+26
+00:01:24.880 --> 00:01:28.907
+Write down your answers, and how sure you are, before you carry on.
+
+27
+00:01:33.527 --> 00:01:33.799
+Done?
+
+28
+00:01:33.799 --> 00:01:37.390
+Let's go through it together, the way you'd tackle it in the exam.
+
+29
+00:01:38.860 --> 00:01:40.526
+Let's read the case together.
+
+30
+00:01:40.526 --> 00:01:44.145
+As we go, I'll mark what matters, and which question it is for.
+
+31
+00:01:45.165 --> 00:01:48.368
+Paragraph 1: LIFO, the reserve and the tax rate.
+
+32
+00:01:49.288 --> 00:01:51.159
+Paragraph 2: the balance sheet.
+
+33
+00:01:52.079 --> 00:01:54.775
+Paragraph 3: payments at the start of each year.
+
+34
+00:01:55.695 --> 00:01:58.331
+Paragraph 4: who really pays the suppliers?
+
+35
+00:01:59.251 --> 00:02:01.520
+Paragraph 6 is for Question 4.
+
+36
+00:02:02.440 --> 00:02:03.332
+Paragraph 7.
+
+37
+00:02:03.332 --> 00:02:05.193
+Mark: sustainable source.
+
+38
+00:02:05.193 --> 00:02:06.904
+That is for Question 4.
+
+39
+00:02:07.824 --> 00:02:09.480
+That is everything we need.
+
+40
+00:02:09.480 --> 00:02:11.076
+Now, question by question.
+
+41
+00:02:12.646 --> 00:02:14.004
+Question 1.
+
+42
+00:02:14.004 --> 00:02:22.646
+On a FIFO basis, Starbotton’s equity is closest to: A, $2,060 million.
+
+43
+00:02:22.646 --> 00:02:24.869
+B, $2,180 million.
+
+44
+00:02:24.869 --> 00:02:27.091
+C, $2,240 million.
+
+45
+00:02:27.711 --> 00:02:29.225
+So what is it really asking?
+
+46
+00:02:29.225 --> 00:02:31.659
+Which part of the reserve goes to the owners?
+
+47
+00:02:32.279 --> 00:02:33.287
+Where do we look?
+
+48
+00:02:33.287 --> 00:02:34.413
+Paragraphs 1 and 2.
+
+49
+00:02:35.033 --> 00:02:36.502
+So, the numbers we need.
+
+50
+00:02:37.122 --> 00:02:40.933
+Reserve: $240m, from paragraph 1.
+
+51
+00:02:41.553 --> 00:02:44.351
+Tax: 25%, from paragraph 1.
+
+52
+00:02:44.971 --> 00:02:48.204
+Equity: $2,000m, from paragraph 2.
+
+53
+00:02:49.374 --> 00:02:50.330
+The formula.
+
+54
+00:02:50.330 --> 00:02:53.598
+FIFO equity = equity + reserve × (1 − t).
+
+55
+00:02:53.598 --> 00:02:56.388
+And our numbers are right under it.
+
+56
+00:02:57.008 --> 00:02:57.870
+Your turn first.
+
+57
+00:02:57.870 --> 00:03:01.965
+Have a go with these numbers, then press play and we will check it together.
+
+58
+00:03:05.085 --> 00:03:06.548
+Right, here's how I'd work it.
+
+59
+00:03:07.368 --> 00:03:19.038
+First, 240 × 0.75 = 180 goes to equity; 240 × 0.25 = 60 goes to deferred tax.
+
+60
+00:03:19.658 --> 00:03:25.608
+Then, 2,000 + 180 = $2,180 million
+
+61
+00:03:26.778 --> 00:03:28.012
+Which one would you pick?
+
+62
+00:03:28.012 --> 00:03:29.641
+Let us check each option in turn.
+
+63
+00:03:31.461 --> 00:03:37.447
+A is incorrect because $2,060 million adds only the tax part of the reserve.
+
+64
+00:03:38.067 --> 00:03:43.094
+B is correct because equity rises by the
+
+65
+00:03:43.094 --> 00:03:48.875
+reserve after tax: 2,000 + 240 × 0.75 = 2,180.
+
+66
+00:03:49.495 --> 00:03:56.304
+C is incorrect because $2,240 million adds the whole reserve, ignoring tax.
+
+67
+00:03:56.924 --> 00:03:58.228
+So the answer is B.
+
+68
+00:03:58.848 --> 00:04:02.343
+Remember it: Owners get (1 − t), the taxman t.
+
+69
+00:04:02.963 --> 00:04:04.322
+Time: 30 seconds.
+
+70
+00:04:06.092 --> 00:04:07.435
+Question 2.
+
+71
+00:04:07.435 --> 00:04:17.199
+The present value of the electricity contract is closest to: A, $319.14 million.
+
+72
+00:04:17.199 --> 00:04:19.518
+B, $360.00 million.
+
+73
+00:04:19.518 --> 00:04:21.836
+C, $335.09 million.
+
+74
+00:04:22.456 --> 00:04:24.336
+So what is it really asking?
+
+75
+00:04:24.336 --> 00:04:28.029
+Four payments of 90 at 5%, each at the start of a year.
+
+76
+00:04:28.649 --> 00:04:29.723
+Where do we look?
+
+77
+00:04:29.723 --> 00:04:30.482
+Paragraph 3.
+
+78
+00:04:31.102 --> 00:04:32.570
+So, the numbers we need.
+
+79
+00:04:33.190 --> 00:04:37.927
+Payments: $90m, start of each year, 4 years, from paragraph 3.
+
+80
+00:04:38.547 --> 00:04:41.025
+Rate: 5%, from paragraph 3.
+
+81
+00:04:42.195 --> 00:04:43.399
+The formula.
+
+82
+00:04:43.399 --> 00:04:50.827
+Start of year: PV = PMT × [1 − (1 + r) to the power of −N ] ÷ r × (1 + r).
+
+83
+00:04:50.827 --> 00:04:54.339
+And our numbers are right under it.
+
+84
+00:04:54.959 --> 00:04:55.821
+Your turn first.
+
+85
+00:04:55.821 --> 00:04:59.916
+Have a go with these numbers, then press play and we will check it together.
+
+86
+00:05:03.036 --> 00:05:04.500
+Right, here's how I'd work it.
+
+87
+00:05:05.320 --> 00:05:09.302
+First, the first payment falls at once, so this is an annuity due.
+
+88
+00:05:09.302 --> 00:05:11.293
+Set the calculator to begin mode.
+
+89
+00:05:11.913 --> 00:05:17.096
+Check it: 319.14 times one point oh five, 335.09.
+
+90
+00:05:17.096 --> 00:05:21.750
+Then switch the calculator back to end mode.
+
+91
+00:05:22.920 --> 00:05:24.154
+Which one would you pick?
+
+92
+00:05:24.154 --> 00:05:25.782
+Let us check each option in turn.
+
+93
+00:05:27.602 --> 00:05:31.297
+A is incorrect because $319.14 million treats
+
+94
+00:05:31.297 --> 00:05:34.910
+the payments as due at the end of each year.
+
+95
+00:05:35.530 --> 00:05:40.971
+B is incorrect because $360 million is the undiscounted total.
+
+96
+00:05:41.591 --> 00:05:45.356
+C is correct because four payments of 90 at
+
+97
+00:05:45.356 --> 00:05:49.558
+the start of each year, at 5%, are worth 335.09.
+
+98
+00:05:50.178 --> 00:05:51.448
+So the answer is C.
+
+99
+00:05:52.068 --> 00:05:55.246
+Remember it: Start of year: BGN, then back to END.
+
+100
+00:05:55.866 --> 00:05:57.175
+Time: about a minute.
+
+101
+00:05:58.945 --> 00:06:00.023
+Question 3.
+
+102
+00:06:00.023 --> 00:06:05.216
+With the contract in debt and equity on a FIFO basis,
+
+103
+00:06:05.216 --> 00:06:10.800
+Starbotton’s debt-to-equity ratio is closest to: A, 0.84.
+
+104
+00:06:10.800 --> 00:06:11.584
+B, 0.92.
+
+105
+00:06:11.584 --> 00:06:12.368
+C, 0.75.
+
+106
+00:06:12.988 --> 00:06:14.866
+So what is it really asking?
+
+107
+00:06:14.866 --> 00:06:17.214
+Debt plus the PV, over FIFO equity.
+
+108
+00:06:17.834 --> 00:06:18.836
+Where do we look?
+
+109
+00:06:18.836 --> 00:06:21.842
+Paragraph 2, and your answers to Questions 1 and 2.
+
+110
+00:06:22.462 --> 00:06:23.930
+So, the numbers we need.
+
+111
+00:06:24.550 --> 00:06:28.178
+Debt: $1,500m, from paragraph 2.
+
+112
+00:06:28.798 --> 00:06:32.764
+PV: 335.09, from Question 2.
+
+113
+00:06:33.384 --> 00:06:37.270
+FIFO equity: 2,180, from Question 1.
+
+114
+00:06:38.440 --> 00:06:39.383
+The formula.
+
+115
+00:06:39.383 --> 00:06:41.425
+(Debt + PV) ÷ FIFO equity.
+
+116
+00:06:41.425 --> 00:06:44.175
+And our numbers are right under it.
+
+117
+00:06:44.795 --> 00:06:45.657
+Your turn first.
+
+118
+00:06:45.657 --> 00:06:49.751
+Have a go with these numbers, then press play and we will check it together.
+
+119
+00:06:52.871 --> 00:06:54.335
+Right, here's how I'd work it.
+
+120
+00:06:55.155 --> 00:07:03.738
+First, debt = 1,500 + 335.09 = 1,835.09.
+
+121
+00:07:03.738 --> 00:07:06.956
+Equity = 2,180.
+
+122
+00:07:07.576 --> 00:07:15.735
+Then, 1,835.09 ÷ 2,180 = 0.84
+
+123
+00:07:16.905 --> 00:07:18.138
+Which one would you pick?
+
+124
+00:07:18.138 --> 00:07:19.767
+Let us check each option in turn.
+
+125
+00:07:21.587 --> 00:07:31.837
+A is correct because adjusted debt of 1,835.09 over FIFO equity of 2,180 is 0.84.
+
+126
+00:07:32.457 --> 00:07:36.416
+B is incorrect because 0.92 keeps LIFO equity.
+
+127
+00:07:37.036 --> 00:07:42.936
+C is incorrect because 0.75 is the reported ratio, with neither adjustment.
+
+128
+00:07:43.556 --> 00:07:44.815
+So the answer is A.
+
+129
+00:07:45.435 --> 00:07:48.203
+Remember it: Adjust both sides, then divide.
+
+130
+00:07:48.823 --> 00:07:50.132
+Time: about a minute.
+
+131
+00:07:51.902 --> 00:07:52.679
+Question 4.
+
+132
+00:07:52.679 --> 00:07:55.717
+Which of Kettering’s statements is correct?
+
+133
+00:07:55.717 --> 00:07:57.130
+A, Statement 2 only.
+
+134
+00:07:57.130 --> 00:07:58.472
+B, Both statements.
+
+135
+00:07:58.472 --> 00:07:59.885
+C, Statement 1 only.
+
+136
+00:08:00.505 --> 00:08:02.171
+So what is it really asking?
+
+137
+00:08:02.171 --> 00:08:04.730
+What does the reserve do to current assets?
+
+138
+00:08:04.730 --> 00:08:08.122
+Is a bank paying your suppliers a lasting source of cash?
+
+139
+00:08:08.742 --> 00:08:09.982
+Where do we look?
+
+140
+00:08:09.982 --> 00:08:11.806
+Paragraphs 2, 4, 6 and 7.
+
+141
+00:08:12.426 --> 00:08:13.894
+So, the numbers we need.
+
+142
+00:08:14.514 --> 00:08:20.249
+Current assets, liabilities: 1,800 and 1,200, from paragraph 2.
+
+143
+00:08:20.869 --> 00:08:26.230
+Supplier finance: +$110m of CFO, from paragraph 4.
+
+144
+00:08:27.400 --> 00:08:28.004
+The rule.
+
+145
+00:08:28.004 --> 00:08:30.085
+FIFO: current assets + reserve.
+
+146
+00:08:30.085 --> 00:08:32.434
+And our numbers are right under it.
+
+147
+00:08:33.054 --> 00:08:33.916
+Your turn first.
+
+148
+00:08:33.916 --> 00:08:38.011
+Have a go with these numbers, then press play and we will check it together.
+
+149
+00:08:41.130 --> 00:08:42.594
+Right, here's how I'd work it.
+
+150
+00:08:43.414 --> 00:08:53.519
+First, Statement 1: (1,800 + 240) ÷ 1,200 = 1.70, against 1.50 reported.
+
+151
+00:08:53.519 --> 00:08:54.642
+Correct.
+
+152
+00:08:55.262 --> 00:08:59.486
+Then, Statement 2: supplier finance is borrowing from the bank;
+
+153
+00:08:59.486 --> 00:09:01.899
+it lifts CFO once and does not last.
+
+154
+00:09:01.899 --> 00:09:02.570
+Incorrect.
+
+155
+00:09:03.740 --> 00:09:04.973
+Which one would you pick?
+
+156
+00:09:04.973 --> 00:09:06.602
+Let us check each option in turn.
+
+157
+00:09:08.422 --> 00:09:10.809
+A is incorrect because Statement 2 is wrong.
+
+158
+00:09:11.429 --> 00:09:13.952
+B is incorrect because Statement 2 is wrong.
+
+159
+00:09:14.572 --> 00:09:19.537
+C is correct because FIFO raises current assets by the full reserve,
+
+160
+00:09:19.537 --> 00:09:23.188
+to a current ratio of 1.70, while supplier finance
+
+161
+00:09:23.188 --> 00:09:26.765
+is debt-like and not a sustainable source of CFO.
+
+162
+00:09:27.385 --> 00:09:28.655
+So the answer is C.
+
+163
+00:09:29.275 --> 00:09:32.270
+Remember it: A bank paying your suppliers is borrowing.
+
+164
+00:09:32.890 --> 00:09:34.199
+Time: about a minute.
+
+165
+00:09:35.969 --> 00:09:37.346
+That's practice item set.
+
+166
+00:09:37.346 --> 00:09:39.164
+Check your answers against these.
+
+167
+00:09:39.784 --> 00:09:41.552
+Here is what this item set trained.
+
+168
+00:09:43.722 --> 00:09:46.280
+FIFO equity takes the reserve after tax;
+
+169
+00:09:46.280 --> 00:09:49.093
+inventory and current assets take all of it.
+
+170
+00:09:49.713 --> 00:09:53.554
+Payments at the start of each year: BGN mode, then back to END.
+
+171
+00:09:54.174 --> 00:09:59.015
+Adjust both sides before dividing: commitments into debt, FIFO into equity.
+
+172
+00:09:59.635 --> 00:10:02.590
+Supplier finance is borrowing in disguise.
+
+173
+00:10:02.590 --> 00:10:05.264
+It is not a sustainable source of CFO.
+
+174
+00:10:05.884 --> 00:10:08.567
+Next: rapid recall of the patterns and traps.

@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.107
+Practice, rapid recall: the patterns and traps
+
+2
+00:00:03.107 --> 00:00:05.898
+in Evaluating Quality of Financial Reports.
+
+3
+00:00:06.518 --> 00:00:09.201
+It covers the traps Level II sets in this module,
+
+4
+00:00:09.201 --> 00:00:12.868
+and the words in a question that tell you which pattern you are in.
+
+5
+00:00:13.488 --> 00:00:16.022
+Fourteen traps, each with the way to avoid it,
+
+6
+00:00:16.022 --> 00:00:19.822
+then the cue words that tell you which pattern a question is testing.
+
+7
+00:00:20.442 --> 00:00:24.221
+Before each trick appears, say out loud how you would avoid the trap.
+
+8
+00:00:24.221 --> 00:00:25.699
+Pause whenever you need to.
+
+9
+00:00:27.669 --> 00:00:30.919
+Adding back a “one-off” charge that appears every year.
+
+10
+00:00:30.919 --> 00:00:33.873
+To remember it: Special every year is not special.
+
+11
+00:00:34.493 --> 00:00:38.519
+Taking a one-off gain out before tax instead of after tax.
+
+12
+00:00:38.519 --> 00:00:41.573
+To remember it: One-offs come out × (1 − t).
+
+13
+00:00:42.193 --> 00:00:46.627
+Dividing the change in NOA by the ending or the opening NOA.
+
+14
+00:00:46.627 --> 00:00:49.509
+To remember it: Always the average NOA.
+
+15
+00:00:50.129 --> 00:00:55.686
+Leaving CFI out of the cash-flow accruals ratio, or getting its sign wrong.
+
+16
+00:00:55.686 --> 00:00:59.168
+To remember it: NI minus (CFO + CFI), together.
+
+17
+00:00:59.788 --> 00:01:04.668
+Adding the SGAI and LEVI terms instead of subtracting them.
+
+18
+00:01:04.668 --> 00:01:08.555
+To remember it: Two minus signs: SGAI and LEVI.
+
+19
+00:01:09.725 --> 00:01:12.980
+Dropping the sign of negative accruals in the M-score.
+
+20
+00:01:12.980 --> 00:01:15.874
+To remember it: Keep the sign when you multiply.
+
+21
+00:01:16.494 --> 00:01:20.029
+Reading a score below −1.78 as flagged.
+
+22
+00:01:20.029 --> 00:01:25.016
+To remember it: Flagged means less negative than −1.78.
+
+23
+00:01:25.636 --> 00:01:28.071
+Using book equity in the Z-score’s D.
+
+24
+00:01:28.071 --> 00:01:32.745
+To remember it: D is the market value of equity over total liabilities.
+
+25
+00:01:33.365 --> 00:01:36.724
+Working mean reversion on the original gap in year two.
+
+26
+00:01:36.724 --> 00:01:40.145
+To remember it: Each year, work on the gap that is left.
+
+27
+00:01:40.765 --> 00:01:44.747
+Treating capitalised costs as a change in free cash flow.
+
+28
+00:01:44.747 --> 00:01:49.638
+To remember it: CFO and capex move together: same cash, different box.
+
+29
+00:01:50.808 --> 00:01:55.661
+Adding the undiscounted total of a commitment, or using the wrong timing.
+
+30
+00:01:55.661 --> 00:01:58.786
+To remember it: PV it; start of year means BGN.
+
+31
+00:01:59.406 --> 00:02:02.034
+Giving equity the whole LIFO reserve.
+
+32
+00:02:02.034 --> 00:02:07.219
+To remember it: Inventory gets all of it, equity (1 − t), deferred tax t.
+
+33
+00:02:07.839 --> 00:02:11.708
+Thinking a goodwill write-off changes debt to tangible equity.
+
+34
+00:02:11.708 --> 00:02:14.579
+To remember it: Already out, so nothing moves.
+
+35
+00:02:15.199 --> 00:02:18.015
+Reading a key audit matter as an error,
+
+36
+00:02:18.015 --> 00:02:21.552
+or a going-concern section as a modified opinion.
+
+37
+00:02:21.552 --> 00:02:26.317
+To remember it: KAM = where to look; doubt is not a qualification.
+
+38
+00:02:27.487 --> 00:02:30.946
+When it says “best described as” + a list of practices:
+
+39
+00:02:30.946 --> 00:02:35.348
+Place it on the spectrum: real, accounting, non-compliant, fictitious.
+
+40
+00:02:35.968 --> 00:02:40.194
+When it says “most likely performing which step”: Big MAC With Sauce, Quick.
+
+41
+00:02:40.814 --> 00:02:42.662
+When it says “M-score ...
+
+42
+00:02:42.662 --> 00:02:46.875
+closest to”: Eight products, two minus signs, then −4.84.
+
+43
+00:02:47.495 --> 00:02:50.413
+When it says “adds the most to the M-score”:
+
+44
+00:02:50.413 --> 00:02:53.332
+Coefficient × (index − 1); Accruals in full.
+
+45
+00:02:53.952 --> 00:03:01.278
+When it says “accruals ratio”: Change in NOA, or NI − (CFO + CFI), over average NOA.
+
+46
+00:03:01.898 --> 00:03:05.652
+When it says “underlying CFO, as the analyst defines it”:
+
+47
+00:03:05.652 --> 00:03:08.880
+One-offs out; classification to the peers’ basis.
+
+48
+00:03:09.500 --> 00:03:11.419
+When it says “which attribute ...
+
+49
+00:03:11.419 --> 00:03:14.733
+most at risk”: Missing, mismeasured or hidden: C, U or P.
+
+50
+00:03:15.903 --> 00:03:18.844
+Most wrong answers leave one step out: the tax,
+
+51
+00:03:18.844 --> 00:03:21.534
+the average, the CFI, the sign, the timing.
+
+52
+00:03:22.154 --> 00:03:26.522
+Statements are tested on the exceptions: conservative is biased,
+
+53
+00:03:26.522 --> 00:03:30.139
+a KAM is not an error, going concern is not modified.
+
+54
+00:03:30.759 --> 00:03:33.956
+Read the cue words first; they tell you which pattern you are in.
+
+55
+00:03:34.576 --> 00:03:38.213
+Then work it, and check the trap that the distractors are built on.
+
+56
+00:03:38.833 --> 00:03:42.400
+That completes Evaluating Quality of Financial Reports.
+
+57
+00:03:42.400 --> 00:03:46.356
+Next: Integration of Financial Statement Analysis Techniques.

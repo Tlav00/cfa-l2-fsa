@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.009
+End of chapter for Evaluating Quality of Financial Reports:
+
+2
+00:00:04.009 --> 00:00:06.448
+every formula and must-remember fact.
+
+3
+00:00:07.068 --> 00:00:11.989
+It covers all thirteen LOS: the M-score, the accruals ratios, persistence,
+
+4
+00:00:11.989 --> 00:00:16.645
+mean reversion, DSO, the Z-score, underlying cash flow and the balance
+
+5
+00:00:16.645 --> 00:00:21.433
+sheet adjustments, then the rules and memory tricks for everything else.
+
+6
+00:00:22.053 --> 00:00:25.763
+One place for every formula and every fact you need to remember,
+
+7
+00:00:25.763 --> 00:00:28.083
+so you can copy them into your notebook.
+
+8
+00:00:28.083 --> 00:00:30.402
+Pause after each card and write it down.
+
+9
+00:00:31.022 --> 00:00:34.712
+First the formulas, then the rules with a memory trick for each.
+
+10
+00:00:34.712 --> 00:00:36.846
+Pause the video whenever you need to.
+
+11
+00:00:38.816 --> 00:00:39.990
+The M-score.
+
+12
+00:00:39.990 --> 00:00:42.046
+Above −1.78: flagged.
+
+13
+00:00:42.046 --> 00:00:45.569
+SGAI and LEVI carry the minus signs.
+
+14
+00:00:46.189 --> 00:00:47.828
+The M-score shortcut.
+
+15
+00:00:47.828 --> 00:00:50.014
+Nothing changed gives −2.48.
+
+16
+00:00:50.014 --> 00:00:52.667
+Use it to find the biggest driver.
+
+17
+00:00:53.287 --> 00:00:54.611
+Net operating assets.
+
+18
+00:00:54.611 --> 00:00:56.943
+Take the financing out of both sides.
+
+19
+00:00:58.113 --> 00:00:59.958
+Balance-sheet accruals ratio.
+
+20
+00:00:59.958 --> 00:01:01.739
+Higher ratio, lower quality.
+
+21
+00:01:02.359 --> 00:01:04.164
+Cash-flow accruals ratio.
+
+22
+00:01:04.164 --> 00:01:07.629
+CFI is usually negative, so it adds to accruals.
+
+23
+00:01:08.249 --> 00:01:08.990
+Persistence.
+
+24
+00:01:08.990 --> 00:01:10.658
+Cash sticks, accruals slip.
+
+25
+00:01:11.828 --> 00:01:13.090
+Sustainable earnings.
+
+26
+00:01:13.090 --> 00:01:15.374
+Keep the “one-off” charges that recur.
+
+27
+00:01:15.994 --> 00:01:16.925
+Mean reversion.
+
+28
+00:01:16.925 --> 00:01:19.408
+Each year, work on the gap that is left.
+
+29
+00:01:20.028 --> 00:01:22.114
+Days of sales and of inventory.
+
+30
+00:01:22.114 --> 00:01:24.671
+Rising faster than sales: look closer.
+
+31
+00:01:25.841 --> 00:01:27.416
+Altman Z-score.
+
+32
+00:01:27.416 --> 00:01:32.350
+D = market value of equity ÷ total liabilities.
+
+33
+00:01:32.350 --> 00:01:36.234
+Below 1.81 distress, above 2.99 safe.
+
+34
+00:01:36.854 --> 00:01:38.086
+Underlying CFO.
+
+35
+00:01:38.086 --> 00:01:43.344
+Capitalising a cost: CFO up, capex up, free cash flow unchanged.
+
+36
+00:01:43.964 --> 00:01:45.166
+Adjusted leverage.
+
+37
+00:01:45.166 --> 00:01:49.377
+Payments at the start of each year: BGN mode, then back to END.
+
+38
+00:01:50.547 --> 00:01:51.738
+LIFO to FIFO.
+
+39
+00:01:51.738 --> 00:01:54.761
+Owners get (1 − t), the taxman t.
+
+40
+00:01:55.931 --> 00:01:59.268
+Judge reporting quality first, then earnings quality.
+
+41
+00:01:59.268 --> 00:02:03.235
+If reporting quality is low, earnings quality cannot be judged.
+
+42
+00:02:03.235 --> 00:02:06.195
+To remember it: A blurred photo hides the view.
+
+43
+00:02:06.815 --> 00:02:11.941
+The spectrum, top to bottom: GAAP and sustainable, GAAP but low earnings quality,
+
+44
+00:02:11.941 --> 00:02:15.927
+biased choices, earnings management, non-compliant, fictitious.
+
+45
+00:02:15.927 --> 00:02:19.471
+To remember it: Every rung down, trust the numbers less.
+
+46
+00:02:20.091 --> 00:02:23.251
+Real earnings management changes the business;
+
+47
+00:02:23.251 --> 00:02:26.891
+accounting earnings management changes the estimates.
+
+48
+00:02:26.891 --> 00:02:29.363
+Conservative choices are biased too.
+
+49
+00:02:29.363 --> 00:02:33.759
+To remember it: Real = the business; accounting = the estimates.
+
+50
+00:02:34.379 --> 00:02:38.074
+Cookie jar: over-provide in a good year, release it later.
+
+51
+00:02:38.074 --> 00:02:43.362
+Big bath: dump every charge into one bad year, often a new chief executive’s first.
+
+52
+00:02:43.362 --> 00:02:46.102
+To remember it: Store it now, eat it later.
+
+53
+00:02:47.272 --> 00:02:49.957
+The four problem areas: amounts and timing,
+
+54
+00:02:49.957 --> 00:02:53.266
+classification, acquisitions, and legal but not real.
+
+55
+00:02:53.266 --> 00:02:56.762
+To remember it: When, where, the deal, and the disguise.
+
+56
+00:02:57.382 --> 00:03:02.819
+Misreporting needs motivation, opportunity and rationalisation: the fraud triangle.
+
+57
+00:03:02.819 --> 00:03:05.897
+To remember it: A reason, a way, and an excuse.
+
+58
+00:03:06.517 --> 00:03:10.005
+The seven steps: business, managers, accounting areas,
+
+59
+00:03:10.005 --> 00:03:13.234
+comparisons, warning signs, segments, quant tools.
+
+60
+00:03:13.234 --> 00:03:15.946
+To remember it: Big MAC With Sauce, Quick.
+
+61
+00:03:16.566 --> 00:03:20.074
+The M-score uses accounting data, managers can game it,
+
+62
+00:03:20.074 --> 00:03:22.497
+and it gives a probability, not proof.
+
+63
+00:03:22.497 --> 00:03:25.048
+To remember it: A screen, not a verdict.
+
+64
+00:03:26.218 --> 00:03:29.649
+Five earnings quality indicators: recurring earnings,
+
+65
+00:03:29.649 --> 00:03:33.793
+accruals, mean reversion, beating benchmarks, external warnings.
+
+66
+00:03:33.793 --> 00:03:37.290
+To remember it: Real Accountants Rarely Bend Evidence.
+
+67
+00:03:37.910 --> 00:03:42.600
+Extreme earnings revert to the mean, and faster when they are mostly accruals.
+
+68
+00:03:42.600 --> 00:03:44.765
+To remember it: Accruals fade first.
+
+69
+00:03:45.385 --> 00:03:49.033
+Good cash flow is positive, comes from the core business,
+
+70
+00:03:49.033 --> 00:03:52.105
+covers capex, dividends and debt, and is steady.
+
+71
+00:03:52.105 --> 00:03:55.304
+To remember it: Positive, core, covering and calm.
+
+72
+00:03:55.924 --> 00:03:59.377
+IFRS: interest paid is operating or financing;
+
+73
+00:03:59.377 --> 00:04:03.806
+interest and dividends received are operating or investing.
+
+74
+00:04:03.806 --> 00:04:08.385
+US GAAP: interest is operating, dividends paid are financing.
+
+75
+00:04:08.385 --> 00:04:11.914
+To remember it: US GAAP: interest is operating.
+
+76
+00:04:13.084 --> 00:04:18.011
+Balance sheet quality: complete, unbiased measurement, clear presentation.
+
+77
+00:04:18.011 --> 00:04:23.006
+A goodwill write-off raises debt-to-equity but not debt to tangible equity.
+
+78
+00:04:23.006 --> 00:04:27.001
+To remember it: A full CUP; goodwill is the first to vanish.
+
+79
+00:04:27.621 --> 00:04:33.002
+Sources of risk: notes, the auditor’s report, MD&A, filings and the press.
+
+80
+00:04:33.002 --> 00:04:38.745
+A going-concern section is not a modified opinion; a KAM is not a misstatement.
+
+81
+00:04:38.745 --> 00:04:41.508
+To remember it: Who left: the eight-K.
+
+82
+00:04:41.508 --> 00:04:43.471
+What’s late: the N T ten-K.
+
+83
+00:04:43.471 --> 00:04:45.289
+Who’s related: the proxy.
+
+84
+00:04:46.459 --> 00:04:49.452
+Reporting quality first, then earnings quality.
+
+85
+00:04:49.452 --> 00:04:53.336
+A biased or non-compliant report cannot show you the results.
+
+86
+00:04:53.956 --> 00:04:58.375
+Screen with the M-score and the accruals ratios; cash sticks, accruals slip.
+
+87
+00:04:58.995 --> 00:05:03.625
+Rebuild CFO and the balance sheet before you judge cash flow or leverage.
+
+88
+00:05:04.245 --> 00:05:05.747
+The auditor warns late.
+
+89
+00:05:05.747 --> 00:05:09.142
+Read the notes, the MD&A, the filings and the press.
+
+90
+00:05:09.762 --> 00:05:11.040
+Next: item set A.

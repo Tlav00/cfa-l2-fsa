@@ -1,0 +1,697 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.906
+End of chapter, item set B for Evaluating
+
+2
+00:00:02.906 --> 00:00:06.169
+Quality of Financial Reports: Hawes Electronics.
+
+3
+00:00:06.789 --> 00:00:10.305
+It covers LOS 5 to 8: indicators of earnings quality,
+
+4
+00:00:10.305 --> 00:00:14.950
+sustainable earnings, mean reversion, and evaluating earnings quality.
+
+5
+00:00:15.570 --> 00:00:18.960
+A sensor maker with the best return in its industry.
+
+6
+00:00:18.960 --> 00:00:21.893
+Both accruals ratios, a persistence forecast,
+
+7
+00:00:21.893 --> 00:00:25.348
+and two statements on receivables and mean reversion.
+
+8
+00:00:25.968 --> 00:00:28.799
+Questions five to eight, laid out like the exam.
+
+9
+00:00:28.799 --> 00:00:31.688
+Do them at exam pace first, about twelve minutes,
+
+10
+00:00:31.688 --> 00:00:33.870
+then we go through each one together.
+
+11
+00:00:35.840 --> 00:00:37.998
+Item set B: Hawes Electronics.
+
+12
+00:00:37.998 --> 00:00:42.098
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+13
+00:00:42.718 --> 00:00:45.685
+Read the four questions first, so you know what to hunt for.
+
+14
+00:00:46.305 --> 00:00:49.931
+Then read the case once, marking the numbers each question needs.
+
+15
+00:00:50.551 --> 00:00:52.453
+Budget 3 minutes a question.
+
+16
+00:00:52.453 --> 00:00:57.141
+A long calculation can take 4; a concept question should take 1 or 2.
+
+17
+00:00:57.761 --> 00:00:59.083
+Stuck after 4 minutes?
+
+18
+00:00:59.083 --> 00:01:01.125
+Pick your best answer and move on.
+
+19
+00:01:01.125 --> 00:01:03.468
+There is no penalty for a wrong answer.
+
+20
+00:01:04.638 --> 00:01:05.858
+Hawes Electronics.
+
+21
+00:01:05.858 --> 00:01:10.942
+Net operating assets, both accruals ratios, a forecast, and two statements.
+
+22
+00:01:11.562 --> 00:01:12.913
+Read the whole case now.
+
+23
+00:01:12.913 --> 00:01:15.614
+Pause the video if you need longer on this page.
+
+24
+00:01:18.284 --> 00:01:19.678
+And the four questions.
+
+25
+00:01:19.678 --> 00:01:23.071
+Do them now, at exam pace: about 12 minutes for the set.
+
+26
+00:01:24.241 --> 00:01:27.847
+Here is the whole case and all four questions on one screen.
+
+27
+00:01:27.847 --> 00:01:30.552
+Pause the video now and do them at exam pace.
+
+28
+00:01:30.552 --> 00:01:34.579
+Write down your answers, and how sure you are, before you carry on.
+
+29
+00:01:39.199 --> 00:01:39.471
+Done?
+
+30
+00:01:39.471 --> 00:01:43.062
+Let's go through it together, the way you'd tackle it in the exam.
+
+31
+00:01:44.532 --> 00:01:46.198
+Let's read the case together.
+
+32
+00:01:46.198 --> 00:01:49.817
+As we go, I'll mark what matters, and which question it is for.
+
+33
+00:01:50.837 --> 00:01:55.485
+Exhibit 1: two balance sheets, revenue, receivables and this year’s cash flows.
+
+34
+00:01:56.405 --> 00:01:59.139
+Paragraph 2: the model, and how it splits earnings.
+
+35
+00:02:00.059 --> 00:02:02.987
+Paragraph 3: the highest return in the industry.
+
+36
+00:02:03.907 --> 00:02:04.892
+Paragraph 5.
+
+37
+00:02:04.892 --> 00:02:07.189
+Mark: rose by about 14 days.
+
+38
+00:02:07.189 --> 00:02:09.076
+That is for Question 8.
+
+39
+00:02:09.996 --> 00:02:10.811
+Paragraph 6.
+
+40
+00:02:10.811 --> 00:02:13.325
+Mark: persist longer than its peers’.
+
+41
+00:02:13.325 --> 00:02:14.887
+That is for Question 8.
+
+42
+00:02:15.807 --> 00:02:17.464
+That is everything we need.
+
+43
+00:02:17.464 --> 00:02:19.059
+Now, question by question.
+
+44
+00:02:20.629 --> 00:02:21.868
+Question 5.
+
+45
+00:02:21.868 --> 00:02:29.419
+Hawes’s balance-sheet-based accruals ratio is closest to: A, 12.2%.
+
+46
+00:02:29.419 --> 00:02:30.433
+B, 13.0%.
+
+47
+00:02:30.433 --> 00:02:31.447
+C, 13.9%.
+
+48
+00:02:32.067 --> 00:02:33.713
+So what is it really asking?
+
+49
+00:02:33.713 --> 00:02:36.534
+NOA each year, then the change over the average.
+
+50
+00:02:37.154 --> 00:02:38.214
+Where do we look?
+
+51
+00:02:38.214 --> 00:02:38.837
+Exhibit 1.
+
+52
+00:02:39.457 --> 00:02:40.926
+So, the numbers we need.
+
+53
+00:02:41.546 --> 00:02:49.054
+Assets, cash: 5,400 and 400 → 6,100 and 380, from Exhibit 1.
+
+54
+00:02:49.674 --> 00:02:59.744
+Liabilities, debt: 2,900 and 1,700 → 3,150 and 1,760, from Exhibit 1.
+
+55
+00:03:00.914 --> 00:03:02.022
+The formula.
+
+56
+00:03:02.022 --> 00:03:07.841
+NOA = (total assets − cash) − (total liabilities − total debt).
+
+57
+00:03:07.841 --> 00:03:11.167
+Ratio = change in NOA ÷ average NOA.
+
+58
+00:03:11.167 --> 00:03:14.399
+And our numbers are right under it.
+
+59
+00:03:15.019 --> 00:03:15.881
+Your turn first.
+
+60
+00:03:15.881 --> 00:03:19.976
+Have a go with these numbers, then press play and we will check it together.
+
+61
+00:03:23.096 --> 00:03:24.560
+Right, here's how I'd work it.
+
+62
+00:03:25.380 --> 00:03:36.209
+First, last year: (5,400 − 400) − (2,900 − 1,700) = 3,800.
+
+63
+00:03:36.209 --> 00:03:45.732
+This year: (6,100 − 380) − (3,150 − 1,760) = 4,330.
+
+64
+00:03:46.352 --> 00:03:53.250
+Then, change 530 ÷ average 4,065 = 13.0%
+
+65
+00:03:54.420 --> 00:03:55.653
+Which one would you pick?
+
+66
+00:03:55.653 --> 00:03:57.282
+Let us check each option in turn.
+
+67
+00:03:59.102 --> 00:04:04.575
+A is incorrect because 12.2% divides by this year’s NOA, not the average.
+
+68
+00:04:05.195 --> 00:04:13.333
+B is correct because NOA rose by 530 on an average of 4,065, which is 13.0%.
+
+69
+00:04:13.953 --> 00:04:19.287
+C is incorrect because 13.9% divides by last year’s NOA.
+
+70
+00:04:19.907 --> 00:04:21.211
+So the answer is B.
+
+71
+00:04:21.831 --> 00:04:24.643
+Remember it: Average NOA in both ratios.
+
+72
+00:04:25.263 --> 00:04:26.688
+Time: about 2 minutes.
+
+73
+00:04:28.458 --> 00:04:29.905
+Question 6.
+
+74
+00:04:29.905 --> 00:04:38.060
+Hawes’s cash-flow-based accruals ratio is closest to: A, 5.4%.
+
+75
+00:04:38.060 --> 00:04:39.244
+B, −0.7%.
+
+76
+00:04:39.244 --> 00:04:40.428
+C, 11.6%.
+
+77
+00:04:41.048 --> 00:04:43.247
+So what is it really asking?
+
+78
+00:04:43.247 --> 00:04:46.702
+NI minus (CFO + CFI), over the same average.
+
+79
+00:04:47.322 --> 00:04:48.382
+Where do we look?
+
+80
+00:04:48.382 --> 00:04:49.006
+Exhibit 1.
+
+81
+00:04:49.626 --> 00:04:51.094
+So, the numbers we need.
+
+82
+00:04:51.714 --> 00:04:58.565
+NI, CFO, CFI: 520, 300, −250, from Exhibit 1.
+
+83
+00:04:59.185 --> 00:05:03.255
+Average NOA: 4,065, from Question 5.
+
+84
+00:05:04.425 --> 00:05:05.522
+The formula.
+
+85
+00:05:05.522 --> 00:05:08.538
+[NI − (CFO + CFI)] ÷ average NOA.
+
+86
+00:05:08.538 --> 00:05:11.738
+And our numbers are right under it.
+
+87
+00:05:12.358 --> 00:05:13.220
+Your turn first.
+
+88
+00:05:13.220 --> 00:05:17.314
+Have a go with these numbers, then press play and we will check it together.
+
+89
+00:05:20.434 --> 00:05:21.898
+Right, here's how I'd work it.
+
+90
+00:05:22.718 --> 00:05:33.022
+First, accruals = 520 − (300 − 250) = 520 − 50 = 470.
+
+91
+00:05:33.642 --> 00:05:40.411
+Then, 470 ÷ 4,065 = 11.6%
+
+92
+00:05:41.581 --> 00:05:42.815
+Which one would you pick?
+
+93
+00:05:42.815 --> 00:05:44.443
+Let us check each option in turn.
+
+94
+00:05:46.263 --> 00:05:51.014
+A is incorrect because 5.4% leaves out the investing cash flow.
+
+95
+00:05:51.634 --> 00:05:56.648
+B is incorrect because −0.7% gets the sign of CFI wrong;
+
+96
+00:05:56.648 --> 00:06:00.051
+an investing outflow adds to accruals.
+
+97
+00:06:00.671 --> 00:06:09.749
+C is correct because accruals of 470 over average NOA of 4,065 give 11.6%.
+
+98
+00:06:10.369 --> 00:06:11.640
+So the answer is C.
+
+99
+00:06:12.260 --> 00:06:15.116
+Remember it: CFI usually adds to accruals.
+
+100
+00:06:15.736 --> 00:06:17.045
+Time: about a minute.
+
+101
+00:06:18.815 --> 00:06:20.226
+Question 7.
+
+102
+00:06:20.226 --> 00:06:30.750
+Using Costa’s model, Hawes’s earnings next year are closest to: A, $366.6 million.
+
+103
+00:06:30.750 --> 00:06:33.059
+B, $281.6 million.
+
+104
+00:06:33.059 --> 00:06:35.369
+C, $441.4 million.
+
+105
+00:06:35.989 --> 00:06:38.047
+So what is it really asking?
+
+106
+00:06:38.047 --> 00:06:42.603
+Split net income into CFO and NI minus CFO, as the model does.
+
+107
+00:06:43.223 --> 00:06:44.284
+Where do we look?
+
+108
+00:06:44.284 --> 00:06:45.905
+Paragraph 2 and Exhibit 1.
+
+109
+00:06:46.525 --> 00:06:47.994
+So, the numbers we need.
+
+110
+00:06:48.614 --> 00:06:56.032
+Model: 15 + 0.82 CFO + 0.48 (NI − CFO), from paragraph 2.
+
+111
+00:06:56.652 --> 00:07:01.017
+CFO, NI: 300, 520, from Exhibit 1.
+
+112
+00:07:02.187 --> 00:07:03.581
+The formula.
+
+113
+00:07:03.581 --> 00:07:09.624
+Earnings(t+1) = 15 + 0.82 × CFO + 0.48 × (NI − CFO).
+
+114
+00:07:09.624 --> 00:07:13.691
+And our numbers are right under it.
+
+115
+00:07:14.311 --> 00:07:15.173
+Your turn first.
+
+116
+00:07:15.173 --> 00:07:19.268
+Have a go with these numbers, then press play and we will check it together.
+
+117
+00:07:22.388 --> 00:07:23.852
+Right, here's how I'd work it.
+
+118
+00:07:24.672 --> 00:07:29.983
+First, CFO = 300; NI − CFO = 220.
+
+119
+00:07:30.603 --> 00:07:45.404
+Then, 15 + 0.82 × 300 + 0.48 × 220 = 15 + 246 + 105.6 = 366.6
+
+120
+00:07:46.574 --> 00:07:47.807
+Which one would you pick?
+
+121
+00:07:47.807 --> 00:07:49.436
+Let us check each option in turn.
+
+122
+00:07:51.256 --> 00:07:59.649
+A is correct because the model weights the 300 of CFO at 0.82
+
+123
+00:07:59.649 --> 00:08:07.630
+and the 220 of accruals at 0.48: 15 + 246 + 105.6 = 366.6.
+
+124
+00:08:08.250 --> 00:08:12.918
+B is incorrect because 281.6 uses CFO plus CFI
+
+125
+00:08:12.918 --> 00:08:17.586
+as the cash part; the model is defined on CFO.
+
+126
+00:08:18.206 --> 00:08:25.020
+C is incorrect because 441.4 applies the cash coefficient to all of net income.
+
+127
+00:08:25.640 --> 00:08:26.899
+So the answer is A.
+
+128
+00:08:27.519 --> 00:08:29.697
+Remember it: Use the model’s own split.
+
+129
+00:08:30.317 --> 00:08:31.626
+Time: about a minute.
+
+130
+00:08:33.396 --> 00:08:34.186
+Question 8.
+
+131
+00:08:34.186 --> 00:08:36.989
+Which of Costa’s statements is correct?
+
+132
+00:08:36.989 --> 00:08:38.426
+A, Statement 1 only.
+
+133
+00:08:38.426 --> 00:08:39.864
+B, Statement 2 only.
+
+134
+00:08:39.864 --> 00:08:41.229
+C, Both statements.
+
+135
+00:08:41.849 --> 00:08:43.618
+So what is it really asking?
+
+136
+00:08:43.618 --> 00:08:45.387
+Work out DSO for both years.
+
+137
+00:08:45.387 --> 00:08:48.355
+Do accruals slow mean reversion or speed it up?
+
+138
+00:08:48.975 --> 00:08:50.080
+Where do we look?
+
+139
+00:08:50.080 --> 00:08:52.289
+Paragraphs 5 and 6, and Exhibit 1.
+
+140
+00:08:52.909 --> 00:08:54.377
+So, the numbers we need.
+
+141
+00:08:54.998 --> 00:08:59.754
+Receivables: 480 → 690, from Exhibit 1.
+
+142
+00:09:00.374 --> 00:09:05.316
+Revenue: 4,200 → 4,500, from Exhibit 1.
+
+143
+00:09:06.486 --> 00:09:07.731
+The formula.
+
+144
+00:09:07.731 --> 00:09:11.257
+DSO = receivables ÷ revenue × 365.
+
+145
+00:09:11.257 --> 00:09:14.887
+And our numbers are right under it.
+
+146
+00:09:15.507 --> 00:09:16.369
+Your turn first.
+
+147
+00:09:16.369 --> 00:09:20.464
+Have a go with these numbers, then press play and we will check it together.
+
+148
+00:09:23.584 --> 00:09:25.047
+Right, here's how I'd work it.
+
+149
+00:09:25.867 --> 00:09:39.126
+First, DSO: 480 ÷ 4,200 × 365 = 41.7 days; 690 ÷ 4,500 × 365 = 56.0 days.
+
+150
+00:09:39.126 --> 00:09:45.664
+Up about 14: Statement 1 is correct.
+
+151
+00:09:46.284 --> 00:09:49.283
+Then, Statement 2: high accruals make earnings
+
+152
+00:09:49.283 --> 00:09:52.217
+revert faster, so a high return fades sooner.
+
+153
+00:09:52.217 --> 00:09:52.869
+Incorrect.
+
+154
+00:09:54.039 --> 00:09:55.272
+Which one would you pick?
+
+155
+00:09:55.272 --> 00:09:56.901
+Let us check each option in turn.
+
+156
+00:09:58.721 --> 00:10:04.716
+A is correct because DSO rose from 41.7 to 56.0 days, a warning about revenue,
+
+157
+00:10:04.716 --> 00:10:09.250
+while earnings built on accruals revert faster, not slower.
+
+158
+00:10:09.870 --> 00:10:12.393
+B is incorrect because Statement 2 is wrong.
+
+159
+00:10:13.013 --> 00:10:15.548
+C is incorrect because Statement 2 is wrong.
+
+160
+00:10:16.168 --> 00:10:17.427
+So the answer is A.
+
+161
+00:10:18.047 --> 00:10:19.979
+Remember it: Accruals fade first.
+
+162
+00:10:20.599 --> 00:10:22.024
+Time: about 2 minutes.
+
+163
+00:10:23.794 --> 00:10:24.809
+That's item set B.
+
+164
+00:10:24.809 --> 00:10:26.668
+Check your answers against these.
+
+165
+00:10:27.288 --> 00:10:29.056
+Here is what this item set trained.
+
+166
+00:10:31.226 --> 00:10:35.980
+NOA takes the financing out: cash from assets, debt from liabilities.
+
+167
+00:10:35.980 --> 00:10:37.841
+Then divide by the average.
+
+168
+00:10:38.461 --> 00:10:42.154
+The cash-flow ratio subtracts CFO and CFI together.
+
+169
+00:10:42.154 --> 00:10:44.906
+An investing outflow adds to accruals.
+
+170
+00:10:45.526 --> 00:10:48.224
+Use the model’s own split of earnings.
+
+171
+00:10:48.224 --> 00:10:50.638
+Here that is CFO and NI minus CFO.
+
+172
+00:10:51.258 --> 00:10:54.500
+Receivables racing ahead of sales: look at revenue.
+
+173
+00:10:54.500 --> 00:10:57.043
+High accruals revert faster, not slower.
+
+174
+00:10:57.663 --> 00:11:00.924
+Next: item set C, on cash flow and the balance sheet.
