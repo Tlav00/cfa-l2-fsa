@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.226
+LOS twelve: the indicators of cash flow quality.
+
+2
+00:00:03.226 --> 00:00:06.655
+What does high-quality operating cash flow look like?
+
+3
+00:00:07.275 --> 00:00:08.126
+It's positive.
+
+4
+00:00:08.126 --> 00:00:10.619
+The business makes cash, not just profit.
+
+5
+00:00:11.239 --> 00:00:13.003
+It comes from the core business,
+
+6
+00:00:13.003 --> 00:00:15.924
+not from selling receivables or stretching suppliers.
+
+7
+00:00:16.544 --> 00:00:19.080
+It's enough to cover what the business needs:
+
+8
+00:00:19.080 --> 00:00:21.784
+capital spending, dividends and debt repayments.
+
+9
+00:00:22.404 --> 00:00:25.595
+And it's steady: less volatile than profit, and than the peers'.
+
+10
+00:00:26.215 --> 00:00:27.860
+Life cycle matters too.
+
+11
+00:00:27.860 --> 00:00:31.795
+A start-up with negative operating cash flow is normal.
+
+12
+00:00:31.795 --> 00:00:35.945
+A mature company with negative operating cash flow is not.
+
+13
+00:00:35.945 --> 00:00:38.663
+So: positive, core, covering and calm.
+
+14
+00:00:40.033 --> 00:00:42.805
+The simplest indicator is operating cash
+
+15
+00:00:42.805 --> 00:00:45.854
+flow against net income, over several years.
+
+16
+00:00:45.854 --> 00:00:48.904
+Consistently at or above one is a good sign.
+
+17
+00:00:48.904 --> 00:00:51.191
+Falling well below one is a flag.
+
+18
+00:00:51.811 --> 00:00:54.863
+Ashcombe's profit grows from 300 to 360,
+
+19
+00:00:54.863 --> 00:01:00.129
+and its cash flow keeps pace: the ratio is just above one every year.
+
+20
+00:01:00.749 --> 00:01:05.561
+Brant's profit grows faster, from 300 to 420.
+
+21
+00:01:05.561 --> 00:01:09.946
+But its cash flow falls, from 280 to 150.
+
+22
+00:01:09.946 --> 00:01:12.512
+The ratio drops to 0.36.
+
+23
+00:01:13.132 --> 00:01:15.850
+Same profit story, opposite cash stories.
+
+24
+00:01:15.850 --> 00:01:20.292
+Brant's profit is turning into receivables and inventory, not cash.
+
+25
+00:01:21.662 --> 00:01:25.182
+The next question is whether the cash covers what the business needs.
+
+26
+00:01:25.802 --> 00:01:29.504
+Free cash flow is operating cash flow minus capital spending:
+
+27
+00:01:29.504 --> 00:01:31.750
+the cash left for owners and lenders.
+
+28
+00:01:32.370 --> 00:01:36.277
+Capex coverage is operating cash flow over capital spending.
+
+29
+00:01:36.277 --> 00:01:39.402
+Above one, the company funds its own investment.
+
+30
+00:01:40.022 --> 00:01:43.355
+Dividend coverage is free cash flow over dividends.
+
+31
+00:01:43.355 --> 00:01:46.101
+Above one, dividends are paid out of cash.
+
+32
+00:01:46.721 --> 00:01:50.182
+And debt coverage is operating cash flow over total debt.
+
+33
+00:01:50.182 --> 00:01:52.853
+The higher it is, the sooner it could repay.
+
+34
+00:01:53.473 --> 00:01:56.613
+A company paying dividends it can't cover from free
+
+35
+00:01:56.613 --> 00:01:59.999
+cash flow is borrowing, or selling assets, to pay them.
+
+36
+00:01:59.999 --> 00:02:03.323
+That isn't sustainable, however good the profit looks.
+
+37
+00:02:04.693 --> 00:02:05.481
+Your turn.
+
+38
+00:02:05.481 --> 00:02:09.971
+This year, operating cash flow is 300 and net income 360.
+
+39
+00:02:09.971 --> 00:02:13.279
+Capital spending is 220, and dividends 90.
+
+40
+00:02:13.279 --> 00:02:18.873
+Work out cash flow over net income, free cash flow, and dividend cover.
+
+41
+00:02:18.873 --> 00:02:20.606
+What do they tell you?
+
+42
+00:02:36.746 --> 00:02:42.370
+Cash flow over net income is 300 over 360: 0.83.
+
+43
+00:02:42.370 --> 00:02:46.589
+Free cash flow is 300 minus 220: 80.
+
+44
+00:02:47.209 --> 00:02:50.308
+So dividend cover is 80 over 90: 0.89.
+
+45
+00:02:50.308 --> 00:02:53.978
+The dividend isn't covered by free cash flow.
+
+46
+00:02:54.598 --> 00:02:56.541
+Profit is running ahead of cash,
+
+47
+00:02:56.541 --> 00:02:59.818
+and 10 of the dividend is being funded some other way.
+
+48
+00:02:59.818 --> 00:03:00.425
+Two flags.
+
+49
+00:03:01.795 --> 00:03:02.396
+To recap.
+
+50
+00:03:02.396 --> 00:03:06.535
+Good operating cash flow is positive, core, covering and calm.
+
+51
+00:03:07.155 --> 00:03:11.651
+Cash flow over net income, consistently at or above one, is a good sign.
+
+52
+00:03:12.271 --> 00:03:16.256
+Free cash flow is operating cash flow minus capital spending,
+
+53
+00:03:16.256 --> 00:03:18.804
+and dividend cover below one is a flag.
+
+54
+00:03:19.424 --> 00:03:21.020
+These are the indicators.
+
+55
+00:03:21.020 --> 00:03:23.892
+LOS nine covers the tricks that distort them.
+
+56
+00:03:23.892 --> 00:03:26.636
+Next: where to find information about risk.

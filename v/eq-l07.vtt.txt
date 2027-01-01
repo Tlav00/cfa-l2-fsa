@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.123
+LOS seven is mean reversion.
+
+2
+00:00:02.123 --> 00:00:04.984
+Extreme earnings, very high or very low,
+
+3
+00:00:04.984 --> 00:00:08.703
+tend to drift back towards a normal level over time.
+
+4
+00:00:09.323 --> 00:00:09.597
+Why?
+
+5
+00:00:09.597 --> 00:00:11.033
+Competition, for one.
+
+6
+00:00:11.033 --> 00:00:14.796
+Unusually high profits attract rivals, and prices fall.
+
+7
+00:00:15.416 --> 00:00:16.772
+One-offs, for another.
+
+8
+00:00:16.772 --> 00:00:19.607
+A windfall or a lucky contract doesn't repeat.
+
+9
+00:00:20.227 --> 00:00:21.866
+And the accounting itself.
+
+10
+00:00:21.866 --> 00:00:22.938
+Accruals reverse.
+
+11
+00:00:22.938 --> 00:00:25.586
+Receivables get collected, or written off.
+
+12
+00:00:25.586 --> 00:00:27.918
+Inventory gets sold, or written down.
+
+13
+00:00:29.288 --> 00:00:31.753
+Mean reversion works from below, too.
+
+14
+00:00:31.753 --> 00:00:34.952
+After a terrible year, losses tend to get fixed.
+
+15
+00:00:34.952 --> 00:00:38.483
+Costs are cut, losing lines are closed, prices go up.
+
+16
+00:00:38.483 --> 00:00:42.481
+And a big bath reverses as the over-provisions are released.
+
+17
+00:00:43.101 --> 00:00:45.241
+After a record year, the gain fades.
+
+18
+00:00:45.241 --> 00:00:47.917
+Rivals arrive, and the one-offs don't repeat.
+
+19
+00:00:48.537 --> 00:00:50.493
+So the rule for forecasting is:
+
+20
+00:00:50.493 --> 00:00:54.405
+don't simply extrapolate an extreme year, in either direction.
+
+21
+00:00:54.405 --> 00:00:59.516
+Forecast a drift back towards the normal level of profitability for the industry.
+
+22
+00:01:00.886 --> 00:01:03.138
+And here's the part LOS seven tests.
+
+23
+00:01:03.138 --> 00:01:06.267
+Take two companies, both coming off a record year.
+
+24
+00:01:06.887 --> 00:01:10.448
+If the record profit was mostly cash, it fades slowly.
+
+25
+00:01:10.448 --> 00:01:13.943
+If it was mostly accruals, it falls back much faster.
+
+26
+00:01:14.563 --> 00:01:17.652
+So the rule is: the bigger the accrual component
+
+27
+00:01:17.652 --> 00:01:20.483
+of earnings, the faster the earnings revert.
+
+28
+00:01:20.483 --> 00:01:21.834
+Cash profit persists.
+
+29
+00:01:21.834 --> 00:01:25.244
+Accrual profit reverses, because the accruals unwind.
+
+30
+00:01:26.614 --> 00:01:28.768
+Here's an illustration in numbers.
+
+31
+00:01:28.768 --> 00:01:32.571
+Both companies just earned a return on equity of 20 percent,
+
+32
+00:01:32.571 --> 00:01:34.979
+and the industry's normal level is 10.
+
+33
+00:01:35.599 --> 00:01:38.687
+Say the cash-heavy one closes half the gap each year,
+
+34
+00:01:38.687 --> 00:01:41.252
+and the accrual-heavy one closes 80 percent.
+
+35
+00:01:41.872 --> 00:01:47.118
+The cash-heavy company goes from 20, to 15, to 12.5, to about 11.
+
+36
+00:01:47.738 --> 00:01:52.038
+The accrual-heavy one drops to 12 in the first year, then 10.4.
+
+37
+00:01:52.038 --> 00:01:54.427
+It's back to normal almost at once.
+
+38
+00:01:55.047 --> 00:01:58.906
+So a forecast that holds ROE at 20 percent is wrong for both,
+
+39
+00:01:58.906 --> 00:02:01.753
+and far more wrong for the accrual-heavy one.
+
+40
+00:02:01.753 --> 00:02:04.094
+The exam won't give you these speeds.
+
+41
+00:02:04.094 --> 00:02:07.826
+It asks which company's earnings will fall faster, and why.
+
+42
+00:02:09.196 --> 00:02:09.948
+Your turn.
+
+43
+00:02:09.948 --> 00:02:13.406
+Two retailers both report record profit of 50.
+
+44
+00:02:13.406 --> 00:02:15.887
+Keld's operating cash flow is 48.
+
+45
+00:02:15.887 --> 00:02:19.571
+Loxley's is 12, and its receivables rose sharply.
+
+46
+00:02:19.571 --> 00:02:22.503
+An analyst forecasts 50 again for both.
+
+47
+00:02:22.503 --> 00:02:24.984
+Which forecast is worse, and why?
+
+48
+00:02:41.124 --> 00:02:41.786
+Loxley's.
+
+49
+00:02:41.786 --> 00:02:46.930
+Its profit is mostly accruals, 38 of the 50, so it will revert faster.
+
+50
+00:02:47.550 --> 00:02:50.693
+Keld's profit is mostly cash, so it should persist better,
+
+51
+00:02:50.693 --> 00:02:52.428
+though it will still drift back.
+
+52
+00:02:53.048 --> 00:02:55.615
+Both forecasts should fade towards normal.
+
+53
+00:02:55.615 --> 00:02:56.899
+Loxley's much faster.
+
+54
+00:02:58.269 --> 00:02:58.877
+To recap.
+
+55
+00:02:58.877 --> 00:03:01.513
+Extreme earnings revert towards normal:
+
+56
+00:03:01.513 --> 00:03:04.623
+competition, one-offs, and accruals unwinding.
+
+57
+00:03:05.243 --> 00:03:06.463
+It works both ways.
+
+58
+00:03:06.463 --> 00:03:09.418
+Record years fade, and terrible years recover.
+
+59
+00:03:10.038 --> 00:03:13.259
+The more of the profit that's accruals, the faster it reverts.
+
+60
+00:03:13.879 --> 00:03:16.264
+So never extrapolate an extreme year.
+
+61
+00:03:16.264 --> 00:03:20.197
+Fade the forecast, and fade it faster when accruals are high.
+
+62
+00:03:20.197 --> 00:03:23.033
+Next: evaluating earnings quality in a case.

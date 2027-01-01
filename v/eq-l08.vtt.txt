@@ -1,0 +1,329 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.608
+LOS eight asks you to evaluate earnings quality in a case,
+
+2
+00:00:03.608 --> 00:00:06.374
+and most earnings problems start with revenue.
+
+3
+00:00:06.374 --> 00:00:08.238
+Here are the clues to look for.
+
+4
+00:00:08.858 --> 00:00:11.462
+Days sales outstanding rising: sales have been
+
+5
+00:00:11.462 --> 00:00:14.236
+booked that customers haven't paid for, or won't.
+
+6
+00:00:14.856 --> 00:00:19.737
+Receivables growing faster than revenue: the same story, told by the balance sheet.
+
+7
+00:00:20.357 --> 00:00:25.294
+Unbilled receivables growing: revenue recognised before it can even be invoiced.
+
+8
+00:00:25.914 --> 00:00:29.671
+Deferred revenue falling: future revenue being pulled into this year.
+
+9
+00:00:30.291 --> 00:00:33.105
+A spike in sales in the last weeks of the year
+
+10
+00:00:33.105 --> 00:00:35.858
+points to channel stuffing, or bill-and-hold.
+
+11
+00:00:35.858 --> 00:00:40.140
+And sales to related parties: are the customers, and the prices, real?
+
+12
+00:00:41.510 --> 00:00:43.046
+Let's work a case.
+
+13
+00:00:43.046 --> 00:00:48.507
+Dalby Components grew revenue by 8 percent, from 1,200 to 1,300.
+
+14
+00:00:48.507 --> 00:00:52.945
+But receivables grew by 43 percent, from 150 to 214.
+
+15
+00:00:52.945 --> 00:00:59.089
+And the allowance for bad debts fell from 4 percent of receivables to 2.
+
+16
+00:00:59.709 --> 00:01:05.117
+Days sales outstanding is receivables over revenue, times 365.
+
+17
+00:01:05.737 --> 00:01:13.491
+Last year, 150 over 1,200, times 365: 45.6 days.
+
+18
+00:01:13.491 --> 00:01:21.244
+This year, 214 over 1,300, times 365: 60.1 days.
+
+19
+00:01:21.864 --> 00:01:24.779
+So customers are taking two weeks longer to pay,
+
+20
+00:01:24.779 --> 00:01:28.180
+and the allowance for the ones who won't pay has halved.
+
+21
+00:01:28.180 --> 00:01:29.394
+Both push profit up.
+
+22
+00:01:29.394 --> 00:01:34.070
+Together, they suggest revenue booked early, and a provision that's too thin.
+
+23
+00:01:35.440 --> 00:01:38.515
+The classic case is Sunbeam, in 1997.
+
+24
+00:01:39.135 --> 00:01:41.555
+It offered retailers early buy discounts
+
+25
+00:01:41.555 --> 00:01:44.216
+to take next year's barbecues in the autumn.
+
+26
+00:01:44.836 --> 00:01:47.532
+It booked bill-and-hold sales: goods invoiced,
+
+27
+00:01:47.532 --> 00:01:50.228
+then left sitting in Sunbeam's own warehouses.
+
+28
+00:01:50.848 --> 00:01:52.428
+And then came the reversal.
+
+29
+00:01:52.428 --> 00:01:56.699
+The next year's sales collapsed, because the retailers were already full.
+
+30
+00:01:56.699 --> 00:01:58.220
+The results were restated.
+
+31
+00:01:58.840 --> 00:02:02.373
+So the pattern to spot is this year borrowing from next year.
+
+32
+00:02:02.373 --> 00:02:06.660
+Watch receivables, the stock sitting at customers, and the fourth quarter.
+
+33
+00:02:08.030 --> 00:02:12.348
+On the expense side, the question is what's being kept off the income statement.
+
+34
+00:02:12.968 --> 00:02:15.656
+Costs capitalised that peers expense.
+
+35
+00:02:15.656 --> 00:02:20.814
+WorldCom turned about 3.8 billion dollars of network costs into assets.
+
+36
+00:02:21.434 --> 00:02:24.446
+Reserves shrinking as a share of what they cover:
+
+37
+00:02:24.446 --> 00:02:27.028
+bad-debt, warranty and inventory reserves.
+
+38
+00:02:27.028 --> 00:02:29.056
+Each cut adds straight to profit.
+
+39
+00:02:29.676 --> 00:02:32.921
+Longer useful lives, or higher residual values.
+
+40
+00:02:32.921 --> 00:02:36.028
+Depreciation falls, and nothing real changed.
+
+41
+00:02:36.648 --> 00:02:39.392
+And a large other-assets line that keeps growing,
+
+42
+00:02:39.392 --> 00:02:41.968
+which is where capitalised costs tend to hide.
+
+43
+00:02:43.338 --> 00:02:46.066
+Earnings quality also means results quality:
+
+44
+00:02:46.066 --> 00:02:49.043
+is the business itself strong enough to survive?
+
+45
+00:02:49.043 --> 00:02:51.772
+The classic tool is Edward Altman's Z-score.
+
+46
+00:02:52.392 --> 00:02:53.974
+It weights five ratios.
+
+47
+00:02:53.974 --> 00:02:57.895
+Working capital over total assets, retained earnings over
+
+48
+00:02:57.895 --> 00:03:01.610
+total assets, EBIT over total assets, the market value
+
+49
+00:03:01.610 --> 00:03:05.463
+of equity over liabilities, and sales over total assets.
+
+50
+00:03:06.083 --> 00:03:09.033
+Below 1.81 is the distress zone.
+
+51
+00:03:09.033 --> 00:03:10.784
+Above 2.99 is safe.
+
+52
+00:03:10.784 --> 00:03:12.536
+In between is grey.
+
+53
+00:03:13.156 --> 00:03:19.279
+For example: 0.10, 0.15, 0.08, 0.60 and 1.10.
+
+54
+00:03:19.279 --> 00:03:28.396
+That gives 0.12, plus 0.21, plus 0.264, plus 0.36, plus 1.10: 2.05.
+
+55
+00:03:28.396 --> 00:03:30.301
+The grey zone.
+
+56
+00:03:30.921 --> 00:03:32.869
+And don't mix the two scores up.
+
+57
+00:03:32.869 --> 00:03:34.877
+The Z-score is low when it's bad.
+
+58
+00:03:34.877 --> 00:03:37.920
+The M-score is high, less negative, when it's bad.
+
+59
+00:03:39.290 --> 00:03:40.362
+Your turn.
+
+60
+00:03:40.362 --> 00:03:44.542
+A company's Altman ratios are: A, 0.05.
+
+61
+00:03:44.542 --> 00:03:45.399
+B, 0.10.
+
+62
+00:03:45.399 --> 00:03:46.257
+C, 0.04.
+
+63
+00:03:46.257 --> 00:03:47.114
+D, 0.40.
+
+64
+00:03:47.114 --> 00:03:48.401
+And E, 0.90.
+
+65
+00:03:48.401 --> 00:03:52.045
+What's Z, and which zone is it in?
+
+66
+00:04:08.185 --> 00:04:12.180
+1.2 times 0.05 is 0.06.
+
+67
+00:04:12.180 --> 00:04:16.174
+1.4 times 0.10 is 0.14.
+
+68
+00:04:16.174 --> 00:04:20.342
+3.3 times 0.04 is 0.132.
+
+69
+00:04:20.342 --> 00:04:24.336
+0.6 times 0.40 is 0.24.
+
+70
+00:04:24.336 --> 00:04:25.899
+And 0.90.
+
+71
+00:04:26.519 --> 00:04:28.391
+They add up to 1.47.
+
+72
+00:04:29.011 --> 00:04:32.316
+That's below 1.81, so it's in the distress zone.
+
+73
+00:04:32.316 --> 00:04:35.553
+Low profitability and thin equity drag it down.
+
+74
+00:04:36.923 --> 00:04:37.509
+To recap.
+
+75
+00:04:37.509 --> 00:04:41.155
+The revenue clues: DSO up, receivables outgrowing sales,
+
+76
+00:04:41.155 --> 00:04:46.038
+unbilled receivables up, deferred revenue down, and a fourth-quarter spike.
+
+77
+00:04:46.658 --> 00:04:50.083
+DSO is receivables over revenue, times 365.
+
+78
+00:04:50.083 --> 00:04:56.135
+With a shrinking allowance, it means revenue early and a provision too thin.
+
+79
+00:04:56.755 --> 00:05:00.313
+The expense clues: capitalised costs, shrinking reserves,
+
+80
+00:05:00.313 --> 00:05:03.184
+longer lives, and a growing other-assets line.
+
+81
+00:05:03.804 --> 00:05:09.786
+And the Altman Z-score: below 1.81 is distress, above 2.99 is safe.
+
+82
+00:05:09.786 --> 00:05:11.929
+Next: cash flow quality.

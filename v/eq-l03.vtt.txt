@@ -1,0 +1,321 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.092
+How do you actually evaluate a company's reports?
+
+2
+00:00:03.092 --> 00:00:05.094
+The curriculum gives seven steps,
+
+3
+00:00:05.094 --> 00:00:08.370
+and Level II likes to ask which step an analyst is on.
+
+4
+00:00:08.990 --> 00:00:10.176
+Know the business.
+
+5
+00:00:10.176 --> 00:00:11.361
+Know the managers.
+
+6
+00:00:11.361 --> 00:00:13.206
+Find the areas of judgement.
+
+7
+00:00:13.206 --> 00:00:14.326
+Make comparisons.
+
+8
+00:00:14.326 --> 00:00:15.907
+Check the warning signs.
+
+9
+00:00:15.907 --> 00:00:17.159
+Check the segments.
+
+10
+00:00:17.159 --> 00:00:19.201
+And use the quantitative tools.
+
+11
+00:00:19.821 --> 00:00:23.190
+Here's a way to hold the order: Big MAC With Sauce, Quick.
+
+12
+00:00:23.810 --> 00:00:25.203
+Big is the business.
+
+13
+00:00:25.203 --> 00:00:28.755
+MAC is managers, accounting areas, and comparisons.
+
+14
+00:00:28.755 --> 00:00:30.288
+With is warning signs.
+
+15
+00:00:30.288 --> 00:00:31.542
+Sauce is segments.
+
+16
+00:00:31.542 --> 00:00:33.561
+And Quick is the quant tools.
+
+17
+00:00:34.931 --> 00:00:36.661
+Steps one to three set the scene.
+
+18
+00:00:37.281 --> 00:00:39.817
+One: understand the company and its industry.
+
+19
+00:00:39.817 --> 00:00:42.298
+How does it earn money, and which accounting
+
+20
+00:00:42.298 --> 00:00:44.665
+policies matter for that kind of business?
+
+21
+00:00:45.285 --> 00:00:46.909
+Two: learn about management.
+
+22
+00:00:46.909 --> 00:00:50.274
+How are they paid, and what targets trigger their bonuses?
+
+23
+00:00:50.274 --> 00:00:51.666
+Are they selling shares?
+
+24
+00:00:51.666 --> 00:00:53.813
+Are there deals with related parties?
+
+25
+00:00:53.813 --> 00:00:56.133
+The proxy statement is where this lives.
+
+26
+00:00:56.753 --> 00:00:59.922
+Three: identify the significant accounting areas,
+
+27
+00:00:59.922 --> 00:01:04.254
+where management's judgement or an unusual rule drives the numbers.
+
+28
+00:01:04.254 --> 00:01:07.616
+Revenue, reserves and impairment are the usual ones.
+
+29
+00:01:08.236 --> 00:01:10.615
+For a software company, for example,
+
+30
+00:01:10.615 --> 00:01:14.843
+revenue recognition on long contracts is the area to read first.
+
+31
+00:01:16.213 --> 00:01:18.797
+Step four is comparisons, and there are three.
+
+32
+00:01:19.417 --> 00:01:22.052
+Compare the company with itself last year.
+
+33
+00:01:22.052 --> 00:01:25.503
+Which line items, notes, policies or estimates changed?
+
+34
+00:01:26.123 --> 00:01:30.136
+Compare its accounting policies with its closest competitors'.
+
+35
+00:01:30.136 --> 00:01:34.084
+Who's the outlier on useful lives, revenue rules or reserves?
+
+36
+00:01:34.704 --> 00:01:37.363
+And compare its ratios with the peers' ratios.
+
+37
+00:01:37.363 --> 00:01:38.982
+Does anything look too good?
+
+38
+00:01:39.602 --> 00:01:43.864
+For example, Fenwick Rail depreciates its trains over 40 years,
+
+39
+00:01:43.864 --> 00:01:46.773
+while its two closest rivals use 25 and 30.
+
+40
+00:01:46.773 --> 00:01:52.253
+So Fenwick's depreciation is lower and its profit is higher, for the same trains.
+
+41
+00:01:52.253 --> 00:01:57.125
+It may be justified, but it's the outlier, so read the note and ask why.
+
+42
+00:01:58.495 --> 00:02:00.559
+Step five: check the warning signs.
+
+43
+00:02:00.559 --> 00:02:03.450
+Each one isn't proof, but each one is a question.
+
+44
+00:02:04.070 --> 00:02:08.093
+Receivables growing faster than sales can mean revenue booked early,
+
+45
+00:02:08.093 --> 00:02:10.400
+or too thin an allowance for bad debts.
+
+46
+00:02:11.020 --> 00:02:14.348
+Net income above operating cash flow, year after year,
+
+47
+00:02:14.348 --> 00:02:17.307
+means profit built on accruals rather than cash.
+
+48
+00:02:17.927 --> 00:02:22.734
+Inventory growing faster than sales can mean obsolete stock, or overproduction.
+
+49
+00:02:23.354 --> 00:02:26.467
+Total assets growing faster than revenue can mean
+
+50
+00:02:26.467 --> 00:02:29.833
+costs are being capitalised, often into other assets.
+
+51
+00:02:30.453 --> 00:02:33.280
+A big, unusual transaction in the last quarter
+
+52
+00:02:33.280 --> 00:02:36.107
+can mean the company is reaching for a target.
+
+53
+00:02:36.107 --> 00:02:40.778
+And revenue growth far ahead of the peers may simply be too good to be true.
+
+54
+00:02:42.148 --> 00:02:43.344
+Step six: segments.
+
+55
+00:02:43.344 --> 00:02:46.935
+In a company with several segments, or several countries,
+
+56
+00:02:46.935 --> 00:02:49.706
+costs and sales can be shifted between them.
+
+57
+00:02:49.706 --> 00:02:52.666
+The aim is to make the segment the market cares
+
+58
+00:02:52.666 --> 00:02:55.564
+about look more profitable, or faster-growing.
+
+59
+00:02:55.564 --> 00:02:59.847
+So check whether shared costs move around when the strategy changes.
+
+60
+00:03:00.467 --> 00:03:04.672
+And step seven: quantitative tools, models that score the chance that
+
+61
+00:03:04.672 --> 00:03:08.755
+a company is misreporting, like the Beneish M-score, which is next.
+
+62
+00:03:08.755 --> 00:03:10.888
+They flag companies to investigate.
+
+63
+00:03:10.888 --> 00:03:12.473
+They don't prove anything.
+
+64
+00:03:13.843 --> 00:03:14.555
+Your turn.
+
+65
+00:03:14.555 --> 00:03:16.619
+Which step is the analyst on?
+
+66
+00:03:16.619 --> 00:03:20.962
+A: she reads the proxy statement for the CEO's bonus targets.
+
+67
+00:03:20.962 --> 00:03:26.016
+B: she compares the useful lives in the PP and E note with two rivals'.
+
+68
+00:03:26.016 --> 00:03:31.142
+C: she notices receivables rose 30 percent while revenue rose 8 percent.
+
+69
+00:03:47.282 --> 00:03:49.627
+A is step two: learning about management.
+
+70
+00:03:50.247 --> 00:03:54.656
+B is step four: comparing the company's accounting policies with its peers'.
+
+71
+00:03:55.276 --> 00:03:57.393
+And C is step five, a warning sign.
+
+72
+00:03:57.393 --> 00:04:01.022
+Is revenue being booked early, or is the allowance too thin?
+
+73
+00:04:02.392 --> 00:04:03.016
+To recap.
+
+74
+00:04:03.016 --> 00:04:05.723
+Seven steps: Big MAC With Sauce, Quick.
+
+75
+00:04:06.343 --> 00:04:08.928
+Comparisons come three ways: with last year,
+
+76
+00:04:08.928 --> 00:04:11.572
+with peers' policies, and with peers' ratios.
+
+77
+00:04:12.192 --> 00:04:14.473
+Warning signs are questions, not proof.
+
+78
+00:04:15.093 --> 00:04:17.601
+Watch for costs moving between segments.
+
+79
+00:04:17.601 --> 00:04:20.486
+And quant tools flag companies to investigate.
+
+80
+00:04:20.486 --> 00:04:23.622
+Next: putting the steps to work, with the M-score.

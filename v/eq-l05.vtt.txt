@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.901
+How do you tell whether earnings are high quality?
+
+2
+00:00:02.901 --> 00:00:04.959
+The curriculum gives five indicators.
+
+3
+00:00:05.579 --> 00:00:08.245
+Recurring earnings: strip out what won't happen again.
+
+4
+00:00:08.865 --> 00:00:12.080
+Accruals: how much of the profit isn't backed by cash yet.
+
+5
+00:00:12.699 --> 00:00:16.617
+Mean reversion: extreme earnings tend to drift back to normal.
+
+6
+00:00:16.617 --> 00:00:17.691
+That's LOS seven.
+
+7
+00:00:18.311 --> 00:00:22.534
+Beating benchmarks: a company that just beats the target, again and again.
+
+8
+00:00:23.154 --> 00:00:26.594
+And external signs: regulators, restatements and auditors.
+
+9
+00:00:27.964 --> 00:00:29.552
+First, recurring earnings.
+
+10
+00:00:29.552 --> 00:00:33.646
+Start from reported profit, then strip out what won't happen again:
+
+11
+00:00:33.646 --> 00:00:36.945
+discontinued operations, and one-off gains and losses.
+
+12
+00:00:37.565 --> 00:00:40.641
+But watch for non-recurring charges that recur.
+
+13
+00:00:40.641 --> 00:00:44.763
+A restructuring charge every year for five years isn't unusual.
+
+14
+00:00:44.763 --> 00:00:47.185
+It's a normal cost of doing business.
+
+15
+00:00:47.185 --> 00:00:52.681
+And watch for classification shifting, recurring costs moved below operating profit.
+
+16
+00:00:53.301 --> 00:00:56.321
+Then there are non-GAAP, or adjusted, earnings.
+
+17
+00:00:56.321 --> 00:00:59.404
+Companies have to reconcile them to GAAP profit.
+
+18
+00:00:59.404 --> 00:01:01.139
+So read the reconciliation.
+
+19
+00:01:01.139 --> 00:01:04.993
+What's being excluded, and is it excluded every single year?
+
+20
+00:01:06.363 --> 00:01:10.002
+Second, accruals, and the curriculum measures them two ways.
+
+21
+00:01:10.002 --> 00:01:12.004
+The first uses the balance sheet.
+
+22
+00:01:12.624 --> 00:01:16.079
+Net operating assets are total assets minus cash,
+
+23
+00:01:16.079 --> 00:01:18.900
+less total liabilities minus total debt.
+
+24
+00:01:18.900 --> 00:01:23.201
+In other words, operating assets minus operating liabilities.
+
+25
+00:01:23.201 --> 00:01:26.656
+Cash and debt come out because they're financing.
+
+26
+00:01:27.276 --> 00:01:30.718
+The balance sheet accruals ratio is the change in net
+
+27
+00:01:30.718 --> 00:01:34.354
+operating assets, over the average net operating assets.
+
+28
+00:01:34.974 --> 00:01:38.462
+The cash flow version takes net income, minus operating
+
+29
+00:01:38.462 --> 00:01:42.077
+and investing cash flows together, over the same average.
+
+30
+00:01:42.697 --> 00:01:45.756
+Either way, it's the part of profit that grew the
+
+31
+00:01:45.756 --> 00:01:49.002
+operating balance sheet instead of arriving as cash.
+
+32
+00:01:49.002 --> 00:01:51.624
+Receivables, inventory, capitalised costs.
+
+33
+00:01:51.624 --> 00:01:54.933
+The higher the ratio, the lower the earnings quality.
+
+34
+00:01:56.303 --> 00:01:57.310
+Let's work one.
+
+35
+00:01:57.310 --> 00:01:58.317
+Hollins Retail.
+
+36
+00:01:58.937 --> 00:02:02.816
+Last year: total assets 1,000 and cash 100;
+
+37
+00:02:02.816 --> 00:02:06.785
+total liabilities 600, of which 350 is debt.
+
+38
+00:02:07.405 --> 00:02:16.250
+This year: total assets 1,200, cash 120, total liabilities 680, and debt 380.
+
+39
+00:02:16.870 --> 00:02:23.311
+So net operating assets were 900 minus 250: 650.
+
+40
+00:02:23.311 --> 00:02:27.202
+And now 1,080 minus 300: 780.
+
+41
+00:02:27.822 --> 00:02:31.026
+Net operating assets grew by 130.
+
+42
+00:02:31.026 --> 00:02:36.852
+Over the average of 715, the accruals ratio is 18.2 percent.
+
+43
+00:02:37.472 --> 00:02:39.886
+Check it with the cash flows.
+
+44
+00:02:39.886 --> 00:02:46.212
+Net income is 200, operating cash flow 90, and investing cash flow minus 20.
+
+45
+00:02:46.212 --> 00:02:49.459
+200 minus 70 is 130: the same accruals.
+
+46
+00:02:50.079 --> 00:02:51.889
+Here the two methods agree.
+
+47
+00:02:51.889 --> 00:02:54.370
+In practice they can differ a little.
+
+48
+00:02:54.370 --> 00:02:58.124
+Either way, 18.2 percent is high, so dig into what grew.
+
+49
+00:02:59.494 --> 00:03:01.280
+Fourth, beating benchmarks.
+
+50
+00:03:01.280 --> 00:03:05.050
+Picture earnings surprises across thousands of companies:
+
+51
+00:03:05.050 --> 00:03:08.027
+actual earnings minus the analysts' forecast.
+
+52
+00:03:08.647 --> 00:03:12.453
+If results were left alone, the bars would be smooth around zero.
+
+53
+00:03:12.453 --> 00:03:13.156
+They're not.
+
+54
+00:03:13.156 --> 00:03:17.607
+There are too few companies that just miss, and far too many that just beat.
+
+55
+00:03:18.227 --> 00:03:20.689
+That gap at zero is too sharp to be chance.
+
+56
+00:03:20.689 --> 00:03:22.923
+Results are being nudged over the line.
+
+57
+00:03:23.543 --> 00:03:26.556
+So a company that beats the forecast by a penny,
+
+58
+00:03:26.556 --> 00:03:30.762
+quarter after quarter, is showing an indicator of managed earnings.
+
+59
+00:03:30.762 --> 00:03:33.587
+The same goes for just avoiding a small loss.
+
+60
+00:03:34.957 --> 00:03:36.503
+And fifth, external signs.
+
+61
+00:03:36.503 --> 00:03:39.001
+Other people have already found a problem.
+
+62
+00:03:39.621 --> 00:03:41.996
+Enforcement actions by regulators.
+
+63
+00:03:41.996 --> 00:03:47.166
+In the US, the SEC publishes accounting and auditing enforcement releases.
+
+64
+00:03:47.786 --> 00:03:50.179
+Restatements of past results.
+
+65
+00:03:50.179 --> 00:03:55.048
+In 2014, Tesco overstated its profit by 263 million pounds,
+
+66
+00:03:55.048 --> 00:03:58.761
+because supplier income was booked too early.
+
+67
+00:03:59.381 --> 00:04:01.830
+And a change of auditor, or late filings.
+
+68
+00:04:01.830 --> 00:04:04.758
+Either can mean a disagreement over the accounts,
+
+69
+00:04:04.758 --> 00:04:07.626
+or a company that can't close its books on time.
+
+70
+00:04:08.996 --> 00:04:09.830
+Your turn.
+
+71
+00:04:09.830 --> 00:04:16.672
+Last year: total assets 900, cash 60, total liabilities 480, of which debt is 220.
+
+72
+00:04:16.672 --> 00:04:21.678
+This year: assets 1,000, cash 80, liabilities 500, debt 240.
+
+73
+00:04:21.678 --> 00:04:25.015
+What's the balance sheet accruals ratio?
+
+74
+00:04:25.015 --> 00:04:27.268
+And a peer's is 25 percent.
+
+75
+00:04:27.268 --> 00:04:30.021
+Whose earnings quality is higher?
+
+76
+00:04:46.161 --> 00:04:53.396
+Net operating assets: 840 minus 260 is 580.
+
+77
+00:04:53.396 --> 00:04:57.770
+Then 920 minus 260 is 660.
+
+78
+00:04:58.390 --> 00:04:59.911
+The change is 80.
+
+79
+00:04:59.911 --> 00:05:03.936
+Over the average of 620, that's 12.9 percent.
+
+80
+00:05:04.556 --> 00:05:08.278
+So this company's earnings quality is higher than the peer's.
+
+81
+00:05:08.278 --> 00:05:12.184
+A lower accruals ratio means more of its profit arrived as cash.
+
+82
+00:05:13.554 --> 00:05:14.103
+To recap.
+
+83
+00:05:14.103 --> 00:05:16.666
+Recurring earnings strip out the one-offs,
+
+84
+00:05:16.666 --> 00:05:20.022
+but non-recurring charges that recur are really a cost.
+
+85
+00:05:20.642 --> 00:05:25.399
+Accruals: net operating assets, and the ratio of their change to their average.
+
+86
+00:05:25.399 --> 00:05:27.807
+The higher it is, the lower the quality.
+
+87
+00:05:28.427 --> 00:05:30.969
+Just beating the forecast again and again,
+
+88
+00:05:30.969 --> 00:05:33.995
+or just avoiding a loss, signals managed earnings.
+
+89
+00:05:34.615 --> 00:05:39.860
+And external signs: enforcement, restatements, auditor changes and late filings.
+
+90
+00:05:39.860 --> 00:05:43.138
+Next: sustainable earnings, and why accruals fade.

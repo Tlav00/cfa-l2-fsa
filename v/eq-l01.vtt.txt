@@ -1,0 +1,405 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.574
+This module is about one question: how far can you trust a company's numbers?
+
+2
+00:00:04.574 --> 00:00:07.929
+And the first idea is that there are two kinds of quality.
+
+3
+00:00:08.549 --> 00:00:11.245
+Financial reporting quality asks whether the
+
+4
+00:00:11.245 --> 00:00:14.124
+reports show faithfully what actually happened.
+
+5
+00:00:14.124 --> 00:00:15.655
+Think of it as the photo.
+
+6
+00:00:16.275 --> 00:00:19.084
+Earnings quality, also called results quality,
+
+7
+00:00:19.084 --> 00:00:21.832
+asks whether the results themselves are good.
+
+8
+00:00:21.832 --> 00:00:25.312
+Are they sustainable, and enough to earn a decent return?
+
+9
+00:00:25.312 --> 00:00:27.144
+That's the house in the photo.
+
+10
+00:00:27.764 --> 00:00:28.833
+Put them together.
+
+11
+00:00:28.833 --> 00:00:32.753
+High reporting quality and high earnings quality is the best case:
+
+12
+00:00:32.753 --> 00:00:34.951
+useful numbers about a good business.
+
+13
+00:00:35.571 --> 00:00:39.626
+High reporting quality with low earnings quality is still useful.
+
+14
+00:00:39.626 --> 00:00:42.060
+It's an honest picture of weak results.
+
+15
+00:00:42.060 --> 00:00:44.244
+A sharp photo of a crumbling house.
+
+16
+00:00:44.863 --> 00:00:49.030
+But when reporting quality is low, you can't judge the results at all.
+
+17
+00:00:49.030 --> 00:00:51.947
+The photo is blurred, so you can't see the house.
+
+18
+00:00:51.947 --> 00:00:54.387
+That's why reporting quality comes first.
+
+19
+00:00:55.757 --> 00:00:58.944
+The curriculum lines these ideas up on one ladder:
+
+20
+00:00:58.944 --> 00:01:01.620
+the quality spectrum of financial reports.
+
+21
+00:01:01.620 --> 00:01:04.743
+Highest quality at the top, lowest at the bottom.
+
+22
+00:01:05.363 --> 00:01:09.319
+At the top: reports that follow GAAP, are useful for decisions,
+
+23
+00:01:09.319 --> 00:01:12.585
+and show sustainable earnings with adequate returns.
+
+24
+00:01:12.585 --> 00:01:14.343
+High quality on both counts.
+
+25
+00:01:14.963 --> 00:01:18.788
+One rung down: the reports are still GAAP and decision-useful,
+
+26
+00:01:18.788 --> 00:01:22.737
+but the earnings aren't sustainable, or the returns are too low.
+
+27
+00:01:22.737 --> 00:01:24.094
+The reporting is fine.
+
+28
+00:01:24.094 --> 00:01:26.068
+It's the earnings that are weak.
+
+29
+00:01:26.688 --> 00:01:30.251
+Third: still within GAAP, but with biased accounting choices.
+
+30
+00:01:30.251 --> 00:01:33.696
+The company picks policies and estimates that lean one way.
+
+31
+00:01:34.316 --> 00:01:37.035
+Fourth: within GAAP, but earnings management.
+
+32
+00:01:37.035 --> 00:01:39.573
+Choices made deliberately to hit a number.
+
+33
+00:01:40.193 --> 00:01:42.499
+Below that, the reports leave GAAP.
+
+34
+00:01:42.499 --> 00:01:47.903
+Fifth: non-compliant accounting, like capitalising costs the rules say to expense.
+
+35
+00:01:48.523 --> 00:01:51.205
+And at the bottom: fictitious transactions.
+
+36
+00:01:51.205 --> 00:01:54.074
+Sales, or whole customers, that never existed.
+
+37
+00:01:55.444 --> 00:01:57.483
+Biased choices can lean either way.
+
+38
+00:01:57.483 --> 00:02:00.861
+The standards want neutral reporting, right in the middle.
+
+39
+00:02:01.482 --> 00:02:06.264
+Aggressive accounting makes results look better now, at the cost of later.
+
+40
+00:02:06.264 --> 00:02:09.366
+Booking revenue early, or keeping expenses light
+
+41
+00:02:09.366 --> 00:02:12.403
+by capitalising them or stretching asset lives.
+
+42
+00:02:13.023 --> 00:02:16.128
+Conservative accounting makes results look worse now,
+
+43
+00:02:16.128 --> 00:02:18.002
+often so they look better later.
+
+44
+00:02:18.002 --> 00:02:19.818
+That's not good quality either.
+
+45
+00:02:20.438 --> 00:02:21.643
+Two names to know.
+
+46
+00:02:21.643 --> 00:02:25.325
+A big bath: taking every possible loss in one bad year,
+
+47
+00:02:25.325 --> 00:02:29.141
+often when a new CEO arrives, so later years look strong.
+
+48
+00:02:29.141 --> 00:02:32.154
+And a cookie jar reserve: over-providing now,
+
+49
+00:02:32.154 --> 00:02:34.899
+then releasing it later to smooth profit.
+
+50
+00:02:35.519 --> 00:02:37.306
+Nortel did exactly that.
+
+51
+00:02:37.306 --> 00:02:42.296
+It released over-large reserves in 2003 to show a return to profit.
+
+52
+00:02:42.296 --> 00:02:46.317
+So on Level II, conservative never means high quality.
+
+53
+00:02:46.317 --> 00:02:48.849
+Biased either way is still biased.
+
+54
+00:02:50.219 --> 00:02:52.444
+Earnings management comes in two kinds.
+
+55
+00:02:53.064 --> 00:02:57.095
+Real earnings management changes what the business actually does.
+
+56
+00:02:57.095 --> 00:03:01.931
+Cutting research or advertising late in the year, delaying needed maintenance,
+
+57
+00:03:01.931 --> 00:03:05.342
+or discounting to pull next year's sales into this one.
+
+58
+00:03:05.342 --> 00:03:08.814
+It has a real cash effect, and it can hurt the business.
+
+59
+00:03:09.434 --> 00:03:13.831
+Accounting earnings management changes how the numbers are measured.
+
+60
+00:03:13.831 --> 00:03:17.581
+Lowering the bad-debt allowance, lengthening useful lives,
+
+61
+00:03:17.581 --> 00:03:19.909
+or shrinking the warranty provision.
+
+62
+00:03:19.909 --> 00:03:20.814
+No cash moves.
+
+63
+00:03:20.814 --> 00:03:22.237
+Only the estimates do.
+
+64
+00:03:22.857 --> 00:03:25.051
+So, real means change the business.
+
+65
+00:03:25.051 --> 00:03:27.433
+Accounting means change the estimates.
+
+66
+00:03:27.433 --> 00:03:31.131
+Both stay within GAAP, and both are chosen to hit a number.
+
+67
+00:03:32.501 --> 00:03:35.195
+Level II doesn't ask you to recite the ladder.
+
+68
+00:03:35.195 --> 00:03:38.122
+It describes what a company did, and you place it.
+
+69
+00:03:38.122 --> 00:03:39.469
+Here's how that sounds.
+
+70
+00:03:40.089 --> 00:03:44.210
+Sales booked to customers that don't exist: fictitious, the bottom rung.
+
+71
+00:03:44.830 --> 00:03:50.135
+Costs the standard says to expense, capitalised anyway: non-compliant accounting.
+
+72
+00:03:50.755 --> 00:03:54.303
+Advertising cut in the last month to hit the earnings target:
+
+73
+00:03:54.303 --> 00:03:56.339
+earnings management, the real kind.
+
+74
+00:03:56.959 --> 00:04:00.002
+Useful lives set at the top of the industry range:
+
+75
+00:04:00.002 --> 00:04:02.133
+a biased choice, still within GAAP.
+
+76
+00:04:02.753 --> 00:04:05.420
+And a large one-off gain, fully disclosed:
+
+77
+00:04:05.420 --> 00:04:09.168
+the reporting is fine, but the earnings aren't sustainable.
+
+78
+00:04:09.168 --> 00:04:09.739
+Rung two.
+
+79
+00:04:11.109 --> 00:04:11.795
+Your turn.
+
+80
+00:04:11.795 --> 00:04:14.471
+Place each one on the quality spectrum.
+
+81
+00:04:14.471 --> 00:04:19.342
+A: a record year, thanks to a one-off land sale that's fully disclosed.
+
+82
+00:04:19.342 --> 00:04:23.046
+B: sales invoiced to a shell company owned by the CFO.
+
+83
+00:04:23.046 --> 00:04:27.574
+C: needed maintenance pushed into next year to hit a bonus target.
+
+84
+00:04:43.714 --> 00:04:44.560
+A is rung two.
+
+85
+00:04:44.560 --> 00:04:47.098
+The reporting is fine and fully disclosed,
+
+86
+00:04:47.098 --> 00:04:51.389
+but a land sale won't happen again, so the earnings aren't sustainable.
+
+87
+00:04:52.009 --> 00:04:53.467
+B is the bottom rung.
+
+88
+00:04:53.467 --> 00:04:59.296
+A shell company owned by the CFO isn't a real customer, so the sales are fictitious.
+
+89
+00:04:59.916 --> 00:05:01.955
+And C is real earnings management.
+
+90
+00:05:01.955 --> 00:05:06.755
+It's within GAAP, but it changes what the business does, and it hurts next year.
+
+91
+00:05:08.125 --> 00:05:08.701
+To recap.
+
+92
+00:05:08.701 --> 00:05:11.899
+Reporting quality asks if the picture is faithful.
+
+93
+00:05:11.899 --> 00:05:15.866
+Earnings quality asks if the results are good and sustainable.
+
+94
+00:05:16.486 --> 00:05:19.869
+If reporting quality is low, you can't judge the earnings.
+
+95
+00:05:19.869 --> 00:05:20.918
+So it comes first.
+
+96
+00:05:21.538 --> 00:05:24.256
+The spectrum has six rungs, from sustainable
+
+97
+00:05:24.256 --> 00:05:27.097
+GAAP earnings down to fictitious transactions.
+
+98
+00:05:27.097 --> 00:05:29.815
+The top two differ only in earnings quality.
+
+99
+00:05:30.435 --> 00:05:33.275
+Conservative and aggressive are both biased.
+
+100
+00:05:33.275 --> 00:05:38.634
+And earnings management is real, through actions, or accounting, through estimates.
+
+101
+00:05:38.634 --> 00:05:41.475
+Next: the problems that hurt report quality.

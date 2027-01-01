@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluating Quality QBank</title>
+<meta name="claude:search" content="CFA Level II Financial Statement Analysis: Evaluating Quality of Financial Reports QBank in the official Level II item-set layout: vignettes with exhibits, four three-option questions each, answers only after you submit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Financial Statement Analysis: Evaluating Quality of Financial Reports</li><li>6 item sets</li><li>24 questions</li><li>72 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 24</span><button type="button" id="timerbtn" title="Start a 72-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Tamsin Reeve, an equity analyst at Aldwych Partners, is reviewing the latest annual report of Corvel Foods, a listed maker of packaged meals that reports under IFRS. She lists four items.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Item 1: In the fourth quarter, Corvel cut its planned advertising by 40% and postponed maintenance on two production lines. This let it reach the earnings per share target that triggers management bonuses.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Item 2: Corvel raised the estimated useful life of its production equipment from 8 years to 12 years. Its main competitors use 6 to 9 years.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c3">Item 3: Corvel sold its head office building during the year and fully disclosed the gain in the notes. The gain makes up 35% of pre-tax profit.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c4">Item 4: Corvel's chief financial officer also sits on the audit committee. Corvel's bank loan requires interest cover of at least 3.0 times, and this year's interest cover was 3.1 times.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c5">Reeve writes two statements for her team. Statement 1: Item 2 is a biased accounting choice that stays within IFRS. Statement 2: Because of Item 3, Corvel's financial reporting quality is low.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>Item 1 is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">accounting earnings management</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">real earnings management</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">non-compliant accounting</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>Which of Reeve's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>On the quality spectrum, Item 3 most likely places Corvel's current-year results at:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">within GAAP, but biased accounting choices</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">departures from GAAP: non-compliant accounting</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">GAAP, decision-useful, but earnings not sustainable</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>Item 4 most likely shows which conditions that make misreporting more likely?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">Motivation only</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">Opportunity only</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">Both motivation and opportunity</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Daniel Osei, a credit analyst at Brookmere Asset Management, is screening Vantage Lighting, a maker of LED fittings, before a new bond issue. Over the last year Vantage's sales grew quickly after it moved most of its distribution to three large wholesalers.</p><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1" id="hb-2-x0"><figcaption><b>Exhibit 1</b>Vantage Lighting, Beneish model variables</figcaption><div class="scroll"><table><thead><tr><th>Variable</th><th>Coefficient</th><th>Vantage</th></tr></thead><tbody><tr><td>DSR</td><td class="n">0.920</td><td class="n">1.10</td></tr><tr><td>GMI</td><td class="n">0.528</td><td class="n">1.05</td></tr><tr><td>AQI</td><td class="n">0.404</td><td class="n">1.30</td></tr><tr><td>SGI</td><td class="n">0.892</td><td class="n">1.20</td></tr><tr><td>DEPI</td><td class="n">0.115</td><td class="n">1.00</td></tr><tr><td>SGAI</td><td class="n">−0.172</td><td class="n">0.98</td></tr><tr><td>Accruals</td><td class="n">4.679</td><td class="n">0.07</td></tr><tr><td>LEVI</td><td class="n">−0.327</td><td class="n">1.02</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Osei calculates the variables of the Beneish model for the latest year and lists them with the model's coefficients in Exhibit 1. The model's intercept is −4.84, and he uses an M-score of −1.78 as the cut-off.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Osei's colleague, Hannah Kerr, makes two comments. Comment 1: An M-score above the cut-off proves that Vantage has manipulated its earnings. Comment 2: The M-score may become less useful over time as managers learn which ratios the model uses.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>Vantage's M-score is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">−1.74</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">−0.73</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">−2.07</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>Based on its M-score, Vantage is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">a likely manipulator, because its score is above −1.78</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">not a likely manipulator, because its score is negative</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">not a likely manipulator, because its score is below −1.78</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Compared with a company whose variables show no change (indices of 1.00 and accruals of zero), which variable adds the most to Vantage's M-score?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">DSR</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">SGI</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">Accruals</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>Which of Kerr's comments is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">Comment 1 only</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">Comment 2 only</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">Both comments</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Gemma Lloyd, a portfolio manager at Ferrers Capital, is assessing the earnings quality of Marlow Components, a supplier of parts to car makers. She takes the balance sheet figures in Exhibit 1 and the 2026 cash flow figures in Exhibit 2.</p><figure class="ex" data-hl data-hll="Item set 3, Exhibit 1" id="hb-3-x0"><figcaption><b>Exhibit 1</b>Marlow Components, balance sheet ($ millions, at 31 December)</figcaption><div class="scroll"><table><thead><tr><th></th><th>2025</th><th>2026</th></tr></thead><tbody><tr><td>Total assets</td><td class="n">4,800</td><td class="n">5,400</td></tr><tr><td>Cash and short-term investments</td><td class="n">350</td><td class="n">400</td></tr><tr><td>Total liabilities</td><td class="n">2,800</td><td class="n">3,100</td></tr><tr><td>Total debt</td><td class="n">1,750</td><td class="n">1,900</td></tr></tbody></table></div></figure><figure class="ex" data-hl data-hll="Item set 3, Exhibit 2" id="hb-3-x1"><figcaption><b>Exhibit 2</b>Marlow Components, 2026 ($ millions)</figcaption><div class="scroll"><table><thead><tr><th></th><th>2026</th></tr></thead><tbody><tr><td>Net income</td><td class="n">520</td></tr><tr><td>Cash flow from operating activities</td><td class="n">310</td></tr><tr><td>Cash flow from investing activities</td><td class="n">−300</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">Lloyd also uses a model estimated on Marlow's industry, in which next year's earnings depend on the cash and accrual parts of this year's earnings, in $ millions:</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">Earnings<sub>t+1</sub> = 15 + 0.90 × Cash flow<sub>t</sub> + 0.55 × Accruals<sub>t</sub></p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">where the cash part is cash flow from operations and accruals are net income less cash flow from operations.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c4">Marlow's return on assets is well above its industry average. A competitor, Sefton Parts, has the same return on assets, but a much lower accruals ratio.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>Marlow's balance-sheet-based accruals ratio for 2026 is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">10.5%</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">11.1%</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">14.0%</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>Marlow's cash-flow-based accruals ratio for 2026 is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">−2.5%</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">5.8%</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">14.2%</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Using Lloyd's model, Marlow's forecast earnings for 2027 are closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">374.5</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">409.5</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">483.0</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Compared with Sefton Parts, Marlow's return on assets will most likely revert to the industry mean:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">more slowly</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">at the same speed, because the return on assets is the same</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">faster</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Owen Tate, an analyst at Calverley Investors, is reviewing Sheringham Medical, a maker of hospital equipment. Sheringham's revenue grew 20% in 2026. Almost half of fourth-quarter sales were to distributors, who were offered payment terms of 120 days (normally 60 days) and a right to return unsold units.</p><figure class="ex" data-hl data-hll="Item set 4, Exhibit 1" id="hb-4-x0"><figcaption><b>Exhibit 1</b>Sheringham Medical ($ millions)</figcaption><div class="scroll"><table><thead><tr><th></th><th>2025</th><th>2026</th></tr></thead><tbody><tr><td>Revenue</td><td class="n">1,800</td><td class="n">2,160</td></tr><tr><td>Cost of goods sold</td><td class="n">1,080</td><td class="n">1,188</td></tr><tr><td>Gross receivables (year-end)</td><td class="n">270</td><td class="n">450</td></tr><tr><td>Inventory (year-end)</td><td class="n">300</td><td class="n">450</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">Sheringham's allowance for doubtful accounts was 5.0% of gross receivables at the end of 2025 and 3.0% at the end of 2026. Selected data are in Exhibit 1. Tate uses year-end balances and a 365-day year.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">Tate makes two notes. Note 1: Revenue growing faster in the fourth quarter alongside a jump in days of sales outstanding is consistent with revenue being recognised too early. Note 2: Cutting the allowance while receivables are ageing makes earnings look better than they are.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Sheringham's days of sales outstanding for 2026 are closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">60.8</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">76.0</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">91.2</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Which of Tate's notes is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">Note 1 only</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">Note 2 only</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">Both notes</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>If Sheringham had kept its allowance at 5.0% of gross receivables at the end of 2026, its 2026 pre-tax income would have been lower by an amount closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">9.0</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">5.4</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">22.5</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>Which of the following is the most likely explanation of the rise in Sheringham's gross margin from 40% to 45%?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">Costs are being held in inventory instead of expensed, which overstates the margin</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">Efficiency has improved, as shown by the larger inventory</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">The gross margin cannot be linked to inventory, because cost of goods sold is a cash measure</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Isla Carver, a credit analyst at Norland Bank, is reviewing Fenwick Logistics, a European freight company that reports under IFRS, for a new loan. Fenwick reported 2026 net income of €240 million and cash flow from operating activities (CFO) of €410 million.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">Carver notes the following about Fenwick's 2026 cash flows:</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c2">1. In December, Fenwick sold €70 million of trade receivables to a bank without recourse. The cash received is in CFO.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c3">2. Fenwick extended its payment terms with suppliers from 45 to 75 days in December. This raised trade payables, and CFO, by €60 million more than normal.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c4">3. Fenwick classifies interest paid of €35 million in financing activities. Its peers classify interest paid in operating activities.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c5">4. Fenwick capitalises software development costs, which were €50 million in 2026 and are shown in investing activities. Its peers expense these costs.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c6">Carver wants an underlying CFO that is sustainable and comparable with Fenwick's peers. She also writes two statements. Statement 1: Under US GAAP, Fenwick would have to classify the interest paid in operating activities. Statement 2: Under IFRS, Fenwick must classify the dividends it pays in operating activities.</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>Fenwick's underlying CFO for 2026, as Carver defines it, is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">€195 million</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">€245 million</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">€230 million</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>Based on Carver's underlying CFO, Fenwick's cash flow quality is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">high, because reported CFO is about 1.7 times net income</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">low, because underlying CFO is below net income</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">high, because classifying interest paid in financing is allowed under IFRS</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>Which of Carver's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>Compared with its peers, capitalising the software development costs most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">raises both Fenwick's CFO and its total cash flow</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">lowers Fenwick's CFO and raises its cash flow from investing</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">raises Fenwick's CFO and lowers its cash flow from investing, with no change in total cash flow</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-6" data-set="6"><div class="w">
+<h2 class="setlbl">Item set 6 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-6"><div class="cin" id="cin-6">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 6 vignette" id="hb-6-c0">Priya Sandhu, a fixed income analyst at Kingsgate Advisers, is assessing the balance sheet of Tidemoor Retail Inc., a US-listed chain of homeware stores. At year-end Tidemoor had total debt of $2,400 million and shareholders' equity of $3,000 million, which included goodwill of $1,200 million from past acquisitions.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c1">The notes show a take-or-pay contract with a logistics firm: Tidemoor must pay $150 million at the end of each of the next five years, whether or not it uses the service. The contract is not on the balance sheet. Sandhu treats it as debt, discounted at 6%.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c2">Tidemoor's market capitalisation has fallen to $2,500 million. Last month, Tidemoor filed Form NT 10-K with the Securities and Exchange Commission.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c3">Sandhu writes two statements. Statement 1: Tidemoor's last audit opinion was unqualified, so the auditor has confirmed that its statements contain no fraud. Statement 2: The NT 10-K filing is a warning sign that deserves follow-up.</p>
+</div></div></div><div class="qcol" id="qcol-6"><hr class="qrule">
+<div class="q" id="q-21" data-n="21" data-set="6">
+<p class="stem" data-hl data-hll="Question 21" id="hb-6-s21"><span class="qn">21.</span>Tidemoor's debt-to-equity ratio, adjusted for the take-or-pay contract, is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s21"><label class="opt" id="o-21-0"><input type="radio" name="q21" id="r21a" value="0"><span class="L">A.</span><span class="ot">0.80</span></label><label class="opt" id="o-21-1"><input type="radio" name="q21" id="r21b" value="1"><span class="L">B.</span><span class="ot">1.01</span></label><label class="opt" id="o-21-2"><input type="radio" name="q21" id="r21c" value="2"><span class="L">C.</span><span class="ot">1.05</span></label></div>
+<p class="mk" id="mk-21" hidden></p></div>
+<div class="q" id="q-22" data-n="22" data-set="6">
+<p class="stem" data-hl data-hll="Question 22" id="hb-6-s22"><span class="qn">22.</span>Tidemoor's adjusted debt-to-tangible-equity ratio is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s22"><label class="opt" id="o-22-0"><input type="radio" name="q22" id="r22a" value="0"><span class="L">A.</span><span class="ot">1.33</span></label><label class="opt" id="o-22-1"><input type="radio" name="q22" id="r22b" value="1"><span class="L">B.</span><span class="ot">1.01</span></label><label class="opt" id="o-22-2"><input type="radio" name="q22" id="r22c" value="2"><span class="L">C.</span><span class="ot">1.68</span></label></div>
+<p class="mk" id="mk-22" hidden></p></div>
+<div class="q" id="q-23" data-n="23" data-set="6">
+<p class="stem" data-hl data-hll="Question 23" id="hb-6-s23"><span class="qn">23.</span>The fall in Tidemoor's market capitalisation to $2,500 million most likely suggests that:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s23"><label class="opt" id="o-23-0"><input type="radio" name="q23" id="r23a" value="0"><span class="L">A.</span><span class="ot">its goodwill may be impaired, so its book equity may be overstated</span></label><label class="opt" id="o-23-1"><input type="radio" name="q23" id="r23b" value="1"><span class="L">B.</span><span class="ot">its goodwill is understated on the balance sheet</span></label><label class="opt" id="o-23-2"><input type="radio" name="q23" id="r23c" value="2"><span class="L">C.</span><span class="ot">nothing about its balance sheet, because market values do not affect reported amounts</span></label></div>
+<p class="mk" id="mk-23" hidden></p></div>
+<div class="q" id="q-24" data-n="24" data-set="6">
+<p class="stem" data-hl data-hll="Question 24" id="hb-6-s24"><span class="qn">24.</span>Which of Sandhu's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s24"><label class="opt" id="o-24-0"><input type="radio" name="q24" id="r24a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-24-1"><input type="radio" name="q24" id="r24b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-24-2"><input type="radio" name="q24" id="r24c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-24" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 24 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJFdmFsdWF0aW5nIFF1YWxpdHkgUUJhbmsiLCAic2V0cyI6IFt7Im5hbWUiOiAiQ29ydmVsIEZvb2RzIiwgInFzIjogWzEsIDIsIDMsIDRdfSwgeyJuYW1lIjogIlZhbnRhZ2UgTGlnaHRpbmciLCAicXMiOiBbNSwgNiwgNywgOF19LCB7Im5hbWUiOiAiTWFybG93IENvbXBvbmVudHMiLCAicXMiOiBbOSwgMTAsIDExLCAxMl19LCB7Im5hbWUiOiAiU2hlcmluZ2hhbSBNZWRpY2FsIiwgInFzIjogWzEzLCAxNCwgMTUsIDE2XX0sIHsibmFtZSI6ICJGZW53aWNrIExvZ2lzdGljcyIsICJxcyI6IFsxNywgMTgsIDE5LCAyMF19LCB7Im5hbWUiOiAiVGlkZW1vb3IgUmV0YWlsIiwgInFzIjogWzIxLCAyMiwgMjMsIDI0XX1dLCAicXMiOiB7IjEiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDEgwrcgVGhlIHF1YWxpdHkgZnJhbWV3b3JrOiBBZ2dyZXNzaXZlLCBjb25zZXJ2YXRpdmUgYW5kIGVhcm5pbmdzIG1hbmFnZW1lbnQiLCAidHJhcHMiOiBbImFjY291bnRpbmciLCAiIiwgIm5vbi1jb21wbGlhbnQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBjb25mdXNlcyB0aGUgdHdvIGtpbmRzOiBhY2NvdW50aW5nIGVhcm5pbmdzIG1hbmFnZW1lbnQgY2hhbmdlcyBlc3RpbWF0ZXMsIHN1Y2ggYXMgYW4gYWxsb3dhbmNlIG9yIGEgdXNlZnVsIGxpZmUsIHdoaWxlIG5vIGNhc2ggbW92ZXMuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGN1dHRpbmcgYWR2ZXJ0aXNpbmcgYW5kIHBvc3Rwb25pbmcgbWFpbnRlbmFuY2UgY2hhbmdlIHdoYXQgdGhlIGJ1c2luZXNzIGRvZXMsIG5vdCBob3cgdGhlIG51bWJlcnMgYXJlIG1lYXN1cmVkLiBCb3RoIGhhdmUgYSByZWFsIGNhc2ggZWZmZWN0IGFuZCB3ZXJlIHRpbWVkIHRvIGhpdCBhIHRhcmdldC4gVGhhdCBpcyA8Yj5yZWFsIGVhcm5pbmdzIG1hbmFnZW1lbnQ8L2I+LiBJdCBzdGF5cyB3aXRoaW4gSUZSUywgc28gaXQgaXMgbm90IG5vbi1jb21wbGlhbnQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdHJlYXRzIGxlZ2FsIGJ1c2luZXNzIGRlY2lzaW9ucyBhcyBhIGJyZWFjaCBvZiBJRlJTLiBDdXR0aW5nIGFkdmVydGlzaW5nIGlzIGFsbG93ZWQ7IGl0IGlzIGVhcm5pbmdzIG1hbmFnZW1lbnQgd2l0aGluIHRoZSBydWxlcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIyIjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAxIMK3IFRoZSBxdWFsaXR5IGZyYW1ld29yazogVGhlIHF1YWxpdHkgc3BlY3RydW0iLCAidHJhcHMiOiBbIiIsICJyZXBvcnRpbmcgdnMgZWFybmluZ3MiLCAiYm90aCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIEl0ZW0gMjogMTIgeWVhcnMgaXMgd2VsbCBhYm92ZSB0aGUgNiB0byA5IHllYXJzIHBlZXJzIHVzZS4gVGhlIGNob2ljZSBpcyBhbGxvd2VkLCBidXQgaXQgbGVhbnMgdG93YXJkcyBoaWdoZXIgcHJvZml0LiBTdGF0ZW1lbnQgMSBpcyBjb3JyZWN0LiBJdGVtIDM6IHRoZSBnYWluIGlzIGZ1bGx5IGRpc2Nsb3NlZCwgc28gdGhlIHJlcG9ydHMgc3RpbGwgc2hvdyBmYWl0aGZ1bGx5IHdoYXQgaGFwcGVuZWQuIFJlcG9ydGluZyBxdWFsaXR5IGlzIGZpbmU7IGl0IGlzIHRoZSBlYXJuaW5ncyB0aGF0IGFyZSBub3Qgc3VzdGFpbmFibGUsIHRoZSBzZWNvbmQgcnVuZyBvZiB0aGUgc3BlY3RydW0uIFN0YXRlbWVudCAyIGlzIHdyb25nLCBzbyB0aGUgYW5zd2VyIGlzIDxiPlN0YXRlbWVudCAxIG9ubHk8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1peGVzIHVwIHRoZSB0d28ga2luZHMgb2YgcXVhbGl0eTogYSBmdWxseSBkaXNjbG9zZWQgb25lLW9mZiBnYWluIGxvd2VycyBlYXJuaW5ncyBxdWFsaXR5LCBub3QgcmVwb3J0aW5nIHF1YWxpdHkuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWNjZXB0cyBTdGF0ZW1lbnQgMiwgYnV0IGEgb25lLW9mZiBnYWluIHRoYXQgaXMgZnVsbHkgZGlzY2xvc2VkIGxlYXZlcyByZXBvcnRpbmcgcXVhbGl0eSBpbnRhY3QuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMyI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgMSDCtyBUaGUgcXVhbGl0eSBmcmFtZXdvcms6IFRoZSBxdWFsaXR5IHNwZWN0cnVtIiwgInRyYXBzIjogWyJiaWFzZWQiLCAibm9uLWNvbXBsaWFudCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmVhdHMgYSBvbmUtb2ZmIHRyYW5zYWN0aW9uIGFzIGEgYmlhc2VkIGFjY291bnRpbmcgY2hvaWNlLiBObyBwb2xpY3kgb3IgZXN0aW1hdGUgd2FzIGJlbnQ7IHRoZSBnYWluIGlzIHNpbXBseSBub3QgcmVwZWF0YWJsZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIHRoYXQgYSBsYXJnZSBnYWluIG11c3QgYnJlYWsgdGhlIHJ1bGVzLiBUaGUgZ2FpbiBpcyByZWNvZ25pc2VkIGFuZCBkaXNjbG9zZWQgYXMgSUZSUyByZXF1aXJlcy4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2Ugc2VsbGluZyBhIGJ1aWxkaW5nIGlzIGEgcmVhbCB0cmFuc2FjdGlvbiwgYW5kIHRoZSBnYWluIGlzIHJlcG9ydGVkIGFuZCBkaXNjbG9zZWQgcHJvcGVybHkuIE5vdGhpbmcgYWJvdXQgdGhlIHJlcG9ydGluZyBpcyBiaWFzZWQuIEJ1dCBhIGhlYWQgb2ZmaWNlIGNhbiBvbmx5IGJlIHNvbGQgb25jZSwgc28gMzUlIG9mIHRoaXMgeWVhcidzIHByb2ZpdCB3aWxsIG5vdCByZWN1ci4gVGhhdCBpcyA8Yj5HQUFQLCBkZWNpc2lvbi11c2VmdWwsIGJ1dCBlYXJuaW5ncyBub3Qgc3VzdGFpbmFibGU8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjQiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDIgwrcgUHJvYmxlbXMgdGhhdCBodXJ0IHF1YWxpdHk6IE1vdGl2YXRpb24sIG9wcG9ydHVuaXR5LCByYXRpb25hbGlzYXRpb24iLCAidHJhcHMiOiBbIm1vdGl2YXRpb24gb25seSIsICJvcHBvcnR1bml0eSBvbmx5IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3NlcyB0aGUgZ292ZXJuYW5jZSB3ZWFrbmVzczogdGhlIENGTyBvbiB0aGUgYXVkaXQgY29tbWl0dGVlIGlzIGFuIG9wcG9ydHVuaXR5LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3NlcyB0aGUgY292ZW5hbnQgY2xvc2UgdG8gYnJlYWNoLCB3aGljaCBpcyBhIG1vdGl2YXRpb24uIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIGludGVyZXN0IGNvdmVyIG9mIDMuMSB0aW1lcyBhZ2FpbnN0IGEgY292ZW5hbnQgb2YgMy4wIHRpbWVzIGlzIGEgcHJlc3N1cmUgdG8ga2VlcCBwcm9maXQgdXA6IG1vdGl2YXRpb24uIEEgQ0ZPIG9uIHRoZSBhdWRpdCBjb21taXR0ZWUgd2Vha2VucyB0aGUgY2hlY2sgb24gdGhlIHBlb3BsZSBwcmVwYXJpbmcgdGhlIGFjY291bnRzOiBvcHBvcnR1bml0eS4gU28gdGhlIGl0ZW0gc2hvd3MgPGI+Ym90aCBtb3RpdmF0aW9uIGFuZCBvcHBvcnR1bml0eTwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNSI6IHsiYW5zIjogMCwgInRhZyI6ICJMT1MgNCDCtyBFdmFsdWF0ZSByZXBvcnQgcXVhbGl0eTogVGhlIEJlbmVpc2ggTS1zY29yZSIsICJ0cmFwcyI6IFsiIiwgInNpZ25zIiwgIm5vIGFjY3J1YWxzIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gV2VpZ2h0ZWQgdmFyaWFibGVzOiAxLjAxMiArIDAuNTU0NCArIDAuNTI1MiArIDEuMDcwNCArIDAuMTE1IOKIkiAwLjE2ODYgKyAwLjMyNzUg4oiSIDAuMzMzNSA9IDMuMTAyNC4gQWRkIHRoZSBpbnRlcmNlcHQ6IOKIkjQuODQgKyAzLjEwMjQgPSA8Yj7iiJIxLjc0PC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhZGRzIHRoZSBTR0FJIGFuZCBMRVZJIHRlcm1zIGluc3RlYWQgb2Ygc3VidHJhY3RpbmcgdGhlbS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBBY2NydWFscyB0ZXJtLCB3aGljaCBpcyB0aGUgYmlnZ2VzdCBkcml2ZXIgaGVyZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogNC44NCBbKy/iiJJdIFsrXSAwLjkyIFvDl10gMS4xIFsrXSAwLjUyOCBbw5ddIDEuMDUgWytdIDAuNDA0IFvDl10gMS4zIFsrXSAwLjg5MiBbw5ddIDEuMiBbK10gMC4xMTUgW8OXXSAxIFviiJJdIDAuMTcyIFvDl10gMC45OCBbK10gNC42NzkgW8OXXSAwLjA3IFviiJJdIDAuMzI3IFvDl10gMS4wMiBbPV0g4oaSIOKIkjEuNzQgKHRoZSBCQSBJSSBQbHVzIGluIEFPUyBtb2RlIGRvZXMgdGhlIG11bHRpcGxpY2F0aW9ucyBmaXJzdCkifSwgIjYiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDQgwrcgRXZhbHVhdGUgcmVwb3J0IHF1YWxpdHk6IFRoZSBCZW5laXNoIE0tc2NvcmUiLCAidHJhcHMiOiBbIiIsICJuZWdhdGl2ZSIsICJudW1iZXIgbGluZSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIOKIkjEuNzQgaXMgbGVzcyBuZWdhdGl2ZSB0aGFuIOKIkjEuNzgsIHNvIGl0IHNpdHMgYWJvdmUgdGhlIGN1dC1vZmYuIEEgaGlnaGVyIE0tc2NvcmUgbWVhbnMgYSBoaWdoZXIgcHJvYmFiaWxpdHkgb2YgbWFuaXB1bGF0aW9uLCBzbyBWYW50YWdlIGlzIDxiPmEgbGlrZWx5IG1hbmlwdWxhdG9yPC9iPiwgZXZlbiBpZiBvbmx5IGp1c3QuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXNzdW1lcyBhIG5lZ2F0aXZlIHNjb3JlIGlzIHNhZmUuIEFsbW9zdCBldmVyeSBNLXNjb3JlIGlzIG5lZ2F0aXZlOyB3aGF0IG1hdHRlcnMgaXMgdGhlIGNvbXBhcmlzb24gd2l0aCDiiJIxLjc4LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJlYWRzIOKIkjEuNzQgYXMgYmVsb3cg4oiSMS43OC4gSXQgaXMgYWJvdmUgaXQsIGJlY2F1c2UgaXQgaXMgbGVzcyBuZWdhdGl2ZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI3IjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyA0IMK3IEV2YWx1YXRlIHJlcG9ydCBxdWFsaXR5OiBUaGUgQmVuZWlzaCBNLXNjb3JlIiwgInRyYXBzIjogWyJEU1IiLCAicmF3IHRlcm0iLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgcGlja3MgdGhlIGJlc3Qta25vd24gcmVkIGZsYWcgd2l0aG91dCB3b3JraW5nIG91dCBpdHMgY29udHJpYnV0aW9uLCB3aGljaCBpcyB0aGUgc21hbGxlc3Qgb2YgdGhlIHRocmVlLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRha2VzIHRoZSBsYXJnZXN0IHJhdyB0ZXJtICgwLjg5MiDDlyAxLjIwID0gMS4wNzApIGluc3RlYWQgb2YgdGhlIGNoYW5nZSBmcm9tIGEgY29tcGFueSB3aXRoIG5vIGNoYW5nZS4iLCAiQyBpcyBjb3JyZWN0LiBDb21wYXJlZCB3aXRoIG5vIGNoYW5nZTogZWFjaCBpbmRleCBhZGRzIGl0cyBjb2VmZmljaWVudCB0aW1lcyAoaW5kZXgg4oiSIDEuMDApLCBhbmQgQWNjcnVhbHMgYWRkcyBpdHMgY29lZmZpY2llbnQgdGltZXMgaXRzIGZ1bGwgdmFsdWUuIERTUjogMC45MjAgw5cgMC4xMCA9IDAuMDkyLiBTR0k6IDAuODkyIMOXIDAuMjAgPSAwLjE3OC4gQWNjcnVhbHM6IDQuNjc5IMOXIDAuMDcgPSAwLjMyOC4gVGhlIGxhcmdlc3QgaXMgPGI+QWNjcnVhbHM8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjgiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDMgwrcgSG93IHRvIGV2YWx1YXRlIHF1YWxpdHk6IExpbWl0cyBvZiB0aGUgcXVhbnRpdGF0aXZlIHRvb2xzIiwgInRyYXBzIjogWyJwcm9vZiIsICIiLCAiYm90aCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyZWF0cyBhIHByb2JhYmlsaXR5IGFzIHByb29mLiBUaGUgTS1zY29yZSBmbGFncyBjb21wYW5pZXMgZm9yIGNsb3NlciByZXZpZXcuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBNLXNjb3JlIGdpdmVzIGEgcHJvYmFiaWxpdHksIG5vdCBwcm9vZi4gQSBzY29yZSBhYm92ZSDiiJIxLjc4IGlzIGEgcmVhc29uIHRvIGxvb2sgY2xvc2VyLiBDb21tZW50IDEgaXMgd3JvbmcuIE9uY2UgbWFuYWdlcnMga25vdyB3aGljaCByYXRpb3MgdGhlIG1vZGVsIGxvb2tzIGF0LCB0aGV5IGNhbiBtYW5hZ2UgdGhvc2UgcmF0aW9zLCBzbyBpdHMgYWNjdXJhY3kgY2FuIGZhbGwuIENvbW1lbnQgMiBpcyBjb3JyZWN0OiA8Yj5Db21tZW50IDIgb25seTwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWNjZXB0cyBDb21tZW50IDEsIGJ1dCBhIHNjcmVlbmluZyBtb2RlbCBjYW5ub3QgcHJvdmUgbWFuaXB1bGF0aW9uLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjkiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDcgwrcgTWVhbiByZXZlcnNpb24gYW5kIGFjY3J1YWxzOiBBY2NydWFscyByYXRpb3MiLCAidHJhcHMiOiBbImVuZGluZyBOT0EiLCAiIiwgImVxdWl0eSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGRpdmlkZXMgYnkgdGhlIGVuZGluZyBOT0EgKDMsODAwKSBpbnN0ZWFkIG9mIHRoZSBhdmVyYWdlLiIsICJCIGlzIGNvcnJlY3QuIE5PQSA9ICh0b3RhbCBhc3NldHMg4oiSIGNhc2gpIOKIkiAodG90YWwgbGlhYmlsaXRpZXMg4oiSIHRvdGFsIGRlYnQpLiAyMDI2OiA1LDAwMCDiiJIgMSwyMDAgPSAzLDgwMC4gMjAyNTogNCw0NTAg4oiSIDEsMDUwID0gMyw0MDAuIEFjY3J1YWxzIHJhdGlvID0gY2hhbmdlIGluIE5PQSDDtyBhdmVyYWdlIE5PQSA9IDQwMCDDtyAzLDYwMCA9IDxiPjExLjElPC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB1c2VzIHRvdGFsIGFzc2V0cyBsZXNzIHRvdGFsIGxpYWJpbGl0aWVzLCB3aGljaCBpcyBlcXVpdHksIGluc3RlYWQgb2YgbmV0IG9wZXJhdGluZyBhc3NldHMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDU0MDAgW+KIkl0gNDAwIFviiJJdICgzMTAwIFviiJJdIDE5MDApIFs9XSDihpIgMyw4MDA7IDQ4MDAgW+KIkl0gMzUwIFviiJJdICgyODAwIFviiJJdIDE3NTApIFs9XSDihpIgMyw0MDA7IDQwMCBbw7ddIDM2MDAgWz1dIOKGkiAwLjExMTEifSwgIjEwIjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyA3IMK3IE1lYW4gcmV2ZXJzaW9uIGFuZCBhY2NydWFsczogQWNjcnVhbHMgcmF0aW9zIiwgInRyYXBzIjogWyJDRkkgc2lnbiIsICJubyBDRkkiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWRkcyB0aGUgaW52ZXN0aW5nIG91dGZsb3cgaW5zdGVhZCBvZiBzdWJ0cmFjdGluZyBpdDogNTIwIOKIkiAzMTAgKyAo4oiSMzAwKS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IGNhc2ggZmxvdyBmcm9tIGludmVzdGluZyBhY3Rpdml0aWVzLiIsICJDIGlzIGNvcnJlY3QuIEFjY3J1YWxzID0gTkkg4oiSIENGTyDiiJIgQ0ZJID0gNTIwIOKIkiAzMTAg4oiSICjiiJIzMDApID0gNTEwLiBEaXZpZGUgYnkgYXZlcmFnZSBOT0E6IDUxMCDDtyAzLDYwMCA9IDxiPjE0LjIlPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogNTIwIFviiJJdIDMxMCBb4oiSXSAzMDAgWysv4oiSXSBbPV0g4oaSIDUxMDsgW8O3XSAzNjAwIFs9XSDihpIgMC4xNDE3In0sICIxMSI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgNiDCtyBTdXN0YWluYWJsZSBlYXJuaW5nczogUGVyc2lzdGVuY2U6IGNhc2ggdnMgYWNjcnVhbHMiLCAidHJhcHMiOiBbInN3YXBwZWQiLCAiIiwgIm9uZSBjb2VmZmljaWVudCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN3YXBzIHRoZSB0d28gY29lZmZpY2llbnRzLCBnaXZpbmcgdGhlIGFjY3J1YWxzIHRoZSBoaWdoZXIgd2VpZ2h0LiIsICJCIGlzIGNvcnJlY3QuIENhc2ggcGFydCA9IENGTyA9IDMxMC4gQWNjcnVhbCBwYXJ0ID0gNTIwIOKIkiAzMTAgPSAyMTAuIDE1ICsgMC45MCDDlyAzMTAgKyAwLjU1IMOXIDIxMCA9IDE1ICsgMjc5ICsgMTE1LjUgPSA8Yj40MDkuNTwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXBwbGllcyB0aGUgY2FzaCBjb2VmZmljaWVudCB0byBhbGwgb2YgbmV0IGluY29tZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMC45IFvDl10gMzEwIFsrXSAwLjU1IFvDl10gMjEwIFsrXSAxNSBbPV0g4oaSIDQwOS41In0sICIxMiI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgNyDCtyBNZWFuIHJldmVyc2lvbiBhbmQgYWNjcnVhbHM6IE1lYW4gcmV2ZXJzaW9uIiwgInRyYXBzIjogWyJzbG93ZXIiLCAic2FtZSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCByZXZlcnNlcyB0aGUgZWZmZWN0OiBhIGhpZ2ggYWNjcnVhbHMgY29tcG9uZW50IG1ha2VzIHJldmVyc2lvbiBmYXN0ZXIsIG5vdCBzbG93ZXIuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXNzdW1lcyBvbmx5IHRoZSBsZXZlbCBvZiB0aGUgcmV0dXJuIG1hdHRlcnMuIEl0cyBtYWtlLXVwLCBjYXNoIG9yIGFjY3J1YWxzLCBkcml2ZXMgdGhlIHNwZWVkLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBleHRyZW1lIHJldHVybnMgdGVuZCB0byBtb3ZlIGJhY2sgdG93YXJkcyB0aGUgbWVhbiwgYW5kIHRoZSBhY2NydWFsIHBhcnQgb2YgZWFybmluZ3MgbW92ZXMgYmFjayBmYXN0ZXIgdGhhbiB0aGUgY2FzaCBwYXJ0LiBNYXJsb3cgaGFzIHRoZSBoaWdoZXIgYWNjcnVhbHMgcmF0aW8sIHNvIGl0cyBoaWdoIHJldHVybiBpcyBsZXNzIHBlcnNpc3RlbnQgYW5kIHdpbGwgcmV2ZXJ0IDxiPmZhc3RlcjwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTMiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDggwrcgRXZhbHVhdGUgZWFybmluZ3MgcXVhbGl0eTogUmV2ZW51ZSBhbmQgZXhwZW5zZSBmbGFncyIsICJ0cmFwcyI6IFsiYXZlcmFnZSIsICIiLCAib2xkIHJldmVudWUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB1c2VzIGF2ZXJhZ2UgcmVjZWl2YWJsZXMsIGJ1dCBUYXRlIHdvcmtzIHdpdGggeWVhci1lbmQgYmFsYW5jZXMuIiwgIkIgaXMgY29ycmVjdC4gRFNPID0gcmVjZWl2YWJsZXMgw7cgcmV2ZW51ZSDDlyAzNjUgPSA0NTAgw7cgMiwxNjAgw5cgMzY1ID0gPGI+NzYuMCBkYXlzPC9iPiwgdXAgZnJvbSA1NC44IGRheXMgaW4gMjAyNS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXZpZGVzIDIwMjYgcmVjZWl2YWJsZXMgYnkgMjAyNSByZXZlbnVlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA0NTAgW8O3XSAyMTYwIFvDl10gMzY1IFs9XSDihpIgNzYuMDQifSwgIjE0IjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyA4IMK3IEV2YWx1YXRlIGVhcm5pbmdzIHF1YWxpdHk6IFJldmVudWUgYW5kIGV4cGVuc2UgZmxhZ3MiLCAidHJhcHMiOiBbIm5vdGUgMSBvbmx5IiwgIm5vdGUgMiBvbmx5IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3NlcyB0aGF0IGEgbG93ZXIgYWxsb3dhbmNlIG9uIGFnZWluZyByZWNlaXZhYmxlcyBmbGF0dGVycyBlYXJuaW5ncy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBtaXNzZXMgdGhlIHJldmVudWUgZmxhZzogc2FsZXMgb24gc3RyZXRjaGVkIHRlcm1zIHdpdGggYSByaWdodCBvZiByZXR1cm4gY2FuIGJlIHB1bGxlZCBmb3J3YXJkLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBsb25nZXIgcGF5bWVudCB0ZXJtcyBhbmQgYSByaWdodCBvZiByZXR1cm4gdG8gcHVzaCBzdG9jayBvbnRvIGRpc3RyaWJ1dG9ycyBpcyBjaGFubmVsIHN0dWZmaW5nLiBSZWNlaXZhYmxlcyBncm93IGZhc3RlciB0aGFuIHNhbGVzLCBzbyBEU08ganVtcHMuIE5vdGUgMSBpcyBjb3JyZWN0LiBSZWNlaXZhYmxlcyBhcmUgb2xkZXIgYW5kIHJpc2tpZXIsIHlldCB0aGUgYWxsb3dhbmNlIGZlbGwgYXMgYSBzaGFyZSBvZiB0aGVtLiBFYWNoIGN1dCBhZGRzIHRvIHByb2ZpdC4gTm90ZSAyIGlzIGNvcnJlY3QgdG9vOiA8Yj5ib3RoIG5vdGVzPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxNSI6IHsiYW5zIjogMCwgInRhZyI6ICJMT1MgOCDCtyBFdmFsdWF0ZSBlYXJuaW5ncyBxdWFsaXR5OiBSZXZlbnVlIGFuZCBleHBlbnNlIGZsYWdzIiwgInRyYXBzIjogWyIiLCAib2xkIGJhc2UiLCAid2hvbGUgYWxsb3dhbmNlIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIGF0IDUuMCUsIHRoZSBhbGxvd2FuY2Ugd291bGQgYmUgMC4wNSDDlyA0NTAgPSAyMi41LiBBcyByZXBvcnRlZCwgYXQgMy4wJSwgaXQgaXMgMC4wMyDDlyA0NTAgPSAxMy41LiBUaGUgZXh0cmEgYmFkLWRlYnQgZXhwZW5zZSB3b3VsZCBoYXZlIGJlZW4gMjIuNSDiiJIgMTMuNSA9IDxiPjkuMDwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXBwbGllcyB0aGUgMi1wb2ludCBnYXAgdG8gdGhlIDIwMjUgcmVjZWl2YWJsZXMgaW5zdGVhZCBvZiB0aGUgMjAyNiBvbmVzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRha2VzIHRoZSB3aG9sZSBhbGxvd2FuY2UgYXQgNS4wJSwgbm90IHRoZSBkaWZmZXJlbmNlIGZyb20gd2hhdCB3YXMgYm9va2VkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAwLjA1IFvDl10gNDUwIFs9XSDihpIgMjIuNTsgMC4wMyBbw5ddIDQ1MCBbPV0g4oaSIDEzLjU7IDIyLjUgW+KIkl0gMTMuNSBbPV0g4oaSIDkuMCJ9LCAiMTYiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDggwrcgRXZhbHVhdGUgZWFybmluZ3MgcXVhbGl0eTogUmV2ZW51ZSBhbmQgZXhwZW5zZSBmbGFncyIsICJ0cmFwcyI6IFsiIiwgImVmZmljaWVuY3kiLCAiY2FzaCBtZWFzdXJlIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIERJTyByb3NlIGZyb20gMTAxLjQgZGF5cyB0byAxMzguMyBkYXlzOiBpbnZlbnRvcnkgZ3JldyA1MCUgd2hpbGUgY29zdCBvZiBnb29kcyBzb2xkIGdyZXcgb25seSAxMCUuIEEgYmV0dGVyIG1hcmdpbiBhbG9uZ3NpZGUgcGlsaW5nIGludmVudG9yeSBzdWdnZXN0cyA8Yj5jb3N0cyBhcmUgYmVpbmcgaGVsZCBpbiBpbnZlbnRvcnk8L2I+IChvciBzbG93IHN0b2NrIGlzIG5vdCBiZWluZyB3cml0dGVuIGRvd24pLCBzbyBjb3N0IG9mIGdvb2RzIHNvbGQgaXMgdG9vIGxvdy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmVhdHMgcmlzaW5nIGludmVudG9yeSBhcyBhIHNpZ24gb2YgZWZmaWNpZW5jeS4gTW9yZSBkYXlzIG9mIGludmVudG9yeSBpcyB0aGUgb3Bwb3NpdGUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXNzdW1lcyBjb3N0IG9mIGdvb2RzIHNvbGQgaXMgYSBjYXNoIGZpZ3VyZS4gSXQgaXMgYW4gYWNjcnVhbCwgYW5kIGRlcGVuZHMgb24gaG93IGNvc3RzIGFyZSBwdXQgaW50byBpbnZlbnRvcnkuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTciOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDkgwrcgRXZhbHVhdGUgY2FzaCBmbG93IHF1YWxpdHk6IEFkanVzdGluZyBDRk8gYW5kIGNsYXNzaWZpY2F0aW9uIiwgInRyYXBzIjogWyIiLCAic29mdHdhcmUgbGVmdCIsICJpbnRlcmVzdCBsZWZ0Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gVGFrZSBvdXQgdGhlIG9uZS1vZmZzOiB0aGUgcmVjZWl2YWJsZXMgc2FsZSAoNzApIGFuZCB0aGUgZXh0cmEgcGF5YWJsZXMgZnJvbSBzdHJldGNoaW5nIHN1cHBsaWVycyAoNjApLiBNYWtlIGl0IGNvbXBhcmFibGU6IG1vdmUgaW50ZXJlc3QgcGFpZCAoMzUpIGludG8gb3BlcmF0aW5nLCBhbmQgdHJlYXQgdGhlIHNvZnR3YXJlIGNvc3RzICg1MCkgYXMgYW4gb3BlcmF0aW5nIG91dGZsb3csIGFzIHBlZXJzIGRvLiA0MTAg4oiSIDcwIOKIkiA2MCDiiJIgMzUg4oiSIDUwID0gPGI+4oKsMTk1IG1pbGxpb248L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGxlYXZlcyB0aGUgY2FwaXRhbGlzZWQgc29mdHdhcmUgaW4gaW52ZXN0aW5nLCBzbyBDRk8gaXMgbm90IGNvbXBhcmFibGUgd2l0aCBwZWVycyB3aG8gZXhwZW5zZSBpdC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgaW50ZXJlc3QgcGFpZCBpbiBmaW5hbmNpbmcsIGFsdGhvdWdoIHBlZXJzIHNob3cgaXQgaW4gb3BlcmF0aW5nLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA0MTAgW+KIkl0gNzAgW+KIkl0gNjAgW+KIkl0gMzUgW+KIkl0gNTAgWz1dIOKGkiAxOTUifSwgIjE4IjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyA5IMK3IEV2YWx1YXRlIGNhc2ggZmxvdyBxdWFsaXR5OiBJbmRpY2F0b3JzIG9mIGNhc2ggZmxvdyBxdWFsaXR5IiwgInRyYXBzIjogWyJyZXBvcnRlZCIsICIiLCAiYWxsb3dlZCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGp1ZGdlcyBxdWFsaXR5IG9uIHJlcG9ydGVkIENGTywgd2hpY2ggaXMgaW5mbGF0ZWQgYnkgb25lLW9mZnMuIiwgIkIgaXMgY29ycmVjdC4gUmVwb3J0ZWQgQ0ZPIMO3IE5JID0gNDEwIMO3IDI0MCA9IDEuNzEsIHdoaWNoIGxvb2tzIHN0cm9uZy4gVW5kZXJseWluZzogMTk1IMO3IDI0MCA9IDAuODEuIE9uY2UgdGhlIG9uZS1vZmZzIGFuZCB0aGUgY2xhc3NpZmljYXRpb24gY2hvaWNlcyBhcmUgdGFrZW4gb3V0LCBvcGVyYXRpbmcgY2FzaCBkb2VzIG5vdCBldmVuIGNvdmVyIGVhcm5pbmdzOiBjYXNoIGZsb3cgcXVhbGl0eSBpcyA8Yj5sb3c8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyZWF0cyBhbiBhbGxvd2VkIGNob2ljZSBhcyBhIHNpZ24gb2YgcXVhbGl0eS4gQWxsb3dlZCBjaG9pY2VzIGNhbiBzdGlsbCBmbGF0dGVyIENGTy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxOSI6IHsiYW5zIjogMCwgInRhZyI6ICJMT1MgMTIgwrcgSW5kaWNhdG9ycyBvZiBjYXNoIGZsb3cgcXVhbGl0eTogQWRqdXN0aW5nIENGTyBhbmQgY2xhc3NpZmljYXRpb24iLCAidHJhcHMiOiBbIiIsICJkaXZpZGVuZHMiLCAiYm90aCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSB1bmRlciBVUyBHQUFQLCBpbnRlcmVzdCBwYWlkIGlzIGFuIG9wZXJhdGluZyBjYXNoIGZsb3cuIFN0YXRlbWVudCAxIGlzIGNvcnJlY3QuIFVuZGVyIElGUlMsIGRpdmlkZW5kcyBwYWlkIGNhbiBnbyBpbiBvcGVyYXRpbmcgb3IgZmluYW5jaW5nIGFjdGl2aXRpZXM7IHRoZXJlIGlzIG5vIHJ1bGUgdGhhdCB0aGV5IG11c3QgYmUgb3BlcmF0aW5nLiBTdGF0ZW1lbnQgMiBpcyB3cm9uZzogPGI+U3RhdGVtZW50IDEgb25seTwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWNjZXB0cyBTdGF0ZW1lbnQgMiwgYnV0IElGUlMgbGV0cyBkaXZpZGVuZHMgcGFpZCBzaXQgaW4gZWl0aGVyIG9wZXJhdGluZyBvciBmaW5hbmNpbmcuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWNjZXB0cyBTdGF0ZW1lbnQgMjsgSUZSUyBnaXZlcyBhIGNob2ljZSBmb3IgZGl2aWRlbmRzIHBhaWQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjAiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDEyIMK3IEluZGljYXRvcnMgb2YgY2FzaCBmbG93IHF1YWxpdHk6IEFkanVzdGluZyBDRk8gYW5kIGNsYXNzaWZpY2F0aW9uIiwgInRyYXBzIjogWyJ0b3RhbCIsICJyZXZlcnNlZCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIGNhcGl0YWxpc2luZyBjaGFuZ2VzIHRoZSBjYXNoIHRoYXQgbGVhdmVzLiBJdCBvbmx5IG1vdmVzIHRoZSBvdXRmbG93IHRvIGFub3RoZXIgc2VjdGlvbi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCByZXZlcnNlcyB0aGUgZGlyZWN0aW9uIG9mIHRoZSBzaGlmdCBiZXR3ZWVuIHRoZSBzZWN0aW9ucy4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgZXhwZW5zaW5nIHB1dHMgdGhlIDUwIG91dGZsb3cgaW4gb3BlcmF0aW5nIGFjdGl2aXRpZXMuIENhcGl0YWxpc2luZyBwdXRzIGl0IGluIGludmVzdGluZyBhY3Rpdml0aWVzLiBTbyBGZW53aWNrJ3MgQ0ZPIGlzIGhpZ2hlciBhbmQgaXRzIGludmVzdGluZyBjYXNoIGZsb3cgbG93ZXIgdGhhbiBpdHMgcGVlcnMnLCBhbmQgPGI+dG90YWwgY2FzaCBmbG93IGlzIHRoZSBzYW1lPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIyMSI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgMTEgwrcgRXZhbHVhdGUgYmFsYW5jZSBzaGVldCBxdWFsaXR5OiBBZGp1c3RpbmcgdGhlIGJhbGFuY2Ugc2hlZXQiLCAidHJhcHMiOiBbInVuYWRqdXN0ZWQiLCAiIiwgInVuZGlzY291bnRlZCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGxlYXZlcyB0aGUgdGFrZS1vci1wYXkgb2JsaWdhdGlvbiBvZmYsIHNvIGRlYnQgaXMgdW5kZXJzdGF0ZWQuIiwgIkIgaXMgY29ycmVjdC4gUFYgb2YgdGhlIGNvbnRyYWN0ID0gMTUwIMOXIFsxIOKIkiAxLjA2PHN1cD7iiJI1PC9zdXA+XSDDtyAwLjA2ID0gNjMxLjg1LiBBZGp1c3RlZCBEL0UgPSAoMiw0MDAgKyA2MzEuODUpIMO3IDMsMDAwID0gPGI+MS4wMTwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWRkcyB0aGUgdW5kaXNjb3VudGVkIDc1MCBpbnN0ZWFkIG9mIHRoZSBwcmVzZW50IHZhbHVlIG9mIHRoZSBwYXltZW50cy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogNSBbTl0gNiBbSS9ZXSAxNTAgW1BNVF0gMCBbRlZdIFtDUFRdIFtQVl0g4oaSIOKIkjYzMS44NTsgMjQwMCBbK10gNjMxLjg1IFs9XSBbw7ddIDMwMDAgWz1dIOKGkiAxLjAxIn0sICIyMiI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgMTEgwrcgRXZhbHVhdGUgYmFsYW5jZSBzaGVldCBxdWFsaXR5OiBBZGp1c3RpbmcgdGhlIGJhbGFuY2Ugc2hlZXQiLCAidHJhcHMiOiBbImRlYnQgbm90IGFkanVzdGVkIiwgImdvb2R3aWxsIGtlcHQiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdXNlcyByZXBvcnRlZCBkZWJ0IG9ubHksIHdpdGhvdXQgdGhlIHRha2Utb3ItcGF5IG9ibGlnYXRpb24uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQga2VlcHMgZ29vZHdpbGwgaW4gZXF1aXR5LCB3aGljaCBnaXZlcyB0aGUgb3JkaW5hcnkgYWRqdXN0ZWQgRC9FLiIsICJDIGlzIGNvcnJlY3QuIFRhbmdpYmxlIGVxdWl0eSA9IDMsMDAwIOKIkiAxLDIwMCA9IDEsODAwLiBBZGp1c3RlZCBkZWJ0IMO3IHRhbmdpYmxlIGVxdWl0eSA9IDMsMDMxLjg1IMO3IDEsODAwID0gPGI+MS42ODwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDI0MDAgWytdIDYzMS44NSBbPV0gW8O3XSAoMzAwMCBb4oiSXSAxMjAwKSBbPV0g4oaSIDEuNjgifSwgIjIzIjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAxMCDCtyBJbmRpY2F0b3JzIG9mIGJhbGFuY2Ugc2hlZXQgcXVhbGl0eTogSW5kaWNhdG9ycyBvZiBiYWxhbmNlIHNoZWV0IHF1YWxpdHkiLCAidHJhcHMiOiBbIiIsICJ1bmRlcnN0YXRlZCIsICJpcnJlbGV2YW50Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBtYXJrZXQgdmFsdWVzIHRoZSB3aG9sZSBvZiBUaWRlbW9vcidzIGVxdWl0eSBhdCAyLDUwMCwgYmVsb3cgaXRzIGJvb2sgdmFsdWUgb2YgMywwMDAuIEdvb2R3aWxsIG9mIDEsMjAwIG1ha2VzIHVwIGEgbGFyZ2UgcGFydCBvZiB0aGF0IGJvb2sgdmFsdWUuIFdoZW4gYSBjb21wYW55IGlzIHdvcnRoIGxlc3MgdGhhbiBpdHMgYm9vayBlcXVpdHksIHRoZSBnb29kd2lsbCBmcm9tIHBhc3QgZGVhbHMgaXMgYSBsaWtlbHkgcGxhY2UgZm9yIHRoZSBvdmVyc3RhdGVtZW50OiA8Yj5nb29kd2lsbCBtYXkgYmUgaW1wYWlyZWQ8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJldmVyc2VzIHRoZSBzaWduYWw6IGEgbWFya2V0IHZhbHVlIGJlbG93IGJvb2sgdmFsdWUgcG9pbnRzIHRvIG92ZXJzdGF0ZWQgYXNzZXRzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGlnbm9yZXMgdGhhdCBhIG1hcmtldCB2YWx1ZSBiZWxvdyBib29rIHZhbHVlIGlzIGEgdHJpZ2dlciB0byB0ZXN0IGdvb2R3aWxsIGZvciBpbXBhaXJtZW50LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjI0IjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyAxMyDCtyBTb3VyY2VzIG9mIHJpc2sgaW5mb3JtYXRpb246IFNvdXJjZXMgb2YgaW5mb3JtYXRpb24gYWJvdXQgcmlzayIsICJ0cmFwcyI6IFsiY2xlYW4gb3BpbmlvbiIsICIiLCAiYm90aCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJlYWRzIGFuIHVucXVhbGlmaWVkIG9waW5pb24gYXMgcHJvb2Ygb2Ygbm8gZnJhdWQuIEl0IGdpdmVzIHJlYXNvbmFibGUgYXNzdXJhbmNlIG9ubHkuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGFuIGF1ZGl0IGdpdmVzIHJlYXNvbmFibGUgYXNzdXJhbmNlLCBub3QgYSBndWFyYW50ZWUsIGFuZCBpdCBpcyBub3QgZGVzaWduZWQgdG8gZmluZCBhbGwgZnJhdWQuIFN0YXRlbWVudCAxIGlzIHdyb25nLiBGb3JtIE5UIDEwLUsgdGVsbHMgdGhlIFNFQyB0aGF0IHRoZSBhbm51YWwgcmVwb3J0IHdpbGwgYmUgbGF0ZS4gTGF0ZSBmaWxpbmcgb2Z0ZW4gY29tZXMgd2l0aCBhY2NvdW50aW5nIHByb2JsZW1zLCBzbyBpdCBpcyBhIHdhcm5pbmcgc2lnbi4gU3RhdGVtZW50IDIgaXMgY29ycmVjdDogPGI+U3RhdGVtZW50IDIgb25seTwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWNjZXB0cyBTdGF0ZW1lbnQgMSwgYnV0IGFuIGF1ZGl0IGlzIG5vdCBhIGd1YXJhbnRlZSBhZ2FpbnN0IGZyYXVkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifX19';
+const CFG = { key: 'eq-qbank-official-v1', mins: 72 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>

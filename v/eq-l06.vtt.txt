@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.654
+LOS six is about sustainable earnings, also called persistent earnings.
+
+2
+00:00:05.274 --> 00:00:09.742
+Sustainable earnings are the earnings you can expect to see again next year.
+
+3
+00:00:09.742 --> 00:00:13.386
+They're what an analyst builds a forecast on, and a valuation.
+
+4
+00:00:14.006 --> 00:00:16.981
+Persistence is measured by a number called beta.
+
+5
+00:00:16.981 --> 00:00:21.009
+If beta is one, all of this year's earnings carry into next year.
+
+6
+00:00:21.009 --> 00:00:22.682
+If it's zero, they're gone.
+
+7
+00:00:22.682 --> 00:00:24.913
+Half a point means half of it stays.
+
+8
+00:00:26.283 --> 00:00:28.055
+How is persistence measured?
+
+9
+00:00:28.055 --> 00:00:31.534
+By a regression of next year's earnings on this year's.
+
+10
+00:00:31.534 --> 00:00:35.204
+Beta close to one means persistent, high-quality earnings.
+
+11
+00:00:35.204 --> 00:00:37.165
+Close to zero means transitory.
+
+12
+00:00:37.785 --> 00:00:40.551
+Now split this year's earnings into two parts:
+
+13
+00:00:40.551 --> 00:00:43.678
+the part that arrived as cash, and the accrual part.
+
+14
+00:00:43.678 --> 00:00:45.061
+Each gets its own beta.
+
+15
+00:00:45.681 --> 00:00:48.830
+The finding, from Richard Sloan's research in 1996,
+
+16
+00:00:48.830 --> 00:00:51.423
+is that beta two is smaller than beta one.
+
+17
+00:00:51.423 --> 00:00:55.559
+The accrual part of earnings is less persistent than the cash part.
+
+18
+00:00:55.559 --> 00:00:58.646
+So the more of this year's profit that's accruals,
+
+19
+00:00:58.646 --> 00:01:01.424
+the less of it will still be there next year.
+
+20
+00:01:02.044 --> 00:01:02.789
+Cash sticks.
+
+21
+00:01:02.789 --> 00:01:03.658
+Accruals slip.
+
+22
+00:01:05.028 --> 00:01:07.541
+Here's what that means in numbers.
+
+23
+00:01:07.541 --> 00:01:12.566
+Say alpha is 2, the cash beta is 0.80, and the accrual beta is 0.40.
+
+24
+00:01:12.566 --> 00:01:15.375
+Two companies both earn 100 this year.
+
+25
+00:01:15.995 --> 00:01:19.217
+Arden's 100 is 90 of cash and 10 of accruals.
+
+26
+00:01:19.837 --> 00:01:23.448
+Brook's 100 is only 40 of cash, and 60 of accruals.
+
+27
+00:01:24.068 --> 00:01:30.130
+Arden's forecast: 2, plus 0.80 times 90, plus 0.40 times 10.
+
+28
+00:01:30.130 --> 00:01:31.141
+That's 78.
+
+29
+00:01:31.761 --> 00:01:37.029
+Brook's: 2, plus 0.80 times 40, plus 0.40 times 60.
+
+30
+00:01:37.029 --> 00:01:37.856
+Only 58.
+
+31
+00:01:38.476 --> 00:01:39.616
+Same profit today.
+
+32
+00:01:39.616 --> 00:01:44.304
+Twenty less tomorrow, just because so much of Brook's profit was accruals.
+
+33
+00:01:44.304 --> 00:01:46.901
+That's why accruals matter for valuation.
+
+34
+00:01:48.271 --> 00:01:49.218
+One more point.
+
+35
+00:01:49.218 --> 00:01:52.186
+High earnings quality isn't only about lasting.
+
+36
+00:01:52.186 --> 00:01:56.037
+The curriculum gives it two parts: sustainable, and adequate.
+
+37
+00:01:56.037 --> 00:02:00.078
+Adequate means the earnings cover the company's cost of capital.
+
+38
+00:02:00.698 --> 00:02:05.015
+Say Garth Utilities earns a steady return on equity of six percent,
+
+39
+00:02:05.015 --> 00:02:08.107
+year after year, but its cost of equity is nine.
+
+40
+00:02:08.107 --> 00:02:12.038
+Those earnings are very persistent, but they're not adequate.
+
+41
+00:02:12.038 --> 00:02:14.035
+It's steadily destroying value.
+
+42
+00:02:14.035 --> 00:02:17.192
+So sustainable is necessary, but it's not enough.
+
+43
+00:02:18.562 --> 00:02:19.316
+Your turn.
+
+44
+00:02:19.316 --> 00:02:23.535
+Alpha is 1, the cash beta 0.9, and the accrual beta 0.3.
+
+45
+00:02:23.535 --> 00:02:27.981
+This year's earnings are 80: 50 of cash and 30 of accruals.
+
+46
+00:02:27.981 --> 00:02:30.241
+Forecast next year's earnings.
+
+47
+00:02:30.241 --> 00:02:32.728
+And what if all 80 had been cash?
+
+48
+00:02:48.868 --> 00:02:53.687
+1, plus 0.9 times 50, plus 0.3 times 30.
+
+49
+00:02:53.687 --> 00:02:57.060
+That's 1 plus 45 plus 9: 55.
+
+50
+00:02:57.680 --> 00:03:02.646
+If it had all been cash: 1 plus 0.9 times 80, which is 73.
+
+51
+00:03:03.266 --> 00:03:07.498
+So the 30 of accruals cost 18 of next year's earnings:
+
+52
+00:03:07.498 --> 00:03:11.417
+30 times the gap between the betas, 0.9 minus 0.3.
+
+53
+00:03:12.787 --> 00:03:13.359
+To recap.
+
+54
+00:03:13.359 --> 00:03:16.599
+Sustainable earnings are what you can expect again,
+
+55
+00:03:16.599 --> 00:03:18.886
+and persistence is measured by beta.
+
+56
+00:03:19.506 --> 00:03:21.831
+Split earnings into cash and accruals.
+
+57
+00:03:21.831 --> 00:03:25.136
+The accrual beta is lower: cash sticks, accruals slip.
+
+58
+00:03:25.756 --> 00:03:28.732
+So more accruals today means lower earnings tomorrow.
+
+59
+00:03:29.352 --> 00:03:31.969
+And quality means sustainable and adequate.
+
+60
+00:03:31.969 --> 00:03:35.073
+Next: mean reversion, and why accruals speed it up.

@@ -1,0 +1,365 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.788
+LOS four asks you to evaluate report quality in a case.
+
+2
+00:00:03.788 --> 00:00:06.322
+So let's put the steps to work on one.
+
+3
+00:00:06.322 --> 00:00:07.322
+Thornbury Tech.
+
+4
+00:00:07.942 --> 00:00:11.758
+Receivables are up 35 percent while sales are up only 12.
+
+5
+00:00:11.758 --> 00:00:13.231
+That's a warning sign.
+
+6
+00:00:13.231 --> 00:00:17.247
+Is revenue being booked early, or is the allowance too thin?
+
+7
+00:00:17.867 --> 00:00:21.713
+The bad-debt allowance fell from four percent of receivables to two.
+
+8
+00:00:21.713 --> 00:00:25.842
+That's a judgement area, and it moved in the direction that helps profit.
+
+9
+00:00:26.462 --> 00:00:30.170
+Net income has been above operating cash flow for three years.
+
+10
+00:00:30.170 --> 00:00:31.666
+Profit built on accruals.
+
+11
+00:00:32.286 --> 00:00:36.500
+And the CEO's bonus doubles if earnings per share grow 15 percent.
+
+12
+00:00:36.500 --> 00:00:39.692
+That's pressure, one corner of the fraud triangle.
+
+13
+00:00:40.312 --> 00:00:42.540
+Each fact alone is just a question.
+
+14
+00:00:42.540 --> 00:00:44.386
+Together, they point one way.
+
+15
+00:00:44.386 --> 00:00:46.359
+So step seven: run the numbers.
+
+16
+00:00:47.729 --> 00:00:51.893
+The M-score, from Messod Beneish, rolls eight clues into one number.
+
+17
+00:00:51.893 --> 00:00:54.525
+Each one compares this year with last year.
+
+18
+00:00:55.145 --> 00:00:57.784
+DSRI compares receivables with sales.
+
+19
+00:00:57.784 --> 00:01:00.851
+A high value suggests revenue booked early.
+
+20
+00:01:01.471 --> 00:01:04.707
+GMI is last year's gross margin over this year's.
+
+21
+00:01:04.707 --> 00:01:08.339
+Above one means margins are falling, which is pressure.
+
+22
+00:01:08.959 --> 00:01:14.932
+AQI is asset quality: the share of soft assets that are neither current nor PP&E.
+
+23
+00:01:14.932 --> 00:01:17.733
+Rising means costs may be capitalised.
+
+24
+00:01:18.353 --> 00:01:19.821
+SGI is sales growth.
+
+25
+00:01:19.821 --> 00:01:23.198
+Fast growers are under pressure to keep it up.
+
+26
+00:01:23.198 --> 00:01:26.795
+And DEPI above one means depreciation has slowed.
+
+27
+00:01:27.415 --> 00:01:30.431
+SGAI and LVGI, selling costs and leverage,
+
+28
+00:01:30.431 --> 00:01:35.386
+have negative coefficients in the model, so they pull the score down.
+
+29
+00:01:36.006 --> 00:01:39.325
+And TATA is total accruals over total assets:
+
+30
+00:01:39.325 --> 00:01:42.349
+income minus operating cash flow, scaled.
+
+31
+00:01:42.349 --> 00:01:43.824
+Profit without cash.
+
+32
+00:01:44.444 --> 00:01:49.397
+Every index is this year over last year, so 1.00 means nothing changed.
+
+33
+00:01:49.397 --> 00:01:51.210
+TATA is the one exception.
+
+34
+00:01:51.210 --> 00:01:53.094
+It's a ratio, not an index.
+
+35
+00:01:54.464 --> 00:01:55.519
+Here's the model.
+
+36
+00:01:55.519 --> 00:01:57.754
+The exam gives you the coefficients,
+
+37
+00:01:57.754 --> 00:02:01.354
+so your job is to plug the indices in and read the answer.
+
+38
+00:02:01.974 --> 00:02:03.401
+One thing on names.
+
+39
+00:02:03.401 --> 00:02:08.658
+The curriculum writes DSRI as DSR, TATA as Accruals, and LVGI as LEVI.
+
+40
+00:02:08.658 --> 00:02:13.239
+They're the same variables, so don't let the names throw you.
+
+41
+00:02:13.859 --> 00:02:16.833
+The line to remember is minus 1.78.
+
+42
+00:02:16.833 --> 00:02:23.121
+An M-score above minus 1.78, so less negative, flags a likely manipulator.
+
+43
+00:02:23.741 --> 00:02:25.513
+And notice the green dot.
+
+44
+00:02:25.513 --> 00:02:27.782
+A company where nothing changed,
+
+45
+00:02:27.782 --> 00:02:31.682
+every index at 1.00 and no accruals, scores minus 2.48.
+
+46
+00:02:31.682 --> 00:02:33.100
+That's the baseline.
+
+47
+00:02:33.720 --> 00:02:36.226
+The score is also a probability.
+
+48
+00:02:36.226 --> 00:02:40.298
+Read it like a z-score on the standard normal table.
+
+49
+00:02:40.298 --> 00:02:44.213
+Minus 1.78 is a probability of about 3.75 percent.
+
+50
+00:02:44.213 --> 00:02:49.460
+The less negative the score, the higher the chance of manipulation.
+
+51
+00:02:50.830 --> 00:02:54.650
+Now Thornbury Tech's numbers.
+
+52
+00:02:54.650 --> 00:03:00.709
+DSRI is 1.35, GMI 1.10, AQI 1.20 and SGI 1.40.
+
+53
+00:03:01.329 --> 00:03:10.607
+DEPI is 1.05, SGAI 0.95, LVGI 1.02, and TATA is 0.06.
+
+54
+00:03:11.227 --> 00:03:16.291
+Multiply each by its coefficient.
+
+55
+00:03:16.291 --> 00:03:23.963
+DSRI gives 1.242, GMI 0.581, AQI 0.485, SGI 1.249.
+
+56
+00:03:24.583 --> 00:03:27.092
+DEPI gives 0.121.
+
+57
+00:03:27.092 --> 00:03:36.537
+SGAI takes off 0.163, LVGI takes off 0.334, and TATA adds 0.281.
+
+58
+00:03:37.157 --> 00:03:40.239
+Add them to the minus 4.84.
+
+59
+00:03:40.239 --> 00:03:47.886
+The positives total 3.958, the negatives 0.497, so M is minus 1.38.
+
+60
+00:03:48.506 --> 00:03:52.162
+That's above minus 1.78, so Thornbury is flagged.
+
+61
+00:03:52.162 --> 00:03:57.161
+The probability is about 8.4 percent, more than double the cut-off.
+
+62
+00:03:57.781 --> 00:04:01.481
+And look at where it came from: receivables, growth and accruals.
+
+63
+00:04:01.481 --> 00:04:04.213
+The same three things the case facts pointed to.
+
+64
+00:04:05.583 --> 00:04:07.139
+And what the M-score can't do.
+
+65
+00:04:07.759 --> 00:04:09.869
+It's built on the accounting numbers.
+
+66
+00:04:09.869 --> 00:04:13.234
+If those are manipulated cleverly enough, the score is too.
+
+67
+00:04:13.854 --> 00:04:14.957
+It looks backwards.
+
+68
+00:04:14.957 --> 00:04:18.497
+It scores last year's reports, not what management does next.
+
+69
+00:04:19.117 --> 00:04:20.453
+Managers can learn it.
+
+70
+00:04:20.453 --> 00:04:23.126
+Once a model is well known, it can be gamed.
+
+71
+00:04:23.746 --> 00:04:25.648
+And it flags, it doesn't prove.
+
+72
+00:04:25.648 --> 00:04:28.715
+A fast-growing, honest company can score high too,
+
+73
+00:04:28.715 --> 00:04:31.721
+because growth and receivables push the score up.
+
+74
+00:04:33.091 --> 00:04:33.925
+Your turn.
+
+75
+00:04:33.925 --> 00:04:40.017
+Every index is 1.00, except DSRI, which is 1.60, and TATA, which is 0.10.
+
+76
+00:04:40.017 --> 00:04:43.188
+Start from the baseline of minus 2.48.
+
+77
+00:04:43.188 --> 00:04:46.276
+What's the M-score, and is it a flag?
+
+78
+00:05:02.416 --> 00:05:11.397
+From the baseline, add DSRI's change: 0.920 times 0.60, which is 0.552.
+
+79
+00:05:11.397 --> 00:05:17.343
+And add TATA: 4.679 times 0.10, which is 0.468.
+
+80
+00:05:17.963 --> 00:05:26.112
+So M is minus 2.48, plus 0.552, plus 0.468: minus 1.46.
+
+81
+00:05:26.732 --> 00:05:29.422
+That's above minus 1.78, so it's a flag.
+
+82
+00:05:29.422 --> 00:05:34.197
+And notice the shortcut: only the part of each index above 1.00 counts,
+
+83
+00:05:34.197 --> 00:05:37.156
+because 1.00 is already inside the baseline.
+
+84
+00:05:38.526 --> 00:05:39.085
+To recap.
+
+85
+00:05:39.085 --> 00:05:42.377
+In a case, turn each fact into a step and a question.
+
+86
+00:05:42.377 --> 00:05:45.420
+When several point the same way, run the numbers.
+
+87
+00:05:46.040 --> 00:05:51.214
+The M-score uses eight indices, each this year over last year, plus total accruals.
+
+88
+00:05:51.834 --> 00:05:55.408
+Above minus 1.78 is a likely manipulator.
+
+89
+00:05:55.408 --> 00:05:59.768
+A company where nothing changed scores minus 2.48.
+
+90
+00:06:00.388 --> 00:06:02.197
+And it flags, it doesn't prove.
+
+91
+00:06:02.197 --> 00:06:05.290
+Next: sustainable earnings, and what makes them last.

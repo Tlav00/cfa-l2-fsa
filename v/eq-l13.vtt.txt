@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.635
+The last LOS in the module asks where you find information about risk.
+
+2
+00:00:04.635 --> 00:00:06.054
+There are five places.
+
+3
+00:00:06.674 --> 00:00:09.185
+The notes to the financial statements.
+
+4
+00:00:09.185 --> 00:00:10.572
+The auditor's report.
+
+5
+00:00:10.572 --> 00:00:13.018
+Management's discussion and analysis.
+
+6
+00:00:13.018 --> 00:00:14.537
+Other required filings.
+
+7
+00:00:14.537 --> 00:00:16.123
+And the financial press.
+
+8
+00:00:17.493 --> 00:00:18.612
+Start with the notes.
+
+9
+00:00:18.612 --> 00:00:20.209
+That's where the detail lives.
+
+10
+00:00:20.829 --> 00:00:25.985
+Contingencies and commitments: lawsuits, guarantees and purchase obligations.
+
+11
+00:00:25.985 --> 00:00:28.731
+The off-balance-sheet risks from LOS ten.
+
+12
+00:00:29.351 --> 00:00:33.179
+Financial instrument risks: credit, liquidity and market risk,
+
+13
+00:00:33.179 --> 00:00:37.130
+often with tables showing what a rate or currency move would do.
+
+14
+00:00:37.750 --> 00:00:40.749
+Fair value measurement: how much sits in Level 3,
+
+15
+00:00:40.749 --> 00:00:42.891
+valued with management's own model.
+
+16
+00:00:43.511 --> 00:00:47.040
+And pensions, leases, tax and segments: the assumptions,
+
+17
+00:00:47.040 --> 00:00:49.687
+and the concentrations behind the numbers.
+
+18
+00:00:51.057 --> 00:00:52.811
+Next, the auditor's report.
+
+19
+00:00:52.811 --> 00:00:57.165
+Read the opinion: unqualified, qualified, adverse, or a disclaimer.
+
+20
+00:00:57.165 --> 00:01:00.480
+Look for a going concern warning, which is serious.
+
+21
+00:01:00.480 --> 00:01:03.924
+And read the key audit matters, called critical audit
+
+22
+00:01:03.924 --> 00:01:07.498
+matters in the US: the areas the auditor found hardest.
+
+23
+00:01:08.118 --> 00:01:10.118
+But the audit report has limits.
+
+24
+00:01:10.118 --> 00:01:11.305
+It looks backwards.
+
+25
+00:01:11.305 --> 00:01:16.490
+It gives reasonable assurance, not a guarantee, and frauds have had clean opinions.
+
+26
+00:01:16.490 --> 00:01:20.301
+And it arrives late, usually after the problems have started.
+
+27
+00:01:20.921 --> 00:01:23.916
+So a clean opinion is not a clean bill of health.
+
+28
+00:01:23.916 --> 00:01:27.644
+But a going concern warning, or a change of auditor, is news.
+
+29
+00:01:29.014 --> 00:01:32.259
+Then MD&A, management's discussion and analysis:
+
+30
+00:01:32.259 --> 00:01:35.775
+known trends, events and uncertainties, the critical
+
+31
+00:01:35.775 --> 00:01:40.035
+accounting estimates, and liquidity, in management's own words.
+
+32
+00:01:40.655 --> 00:01:42.235
+Other required filings.
+
+33
+00:01:42.235 --> 00:01:47.179
+In the US, a form 8-K reports material events, like a change of auditor.
+
+34
+00:01:47.179 --> 00:01:50.063
+And an NT 10-K is a notice that the annual
+
+35
+00:01:50.063 --> 00:01:53.291
+report will be late, which is rarely good news.
+
+36
+00:01:53.911 --> 00:01:56.595
+The proxy statement shows executive pay and
+
+37
+00:01:56.595 --> 00:01:59.778
+related-party transactions: pressure and conflicts.
+
+38
+00:02:00.398 --> 00:02:02.242
+And the financial press.
+
+39
+00:02:02.242 --> 00:02:05.545
+Journalists found Enron's problems in 2001,
+
+40
+00:02:05.545 --> 00:02:09.232
+and Wirecard's in 2019, before the auditors did.
+
+41
+00:02:10.602 --> 00:02:11.240
+Your turn.
+
+42
+00:02:11.240 --> 00:02:13.153
+Where would you find each one?
+
+43
+00:02:13.153 --> 00:02:17.235
+A: doubt about whether the company can keep operating next year.
+
+44
+00:02:17.235 --> 00:02:20.679
+B: a notice that the annual report will be filed late.
+
+45
+00:02:20.679 --> 00:02:24.123
+C: management's view of a trend that may hurt margins.
+
+46
+00:02:40.263 --> 00:02:43.775
+A is in the auditor's report, as a going concern paragraph.
+
+47
+00:02:44.395 --> 00:02:47.570
+B is another required filing: an NT 10-K.
+
+48
+00:02:48.190 --> 00:02:52.076
+And C is in MD&A, under known trends and uncertainties.
+
+49
+00:02:53.446 --> 00:02:54.055
+To recap.
+
+50
+00:02:54.055 --> 00:02:58.995
+Five sources: the notes, the auditor, MD&A, other filings, and the press.
+
+51
+00:02:59.615 --> 00:03:03.356
+The audit report gives the opinion, any going concern warning,
+
+52
+00:03:03.356 --> 00:03:06.432
+and the key audit matters, but it's of limited use.
+
+53
+00:03:07.052 --> 00:03:11.581
+An 8-K reports material events, and an NT 10-K a late filing.
+
+54
+00:03:11.581 --> 00:03:14.551
+The proxy shows pay and related parties.
+
+55
+00:03:15.171 --> 00:03:17.560
+And the press can find problems first.
+
+56
+00:03:17.560 --> 00:03:19.069
+That's the whole module.
+
+57
+00:03:19.069 --> 00:03:21.646
+Next: the exam-case videos and the QBank.

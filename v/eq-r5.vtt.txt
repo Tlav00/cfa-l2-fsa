@@ -1,0 +1,289 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.573
+Refresher five: IFRS versus US GAAP, at a glance.
+
+2
+00:00:03.573 --> 00:00:08.012
+Level II loves a vignette with one company under each standard.
+
+3
+00:00:08.632 --> 00:00:10.426
+IFRS is the flexible one.
+
+4
+00:00:10.426 --> 00:00:12.793
+It lets companies revalue assets,
+
+5
+00:00:12.793 --> 00:00:16.667
+reverse write-downs, and capitalise development costs.
+
+6
+00:00:17.287 --> 00:00:19.133
+US GAAP is the strict one.
+
+7
+00:00:19.133 --> 00:00:21.121
+Cost only, and no reversals.
+
+8
+00:00:21.121 --> 00:00:24.102
+Except in one place: it still allows LIFO.
+
+9
+00:00:24.722 --> 00:00:28.785
+So before you compare two companies' ratios, put them on the same basis.
+
+10
+00:00:29.405 --> 00:00:35.104
+If you remember one line: IFRS revalues, reverses and capitalises development.
+
+11
+00:00:35.104 --> 00:00:39.853
+US GAAP is stricter everywhere, except that it still allows LIFO.
+
+12
+00:00:41.223 --> 00:00:42.605
+Start with the balance sheet.
+
+13
+00:00:43.225 --> 00:00:46.773
+LIFO: banned under IFRS, allowed under US GAAP.
+
+14
+00:00:47.393 --> 00:00:52.869
+An inventory write-down can be reversed under IFRS, up to the original cost.
+
+15
+00:00:52.869 --> 00:00:54.310
+Never under US GAAP.
+
+16
+00:00:54.930 --> 00:01:00.313
+Development costs are capitalised under IFRS once strict criteria are met.
+
+17
+00:01:00.313 --> 00:01:03.805
+US GAAP expenses them, apart from some software.
+
+18
+00:01:04.425 --> 00:01:08.449
+IFRS allows PP&E to be revalued to fair value.
+
+19
+00:01:08.449 --> 00:01:09.849
+US GAAP doesn't.
+
+20
+00:01:10.469 --> 00:01:15.711
+The impairment test is one step under IFRS, against the recoverable amount.
+
+21
+00:01:15.711 --> 00:01:20.742
+Two steps under US GAAP: undiscounted cash flows first, then fair value.
+
+22
+00:01:21.362 --> 00:01:25.795
+And an impairment can be reversed under IFRS, except for goodwill.
+
+23
+00:01:25.795 --> 00:01:27.005
+Not under US GAAP.
+
+24
+00:01:28.375 --> 00:01:31.402
+Now the income statement and the cash flow statement.
+
+25
+00:01:32.022 --> 00:01:36.341
+Lessees: IFRS has one model, depreciation plus interest.
+
+26
+00:01:36.341 --> 00:01:40.043
+US GAAP has finance leases and operating leases.
+
+27
+00:01:40.663 --> 00:01:44.303
+Interest paid: operating or financing under IFRS.
+
+28
+00:01:44.303 --> 00:01:46.606
+Always operating under US GAAP.
+
+29
+00:01:47.226 --> 00:01:52.179
+Interest and dividends received: operating or investing under IFRS.
+
+30
+00:01:52.179 --> 00:01:54.471
+Always operating under US GAAP.
+
+31
+00:01:55.091 --> 00:01:58.989
+Dividends paid: operating or financing under IFRS.
+
+32
+00:01:58.989 --> 00:02:01.405
+Always financing under US GAAP.
+
+33
+00:02:02.025 --> 00:02:06.895
+And deferred tax assets: IFRS recognises only the probable part.
+
+34
+00:02:06.895 --> 00:02:11.461
+US GAAP recognises them in full, less a valuation allowance.
+
+35
+00:02:12.081 --> 00:02:15.590
+So IFRS gives a choice for each of those cash flows.
+
+36
+00:02:15.590 --> 00:02:17.210
+US GAAP fixes one place.
+
+37
+00:02:17.210 --> 00:02:19.977
+Always check where each company put them.
+
+38
+00:02:21.347 --> 00:02:25.340
+To compare two companies fairly, move one onto the other's basis.
+
+39
+00:02:25.340 --> 00:02:27.490
+Three moves cover most of Level II.
+
+40
+00:02:28.110 --> 00:02:31.368
+Restate LIFO to FIFO, using the LIFO reserve.
+
+41
+00:02:31.988 --> 00:02:36.559
+Put interest and dividends in the same section of both cash flow statements.
+
+42
+00:02:37.179 --> 00:02:39.197
+And strip out revaluation gains,
+
+43
+00:02:39.197 --> 00:02:42.855
+so equity and return on assets are on the same cost basis.
+
+44
+00:02:43.475 --> 00:02:44.434
+For example.
+
+45
+00:02:44.434 --> 00:02:48.030
+Ashby reports under IFRS, with operating cash
+
+46
+00:02:48.030 --> 00:02:51.945
+flow of 500 and interest paid of 40 in financing.
+
+47
+00:02:51.945 --> 00:02:56.979
+Belmont reports under US GAAP, with operating cash flow of 470,
+
+48
+00:02:56.979 --> 00:02:59.856
+and its interest of 30 in operating.
+
+49
+00:03:00.476 --> 00:03:06.775
+Put Ashby on Belmont's basis by moving its interest paid into operating.
+
+50
+00:03:06.775 --> 00:03:08.525
+500 minus 40 is 460.
+
+51
+00:03:09.145 --> 00:03:13.200
+So Belmont actually generates more operating cash,
+
+52
+00:03:13.200 --> 00:03:18.634
+470 against 460, even though Ashby's reported figure looked higher.
+
+53
+00:03:20.004 --> 00:03:20.790
+Your turn.
+
+54
+00:03:20.790 --> 00:03:25.507
+Dunmore reports under IFRS, with operating cash flow of 610.
+
+55
+00:03:25.507 --> 00:03:32.111
+It puts interest paid of 35 in financing, and dividends received of 20 in investing.
+
+56
+00:03:32.111 --> 00:03:36.042
+What's its operating cash flow on a US GAAP basis?
+
+57
+00:03:52.182 --> 00:03:54.211
+US GAAP puts both in operating.
+
+58
+00:03:54.211 --> 00:03:59.578
+Interest paid comes out of operating cash flow, and dividends received go into it.
+
+59
+00:04:00.198 --> 00:04:05.464
+So it's 610, minus 35, plus 20: 595.
+
+60
+00:04:06.084 --> 00:04:07.121
+Watch the signs.
+
+61
+00:04:07.121 --> 00:04:09.780
+Interest paid lowers operating cash flow.
+
+62
+00:04:09.780 --> 00:04:11.595
+Dividends received raise it.
+
+63
+00:04:12.965 --> 00:04:13.675
+To recap.
+
+64
+00:04:13.675 --> 00:04:17.779
+IFRS revalues, reverses and capitalises development.
+
+65
+00:04:17.779 --> 00:04:21.409
+US GAAP is stricter, but it still allows LIFO.
+
+66
+00:04:22.029 --> 00:04:26.299
+Impairment is one step under IFRS and two under US GAAP,
+
+67
+00:04:26.299 --> 00:04:28.509
+and only IFRS can reverse it.
+
+68
+00:04:29.129 --> 00:04:33.039
+IFRS lets interest and dividends sit in two places.
+
+69
+00:04:33.039 --> 00:04:34.496
+US GAAP fixes them.
+
+70
+00:04:35.116 --> 00:04:37.144
+And always compare on one basis.
+
+71
+00:04:37.144 --> 00:04:39.300
+That's the Level I refresher done.
+
+72
+00:04:39.300 --> 00:04:43.041
+Next: the quality spectrum, where the module itself begins.

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluating Quality of Financial Reports calculation drill</title>
+<meta name="claude:search" content="CFA Level II FSA Evaluating Quality of Financial Reports calculation drill: the Beneish M-score in full and from the −2.48 baseline, balance-sheet and cash-flow accruals ratios, persistence forecasts, the Altman Z-score, DSO, the effect of a cut reserve, underlying CFO, debt adjusted for take-or-pay commitments and debt to tangible equity, with new numbers every time, answer checking, working and BA II Plus keys.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap"><style id="site-white">:root,:root[data-theme]{color-scheme:light!important;--head:#ffffff;--panel:#f5f6f8;--teal:#1f4e8c}.top{background:#fff!important;border-bottom:1px solid #dcdfe3}.top,.top *{color:#1b1b1b!important}*{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif!important}</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Financial Statement Analysis: Evaluating Quality of Financial Reports</p><h1>Evaluating Quality calculation drill</h1>
+<p class="lede">Eleven kinds of calculation from this module, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="mscore">Beneish M-score</button><button type="button" class="chip" data-t="mbase">M-score from the −2.48 baseline</button><button type="button" class="chip" data-t="bsacc">Balance-sheet accruals ratio</button><button type="button" class="chip" data-t="cfacc">Cash-flow accruals ratio</button><button type="button" class="chip" data-t="persist">Forecast from cash and accruals</button><button type="button" class="chip" data-t="z">Altman Z-score</button><button type="button" class="chip" data-t="dso">Days of sales outstanding</button><button type="button" class="chip" data-t="reserve">Effect of a cut reserve</button><button type="button" class="chip" data-t="cfo">Underlying CFO</button><button type="button" class="chip" data-t="adjde">Debt adjusted for a commitment</button><button type="button" class="chip" data-t="dte">Debt to tangible equity</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 12.5 or 12.5% both work. Ratios in %, where asked, are typed as percentages.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'eq-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '−');
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+const MC = { DSRI: 0.920, GMI: 0.528, AQI: 0.404, SGI: 0.892, DEPI: 0.115, SGAI: -0.172, TATA: 4.679, LVGI: -0.327 };
+const cf = c => (c < 0 ? '−' : '') + Math.abs(c).toFixed(3);
+const DN = { DSRI: 'DSR', TATA: 'Accruals', LVGI: 'LEVI' }, nm = k => DN[k] || k;
+const G = {
+  mscore() {
+    const X = { DSRI: R(0.9, 1.6, 0.01), GMI: R(0.9, 1.3, 0.01), AQI: R(0.9, 1.5, 0.01), SGI: R(0.9, 1.6, 0.01), DEPI: R(0.9, 1.2, 0.01), SGAI: R(0.8, 1.2, 0.01), TATA: R(-0.05, 0.10, 0.01), LVGI: R(0.9, 1.3, 0.01) };
+    const terms = Object.keys(MC).map(k => MC[k] * X[k]), sum = terms.reduce((a, b) => a + b, 0), M = -4.84 + sum, flag = M > -1.78;
+    const rows = Object.keys(MC).map(k => `${nm(k)} ${f(X[k], 2)}`).join(', ');
+    return { los: 4, q: `A company's Beneish variables are: <b>${rows}</b>. Using the coefficients DSR 0.920, GMI 0.528, AQI 0.404, SGI 0.892, DEPI 0.115, SGAI −0.172, Accruals 4.679, LEVI −0.327 and an intercept of −4.84, what is its M-score, and is it a likely manipulator (cut-off −1.78)?`,
+      a: [{ lab: 'M-score', v: M, tol: 0.011 }, { lab: 'Likely manipulator?', choice: ['Yes', 'No'], v: flag ? 'Yes' : 'No' }],
+      steps: [`Weighted variables: ${Object.keys(MC).map((k, i) => f(terms[i], 4)).join(' + ').replace(/\+ −/g, '− ')} = ${f(sum, 4)}`, `M = −4.84 + ${f(sum, 4)} = <b>${f(M, 2)}</b>`,
+        `${f(M, 2)} is ${flag ? 'above' : 'below'} −1.78, so ${flag ? '<b>yes</b>, a likely manipulator' : '<b>no</b>, not a likely manipulator'}.`],
+      keys: `4.84 [+/−] ` + Object.keys(MC).map(k => `${MC[k] < 0 ? '[−]' : '[+]'} ${Math.abs(MC[k])} [×] ${X[k] < 0 ? Math.abs(X[k]) + ' [+/−]' : X[k]}`).join(' ') + ' [=] (AOS mode does the multiplications first)',
+      trap: 'Two coefficients are negative (SGAI and LEVI). And a less negative score is the worse one: −1.50 is above −1.78.' };
+  },
+  mbase() {
+    const ks = ['DSRI', 'GMI', 'AQI', 'SGI'], a = pick(ks), b = pick(ks.filter(k => k !== a));
+    const xa = R(1.05, 1.6, 0.01), xb = R(1.05, 1.5, 0.01), t = R(0, 0.08, 0.01);
+    const ca = MC[a] * (xa - 1), cb = MC[b] * (xb - 1), ct = MC.TATA * t, M = -2.48 + ca + cb + ct, flag = M > -1.78;
+    return { los: 4, q: `A company's <b>${nm(a)}</b> is <b>${f(xa, 2)}</b> and its <b>${nm(b)}</b> is <b>${f(xb, 2)}</b>. Every other index is 1.00, and Accruals is <b>${f(t, 2)}</b>. With all indices at 1.00 and Accruals at zero, the M-score is −2.48. Using the coefficients ${nm(a)} ${MC[a].toFixed(3)}, ${nm(b)} ${MC[b].toFixed(3)} and Accruals 4.679, what is its M-score?`,
+      a: [{ lab: 'M-score', v: M, tol: 0.011 }, { lab: 'Likely manipulator?', choice: ['Yes', 'No'], v: flag ? 'Yes' : 'No' }],
+      steps: [`Only the change from 1.00 counts: ${nm(a)}: ${MC[a].toFixed(3)} × ${f(xa - 1, 2)} = ${f(ca, 4)}. ${nm(b)}: ${MC[b].toFixed(3)} × ${f(xb - 1, 2)} = ${f(cb, 4)}.`,
+        `Accruals: 4.679 × ${f(t, 2)} = ${f(ct, 4)}.`, `M = −2.48 + ${f(ca, 4)} + ${f(cb, 4)} + ${f(ct, 4)} = <b>${f(M, 2)}</b>: ${flag ? 'above −1.78, a likely manipulator' : 'below −1.78, not a likely manipulator'}.`],
+      keys: `2.48 [+/−] [+] ${MC[a]} [×] ${f(xa - 1, 2)} [+] ${MC[b]} [×] ${f(xb - 1, 2)} [+] 4.679 [×] ${f(t, 2)} [=]`,
+      trap: 'Multiply by the full index and you count the 1.00 twice: it is already inside −2.48.' };
+  },
+  bsacc() {
+    const TA0 = R(2000, 6000, 50), TA1 = +(TA0 * R(1.03, 1.2, 0.01)).toFixed(0), C0 = R(100, 500, 10), C1 = R(100, 500, 10);
+    const TL0 = +(TA0 * R(0.5, 0.65, 0.01)).toFixed(0), TL1 = +(TA1 * R(0.5, 0.65, 0.01)).toFixed(0), D0 = +(TL0 * R(0.5, 0.7, 0.01)).toFixed(0), D1 = +(TL1 * R(0.5, 0.7, 0.01)).toFixed(0);
+    const N0 = (TA0 - C0) - (TL0 - D0), N1 = (TA1 - C1) - (TL1 - D1), av = (N0 + N1) / 2, r = (N1 - N0) / av * 100;
+    return { los: 7, q: `Last year: total assets <b>${f(TA0, 0)}</b>, cash <b>${f(C0, 0)}</b>, total liabilities <b>${f(TL0, 0)}</b>, total debt <b>${f(D0, 0)}</b>. This year: total assets <b>${f(TA1, 0)}</b>, cash <b>${f(C1, 0)}</b>, total liabilities <b>${f(TL1, 0)}</b>, total debt <b>${f(D1, 0)}</b>. What is this year's NOA, and the balance-sheet-based accruals ratio (in %)?`,
+      a: [{ lab: "This year's NOA", v: N1, tol: 0.5 }, { lab: 'Accruals ratio (%)', v: r, tol: 0.06 }],
+      steps: [`NOA = (total assets − cash) − (total liabilities − total debt).`, `Last year: (${f(TA0, 0)} − ${f(C0, 0)}) − (${f(TL0, 0)} − ${f(D0, 0)}) = ${f(N0, 0)}. This year: (${f(TA1, 0)} − ${f(C1, 0)}) − (${f(TL1, 0)} − ${f(D1, 0)}) = <b>${f(N1, 0)}</b>.`,
+        `Ratio = (${f(N1, 0)} − ${f(N0, 0)}) ÷ ${f(av, 1)} = <b>${f(r, 2)}%</b>.`],
+      keys: `${TA1} [−] ${C1} [−] [(] ${TL1} [−] ${D1} [)] [=] → ${f(N1, 0)}; then [−] ${N0} [=] [÷] ${av} [=] [×] 100 [=]`,
+      trap: 'Divide by the average NOA, not the ending one, and take cash out of assets and debt out of liabilities.' };
+  },
+  cfacc() {
+    const NI = R(200, 800, 5), CFO = +(NI * R(0.4, 1.3, 0.01)).toFixed(0), CFI = -R(100, 600, 5), N0 = R(2000, 6000, 50), N1 = +(N0 * R(1.02, 1.2, 0.01)).toFixed(0), av = (N0 + N1) / 2;
+    const acc = NI - CFO - CFI, r = acc / av * 100;
+    return { los: 7, q: `Net income is <b>${f(NI, 0)}</b>, cash flow from operations is <b>${f(CFO, 0)}</b> and cash flow from investing is <b>${f(CFI, 0)}</b>. NOA was <b>${f(N0, 0)}</b> last year and <b>${f(N1, 0)}</b> this year. What is the cash-flow-based accruals ratio (in %)?`,
+      a: [{ lab: 'Accruals ratio (%)', v: r, tol: 0.06 }],
+      steps: [`Accruals = NI − CFO − CFI = ${f(NI, 0)} − ${f(CFO, 0)} − (${f(CFI, 0)}) = ${f(acc, 0)}.`, `Average NOA = (${f(N0, 0)} + ${f(N1, 0)}) ÷ 2 = ${f(av, 1)}.`, `Ratio = ${f(acc, 0)} ÷ ${f(av, 1)} = <b>${f(r, 2)}%</b>.`],
+      keys: `${NI} [−] ${CFO} [−] ${Math.abs(CFI)} [+/−] [=] [÷] ${av} [=] [×] 100 [=]`,
+      trap: 'Investing cash flow is usually negative, so subtracting it adds to the accruals.' };
+  },
+  persist() {
+    const a = R(5, 30, 1), b1 = R(0.7, 0.95, 0.01), b2 = R(0.2, 0.6, 0.01), NI = R(200, 900, 5), CFO = +(NI * R(0.5, 1.2, 0.01)).toFixed(0), acc = NI - CFO, fc = a + b1 * CFO + b2 * acc;
+    return { los: 6, q: `Earnings(t+1) = <b>${a}</b> + <b>${f(b1, 2)}</b> × Cash flow(t) + <b>${f(b2, 2)}</b> × Accruals(t), where the cash part is CFO and accruals are NI − CFO. This year NI is <b>${f(NI, 0)}</b> and CFO is <b>${f(CFO, 0)}</b>. What are next year's forecast earnings?`,
+      a: [{ lab: 'Forecast earnings', v: fc, tol: 0.06 }],
+      steps: [`Accruals = ${f(NI, 0)} − ${f(CFO, 0)} = ${f(acc, 0)}.`, `${a} + ${f(b1, 2)} × ${f(CFO, 0)} + ${f(b2, 2)} × ${f(acc, 0)} = ${a} + ${f(b1 * CFO, 2)} + ${f(b2 * acc, 2)} = <b>${f(fc, 2)}</b>.`],
+      keys: `${f(b1, 2)} [×] ${CFO} [+] ${f(b2, 2)} [×] ${acc < 0 ? Math.abs(acc) + ' [+/−]' : acc} [+] ${a} [=]`,
+      trap: 'The cash part gets the higher coefficient. Don\u2019t put one coefficient on all of net income.' };
+  },
+  z() {
+    const TA = R(1000, 5000, 50), TL = +(TA * R(0.4, 0.8, 0.01)).toFixed(0), WC = +(TA * R(-0.05, 0.25, 0.01)).toFixed(0), RE = +(TA * R(-0.1, 0.4, 0.01)).toFixed(0),
+          EB = +(TA * R(-0.02, 0.15, 0.01)).toFixed(0), MV = +(TL * R(0.2, 2.5, 0.05)).toFixed(0), S = +(TA * R(0.6, 2.0, 0.05)).toFixed(0);
+    const A = WC / TA, B = RE / TA, C = EB / TA, D = MV / TL, E = S / TA, Z = 1.2 * A + 1.4 * B + 3.3 * C + 0.6 * D + E;
+    const zone = Z < 1.81 ? 'Distress' : Z > 2.99 ? 'Safe' : 'Grey';
+    return { los: 8, q: `Working capital <b>${f(WC, 0)}</b>, retained earnings <b>${f(RE, 0)}</b>, EBIT <b>${f(EB, 0)}</b>, sales <b>${f(S, 0)}</b>, total assets <b>${f(TA, 0)}</b>, total liabilities <b>${f(TL, 0)}</b>, market value of equity <b>${f(MV, 0)}</b>. Using Z = 1.2A + 1.4B + 3.3C + 0.6D + 1.0E, what is the Z-score, and which zone is it in?`,
+      a: [{ lab: 'Z-score', v: Z, tol: 0.011 }, { lab: 'Zone', choice: ['Distress', 'Grey', 'Safe'], v: zone }],
+      steps: [`A = ${f(A, 4)}, B = ${f(B, 4)}, C = ${f(C, 4)}, D = ${f(MV, 0)} ÷ ${f(TL, 0)} = ${f(D, 4)}, E = ${f(E, 4)}.`,
+        `Z = 1.2 × ${f(A, 4)} + 1.4 × ${f(B, 4)} + 3.3 × ${f(C, 4)} + 0.6 × ${f(D, 4)} + ${f(E, 4)} = <b>${f(Z, 2)}</b>.`, `Below 1.81 is distress, above 2.99 is safe: <b>${zone}</b>.`],
+      keys: `1.2 [×] ${WC} [÷] ${TA} [+] 1.4 [×] ${RE} [÷] ${TA} [+] 3.3 [×] ${EB} [÷] ${TA} [+] 0.6 [×] ${MV} [÷] ${TL} [+] ${S} [÷] ${TA} [=]`,
+      trap: 'D uses the market value of equity over the book value of total liabilities. And Z low is bad.' };
+  },
+  dso() {
+    const S0 = R(500, 3000, 10), S1 = +(S0 * R(1.0, 1.3, 0.01)).toFixed(0), R0 = +(S0 * R(0.1, 0.2, 0.005)).toFixed(0), R1 = +(S1 * R(0.12, 0.28, 0.005)).toFixed(0);
+    const d0 = R0 / S0 * 365, d1 = R1 / S1 * 365;
+    return { los: 8, q: `Revenue was <b>${f(S0, 0)}</b> last year and <b>${f(S1, 0)}</b> this year. Year-end receivables were <b>${f(R0, 0)}</b> and <b>${f(R1, 0)}</b>. Using year-end balances and 365 days, what are DSO for both years?`,
+      a: [{ lab: 'DSO last year', v: d0, tol: 0.11 }, { lab: 'DSO this year', v: d1, tol: 0.11 }],
+      steps: [`DSO = receivables ÷ revenue × 365.`, `Last year: ${f(R0, 0)} ÷ ${f(S0, 0)} × 365 = <b>${f(d0, 1)}</b>. This year: ${f(R1, 0)} ÷ ${f(S1, 0)} × 365 = <b>${f(d1, 1)}</b>.`,
+        d1 > d0 + 5 ? 'Receivables are growing faster than sales: check for revenue pulled forward or weaker collection.' : 'No big jump in collection time.'],
+      keys: `${R1} [÷] ${S1} [×] 365 [=]`,
+      trap: 'Each year\u2019s receivables go over that same year\u2019s revenue.' };
+  },
+  reserve() {
+    const B = R(200, 2000, 10), old = R(3, 8, 0.5), nw = +(old - R(0.5, 3, 0.5)).toFixed(1), eff = (old - nw) / 100 * B;
+    return { los: 8, q: `A company's allowance for doubtful accounts was <b>${f(old, 1)}%</b> of gross receivables last year and <b>${f(nw, 1)}%</b> this year. Gross receivables this year are <b>${f(B, 0)}</b>. By how much did the lower rate raise this year's pre-tax income?`,
+      a: [{ lab: 'Rise in pre-tax income', v: eff, tol: 0.06 }],
+      steps: [`At the old rate: ${f(old, 1)}% × ${f(B, 0)} = ${f(old / 100 * B, 2)}. As booked: ${f(nw, 1)}% × ${f(B, 0)} = ${f(nw / 100 * B, 2)}.`, `Difference = <b>${f(eff, 2)}</b> less bad-debt expense, so pre-tax income is higher by that much.`],
+      keys: `${f(old - nw, 1)} [÷] 100 [×] ${B} [=]`,
+      trap: 'Apply the gap between the rates to this year\u2019s receivables.' };
+  },
+  cfo() {
+    const NI = R(150, 600, 5), fac = R(20, 90, 5), stretch = R(20, 90, 5), intr = R(10, 60, 5), dev = R(0, 60, 5), rep = +(NI * R(1.1, 1.8, 0.01)).toFixed(0);
+    const u = rep - fac - stretch - intr - dev;
+    return { los: 9, q: `Reported CFO is <b>${f(rep, 0)}</b> and net income <b>${f(NI, 0)}</b>. CFO includes <b>${f(fac, 0)}</b> from selling receivables at year-end and <b>${f(stretch, 0)}</b> from paying suppliers later than usual. Interest paid of <b>${f(intr, 0)}</b> is in financing (peers show it in operating), and <b>${f(dev, 0)}</b> of development costs are capitalised (peers expense them). What is underlying CFO, comparable with peers, and CFO ÷ NI on that basis?`,
+      a: [{ lab: 'Underlying CFO', v: u, tol: 0.5 }, { lab: 'Underlying CFO ÷ NI', v: u / NI, tol: 0.006 }],
+      steps: [`Take out the one-offs: ${f(rep, 0)} − ${f(fac, 0)} − ${f(stretch, 0)} = ${f(rep - fac - stretch, 0)}.`, `Align with peers: − ${f(intr, 0)} interest − ${f(dev, 0)} development = <b>${f(u, 0)}</b>.`, `${f(u, 0)} ÷ ${f(NI, 0)} = <b>${f(u / NI, 2)}</b>${u < NI ? ': operating cash does not cover earnings.' : '.'}`],
+      keys: `${rep} [−] ${fac} [−] ${stretch} [−] ${intr} [−] ${dev} [=] [÷] ${NI} [=]`,
+      trap: 'Strip out every one-off, then move the classification choices to where peers put them.' };
+  },
+  adjde() {
+    const D = R(500, 3000, 50), E = R(800, 4000, 50), pmt = R(30, 250, 5), n = pick([3, 4, 5, 6, 7, 8]), r = R(4, 9, 0.5), pv = pmt * (1 - Math.pow(1 + r / 100, -n)) / (r / 100);
+    return { los: 11, q: `Debt is <b>${f(D, 0)}</b> and equity <b>${f(E, 0)}</b>. An unrecognised take-or-pay contract requires <b>${f(pmt, 0)}</b> at the end of each of the next <b>${n}</b> years. Discounting at <b>${f(r, 1)}%</b>, what is the present value of the commitment, and the adjusted debt-to-equity ratio?`,
+      a: [{ lab: 'PV of the commitment', v: pv, tol: 0.06 }, { lab: 'Adjusted D/E', v: (D + pv) / E, tol: 0.006 }],
+      steps: [`PV = ${f(pmt, 0)} × [1 − ${f(1 + r / 100, 3)}<sup>−${n}</sup>] ÷ ${f(r / 100, 3)} = <b>${f(pv, 2)}</b>.`, `Adjusted D/E = (${f(D, 0)} + ${f(pv, 2)}) ÷ ${f(E, 0)} = <b>${f((D + pv) / E, 2)}</b>.`],
+      keys: `${n} [N] ${f(r, 1)} [I/Y] ${pmt} [PMT] 0 [FV] [CPT] [PV] → −${f(pv, 2)}; then [+/−] [+] ${D} [=] [÷] ${E} [=]`,
+      trap: 'Add the present value, not the total of the payments.' };
+  },
+  dte() {
+    const D = R(500, 3000, 50), E = R(1500, 5000, 50), gw = +(E * R(0.15, 0.5, 0.01)).toFixed(0), oi = +(E * R(0, 0.15, 0.01)).toFixed(0), t = E - gw - oi;
+    return { los: 11, q: `Debt is <b>${f(D, 0)}</b> and shareholders' equity <b>${f(E, 0)}</b>, which includes goodwill of <b>${f(gw, 0)}</b> and other intangible assets of <b>${f(oi, 0)}</b>. What is debt to tangible equity?`,
+      a: [{ lab: 'Debt ÷ tangible equity', v: D / t, tol: 0.006 }],
+      steps: [`Tangible equity = ${f(E, 0)} − ${f(gw, 0)} − ${f(oi, 0)} = ${f(t, 0)}.`, `${f(D, 0)} ÷ ${f(t, 0)} = <b>${f(D / t, 2)}</b>, against ${f(D / E, 2)} on reported equity.`],
+      keys: `${D} [÷] [(] ${E} [−] ${gw} [−] ${oi} [)] [=]`,
+      trap: 'Take all the intangibles out of equity, not just the goodwill.' };
+  },
+};
+const NAMES = {"mscore": "Beneish M-score", "mbase": "M-score from the −2.48 baseline", "bsacc": "Balance-sheet accruals ratio", "cfacc": "Cash-flow accruals ratio", "persist": "Forecast from cash and accruals", "z": "Altman Z-score", "dso": "Days of sales outstanding", "reserve": "Effect of a cut reserve", "cfo": "Underlying CFO", "adjde": "Debt adjusted for a commitment", "dte": "Debt to tangible equity"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['Evaluating Quality calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>
