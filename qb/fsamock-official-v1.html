@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FSA full mock (exam mode)</title>
+<meta name="claude:search" content="CFA Level II Financial Statement Analysis full mock in the official Level II item-set layout, exam mode: the timer keeps running if you leave the page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Financial Statement Analysis: all six modules, timed like the exam</li><li>8 item sets</li><li>32 questions</li><li>96 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 32</span><button type="button" id="timerbtn" title="Start a 96-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Morag Gunn, an analyst at Pentland Research, is reviewing Thurso Technologies, a listed maker of marine sensors. Thurso's revenue grew 35% this year, and its managers' bonuses depend on beating revenue targets.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Exhibit 1 shows Gunn's Beneish model inputs for the latest year, with the model's coefficients. The intercept is −4.84. Gunn treats an M-score above −1.78 as a warning sign.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1" id="hb-1-x0"><figcaption><b>Exhibit 1</b>Beneish model inputs</figcaption><div class="scroll"><table><thead><tr><th>Variable</th><th>Coefficient</th><th>Thurso</th></tr></thead><tbody><tr><td>DSR</td><td class="n">0.920</td><td class="n">1.45</td></tr><tr><td>GMI</td><td class="n">0.528</td><td class="n">1.10</td></tr><tr><td>AQI</td><td class="n">0.404</td><td class="n">1.20</td></tr><tr><td>SGI</td><td class="n">0.892</td><td class="n">1.35</td></tr><tr><td>DEPI</td><td class="n">0.115</td><td class="n">1.05</td></tr><tr><td>SGAI</td><td class="n">−0.172</td><td class="n">0.90</td></tr><tr><td>Accruals</td><td class="n">4.679</td><td class="n">0.06</td></tr><tr><td>LEVI</td><td class="n">−0.327</td><td class="n">1.10</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Gunn also works out the inputs to the Altman model, shown in Exhibit 2. She reads a Z-score below 1.81 as the distress zone and one above 2.99 as the safe zone.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 2" id="hb-1-x1"><figcaption><b>Exhibit 2</b>Altman model inputs</figcaption><div class="scroll"><table><thead><tr><th>Ratio</th><th>Coefficient</th><th>Thurso</th></tr></thead><tbody><tr><td>Working capital ÷ total assets</td><td class="n">1.2</td><td class="n">0.10</td></tr><tr><td>Retained earnings ÷ total assets</td><td class="n">1.4</td><td class="n">0.20</td></tr><tr><td>EBIT ÷ total assets</td><td class="n">3.3</td><td class="n">0.08</td></tr><tr><td>Market value of equity ÷ book value of liabilities</td><td class="n">0.6</td><td class="n">0.90</td></tr><tr><td>Sales ÷ total assets</td><td class="n">1.0</td><td class="n">1.10</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c3">Thurso's cash flow from operations rose by £15 million this year. Of the rise, £8 million came from selling receivables to a factoring company and £5 million from paying suppliers later than usual. Gunn's colleague Callum Mackay says: “The jump in operating cash flow shows that Thurso's earnings are of high quality.”</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>Thurso's M-score is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">−1.63</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">−1.35</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">−0.32</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>Of the inputs in Exhibit 1, the one that most directly points to aggressive revenue recognition is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">GMI</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">DEPI</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">DSR</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Thurso's Z-score is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">1.20, in the distress zone</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">1.76, in the distress zone</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">2.30, in the grey zone</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>Mackay's statement about Thurso's cash flow is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">incorrect, because most of the rise comes from timing choices that will not recur</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">correct, because cash flow is harder to manipulate than accruals</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">incorrect, because selling receivables lowers cash flow from operations</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Shona Matheson, an analyst at Caithness Capital, is comparing Wick Wholesale, a US food distributor that reports under US GAAP, with Golspie Grocers, a rival that reports under IFRS.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Exhibit 1 gives Wick's results for the last two years. Wick owns 30% of Keith Cold Stores and accounts for it with the equity method. Its share of Keith's profit sits below EBIT and inside profit before tax. Wick's investment in Keith averaged $200 million in Year 2.</p><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1" id="hb-2-x0"><figcaption><b>Exhibit 1</b>Wick Wholesale ($ millions)</figcaption><div class="scroll"><table><thead><tr><th></th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td>Revenue</td><td class="n">2,000</td><td class="n">2,400</td></tr><tr><td>EBIT</td><td class="n">150</td><td class="n">144</td></tr><tr><td>Interest expense</td><td class="n">(25)</td><td class="n">(42)</td></tr><tr><td>Share of profit of Keith</td><td class="n">15</td><td class="n">18</td></tr><tr><td>Profit before tax</td><td class="n">140</td><td class="n">120</td></tr><tr><td>Income tax</td><td class="n">(35)</td><td class="n">(30)</td></tr><tr><td>Net income</td><td class="n">105</td><td class="n">90</td></tr><tr><td>Average total assets</td><td class="n">1,250</td><td class="n">1,600</td></tr><tr><td>Average equity</td><td class="n">625</td><td class="n">500</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Matheson's colleague Alasdair Fraser makes two statements about Keith:</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c3">Statement 1: “Keith's profit raises Wick's interest burden ratio, because it is in profit before tax but not in EBIT.”</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c4">Statement 2: “Keith's profit raises Wick's tax burden ratio, because it arrives already taxed.”</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c5">Wick values its inventory on LIFO, while Golspie uses FIFO. Wick's LIFO reserve rose from $40 million to $52 million during Year 2.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>Using a five-way DuPont analysis, the main reason Wick's return on equity rose from Year 1 to Year 2 is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">higher financial leverage</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">a higher EBIT margin</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">higher asset turnover</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>Excluding Keith, Wick's Year 2 return on equity is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">15.3%</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">18.0%</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">14.4%</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Which of Fraser's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>Restated to FIFO to compare with Golspie, Wick's Year 2 EBIT is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">$132 million</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">$156 million</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">$196 million</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Eilidh MacLeod, an analyst at Hebridean Partners, is reviewing the investments of Stornoway Salmon, a fish farmer that reports under IFRS.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">At the start of the year, Stornoway bought a 5-year bond with a face value of £100 million and an annual coupon of 4%, paid at the end of each year. It paid £95.67 million, a yield of 5%. By the end of the year, the bond's market yield had fallen to 4.5%, and its fair value was £98.21 million. MacLeod wants to see the bond both at amortised cost and at fair value through other comprehensive income (FVOCI).</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">Stornoway also bought 25% of Lerwick Seafoods at the start of the year for £80 million, which gives it significant influence. Lerwick's net assets then had a book value of £240 million. Lerwick's processing plant was worth £48 million more than its book value and had 10 years of life left. Any other excess paid is goodwill.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">During the year, Lerwick earned £40 million and paid dividends of £16 million.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>At amortised cost, the interest income Stornoway reports on the bond for the year is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">£4.00 million</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">£4.78 million</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">£5.00 million</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>If the bond is classified at FVOCI, the amount Stornoway reports in other comprehensive income for the year is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">£0</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">£1.75 million</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">£2.54 million</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>At the end of the year, the carrying amount of Stornoway's investment in Lerwick is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">£84.8 million</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">£86.0 million</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">£88.8 million</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Compared with amortised cost, classifying the bond at FVOCI gives Stornoway, at the end of the year:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">higher net income and higher total assets</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">the same net income and the same total assets</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">the same net income and higher total assets</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Fiona Munro, an analyst at Sutherland Securities, covers Brora Brewing, a UK brewer that reports under IFRS. To compare Brora with a US rival, she also works out what its pension cost would be under US GAAP.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">Exhibit 1 gives the figures for Brora's defined benefit pension plan for the year. There were no past service costs, and under US GAAP there would be no amortisation this year.</p><figure class="ex" data-hl data-hll="Item set 4, Exhibit 1" id="hb-4-x0"><figcaption><b>Exhibit 1</b>Brora Brewing pension plan (£ millions)</figcaption><div class="scroll"><table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr><td>Benefit obligation, start of year</td><td class="n">1,200</td></tr><tr><td>Plan assets, start of year</td><td class="n">1,000</td></tr><tr><td>Current service cost</td><td class="n">60</td></tr><tr><td>Discount rate</td><td class="n">5.0%</td></tr><tr><td>Expected return on plan assets (US GAAP)</td><td class="n">7.0%</td></tr><tr><td>Actual return on plan assets</td><td class="n">90</td></tr><tr><td>Actuarial loss</td><td class="n">30</td></tr><tr><td>Benefits paid</td><td class="n">70</td></tr><tr><td>Employer contributions</td><td class="n">80</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">On 1 January, Brora granted 1.2 million share options to senior staff. They vest at the end of three years, and their fair value at the grant date was £3.50 each. Brora expects 85% of them to vest.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c3">Brora's tax rate is 25%. Munro notes that Brora paid more into the pension plan this year than its total periodic pension cost, and she wants her cash flow figures to reflect the economic substance.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Under IFRS, the pension cost Brora reports in profit or loss for the year is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">£50 million</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">£70 million</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">£120 million</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Under US GAAP, Brora's pension cost in net income for the year would be closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">£50 million</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">£60 million</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">£70 million</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>The expense Brora recognises this year for the share options is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">£1.40 million</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">£3.57 million</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">£1.19 million</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>To reflect the economic substance of Brora's pension contributions, Munro should most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">raise operating cash flow by £15 million and lower financing cash flow by £15 million</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">lower operating cash flow by £15 million and raise financing cash flow by £15 million</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">raise operating cash flow by £20 million and lower financing cash flow by £20 million</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Ewan Cormack, an analyst at Buchan Advisers, is studying a deal by Peterhead Precision, an engineering company that reports under US GAAP.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">On 1 January, Peterhead bought 80% of Fraserburgh Foundry for $240 million in cash. Exhibit 1 shows Fraserburgh's balance sheet that day, at book value and at fair value. Just before the deal, Peterhead's own property, plant and equipment was $500 million.</p><figure class="ex" data-hl data-hll="Item set 5, Exhibit 1" id="hb-5-x0"><figcaption><b>Exhibit 1</b>Fraserburgh Foundry, 1 January ($ millions)</figcaption><div class="scroll"><table><thead><tr><th></th><th>Book value</th><th>Fair value</th></tr></thead><tbody><tr><td>Cash</td><td class="n">20</td><td class="n">20</td></tr><tr><td>Receivables</td><td class="n">50</td><td class="n">50</td></tr><tr><td>Inventory</td><td class="n">60</td><td class="n">60</td></tr><tr><td>Property, plant and equipment</td><td class="n">150</td><td class="n">200</td></tr><tr><td>Liabilities</td><td class="n">(80)</td><td class="n">(80)</td></tr><tr><td>Net assets</td><td class="n">200</td><td class="n">250</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 5 vignette" id="hb-5-c2">The fair value uplift on Fraserburgh's property, plant and equipment has 10 years of life left. During the year, Fraserburgh's own accounts showed net income of $30 million, and it paid dividends of $20 million.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c3">Cormack also asks what would happen if Peterhead reported under IFRS and chose the full goodwill method. At the year end, the Fraserburgh unit's carrying amount, including goodwill, would be $305 million, and its recoverable amount is $285 million.</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>The goodwill Peterhead recognises on the acquisition is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">$40 million</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">$50 million</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">$80 million</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>Immediately after the acquisition, Peterhead's consolidated property, plant and equipment is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">$650 million</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">$660 million</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">$700 million</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>The noncontrolling interest's share of consolidated net income for the year is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">$4.0 million</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">$5.0 million</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">$6.0 million</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>Under IFRS with the full goodwill method, the goodwill impairment loss for the year would be closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">$16 million</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">$20 million</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">$50 million</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-6" data-set="6"><div class="w">
+<h2 class="setlbl">Item set 6 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-6"><div class="cin" id="cin-6">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 6 vignette" id="hb-6-c0">Kirsty Sinclair, an analyst at Mull Capital, covers Tobermory Tools, a UK company that reports under IFRS and presents its accounts in pounds. Its subsidiary, Mallaig Inc., makes and sells garden tools in the United States.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c1">Mallaig buys its materials from US suppliers, sets its own prices, borrows in dollars from US banks, and sends little cash to Tobermory. Exhibit 1 shows Mallaig's balance sheet at the year end.</p><figure class="ex" data-hl data-hll="Item set 6, Exhibit 1" id="hb-6-x0"><figcaption><b>Exhibit 1</b>Mallaig Inc., balance sheet at the year end ($ millions)</figcaption><div class="scroll"><table><thead><tr><th></th><th>Amount</th></tr></thead><tbody><tr><td>Cash</td><td class="n">50</td></tr><tr><td>Receivables</td><td class="n">100</td></tr><tr><td>Inventory</td><td class="n">150</td></tr><tr><td>Property, plant and equipment</td><td class="n">400</td></tr><tr><td>Total assets</td><td class="n">700</td></tr><tr><td>Payables</td><td class="n">80</td></tr><tr><td>Long-term debt</td><td class="n">220</td></tr><tr><td>Share capital</td><td class="n">300</td></tr><tr><td>Retained earnings</td><td class="n">100</td></tr><tr><td>Total liabilities and equity</td><td class="n">700</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 6 vignette" id="hb-6-c2">The dollar weakened during the year. In pounds per dollar, the rate was 0.80 at the start of the year, averaged 0.78, and was 0.75 at the end. Mallaig bought its year-end inventory when the rate was 0.77, and its property, plant and equipment and its shares were issued when the rate was 0.82. Inventory is carried at cost.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c3">Sinclair's colleague asks how the figures would differ if Mallaig were instead run as an extension of Tobermory, so that the temporal method applied.</p>
+</div></div></div><div class="qcol" id="qcol-6"><hr class="qrule">
+<div class="q" id="q-21" data-n="21" data-set="6">
+<p class="stem" data-hl data-hll="Question 21" id="hb-6-s21"><span class="qn">21.</span>Tobermory most likely translates Mallaig's accounts using:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s21"><label class="opt" id="o-21-0"><input type="radio" name="q21" id="r21a" value="0"><span class="L">A.</span><span class="ot">the current rate method, because the dollar weakened during the year</span></label><label class="opt" id="o-21-1"><input type="radio" name="q21" id="r21b" value="1"><span class="L">B.</span><span class="ot">the temporal method, because Mallaig’s functional currency is the pound</span></label><label class="opt" id="o-21-2"><input type="radio" name="q21" id="r21c" value="2"><span class="L">C.</span><span class="ot">the current rate method, because Mallaig’s functional currency is the dollar</span></label></div>
+<p class="mk" id="mk-21" hidden></p></div>
+<div class="q" id="q-22" data-n="22" data-set="6">
+<p class="stem" data-hl data-hll="Question 22" id="hb-6-s22"><span class="qn">22.</span>Under the current rate method, the translation adjustment for the year is most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s22"><label class="opt" id="o-22-0"><input type="radio" name="q22" id="r22a" value="0"><span class="L">A.</span><span class="ot">a loss in other comprehensive income, because Mallaig has net assets in dollars</span></label><label class="opt" id="o-22-1"><input type="radio" name="q22" id="r22b" value="1"><span class="L">B.</span><span class="ot">a gain in other comprehensive income, because Mallaig has net monetary liabilities</span></label><label class="opt" id="o-22-2"><input type="radio" name="q22" id="r22c" value="2"><span class="L">C.</span><span class="ot">a loss in net income, because Mallaig has net assets in dollars</span></label></div>
+<p class="mk" id="mk-22" hidden></p></div>
+<div class="q" id="q-23" data-n="23" data-set="6">
+<p class="stem" data-hl data-hll="Question 23" id="hb-6-s23"><span class="qn">23.</span>If the temporal method applied instead, the remeasurement result for the year would most likely be:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s23"><label class="opt" id="o-23-0"><input type="radio" name="q23" id="r23a" value="0"><span class="L">A.</span><span class="ot">a gain in net income</span></label><label class="opt" id="o-23-1"><input type="radio" name="q23" id="r23b" value="1"><span class="L">B.</span><span class="ot">a loss in net income</span></label><label class="opt" id="o-23-2"><input type="radio" name="q23" id="r23c" value="2"><span class="L">C.</span><span class="ot">a gain in other comprehensive income</span></label></div>
+<p class="mk" id="mk-23" hidden></p></div>
+<div class="q" id="q-24" data-n="24" data-set="6">
+<p class="stem" data-hl data-hll="Question 24" id="hb-6-s24"><span class="qn">24.</span>Mallaig's current ratio, translated into pounds, is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s24"><label class="opt" id="o-24-0"><input type="radio" name="q24" id="r24a" value="0"><span class="L">A.</span><span class="ot">3.75 under the current rate method and 3.80 under the temporal method</span></label><label class="opt" id="o-24-1"><input type="radio" name="q24" id="r24b" value="1"><span class="L">B.</span><span class="ot">3.75 under both methods</span></label><label class="opt" id="o-24-2"><input type="radio" name="q24" id="r24c" value="2"><span class="L">C.</span><span class="ot">3.80 under the current rate method and 3.75 under the temporal method</span></label></div>
+<p class="mk" id="mk-24" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-7" data-set="7"><div class="w">
+<h2 class="setlbl">Item set 7 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-7"><div class="cin" id="cin-7">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 7 vignette" id="hb-7-c0">Hamish Ross, an analyst at Speyside Research, covers Kingussie Kitchens, a UK maker of kitchen units that reports under IFRS and presents its accounts in pounds.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c1">Kingussie owns Marovia Kitchens, a subsidiary in Marovia, where prices have more than tripled over the last three years. Marovia's currency is the marov (MRV). Marovia Kitchens owns land bought for MRV 1,000 million when Marovia's general price index was 100 and the exchange rate was £0.060 per marov. At the year end, the index stands at 250 and the rate is £0.020 per marov.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c2">Through the year, Marovia Kitchens held net monetary assets, mostly cash, of MRV 400 million, while the price index rose from 200 to 250.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c3">Exhibit 1 shows Kingussie's pre-tax income by country and each country's tax rate. Kingussie also reported sales growth of 8% in pounds this year, and said acquisitions added 3 percentage points and currency movements took off 5 percentage points.</p><figure class="ex" data-hl data-hll="Item set 7, Exhibit 1" id="hb-7-x0"><figcaption><b>Exhibit 1</b>Kingussie Kitchens, pre-tax income by country</figcaption><div class="scroll"><table><thead><tr><th>Country</th><th>Pre-tax income (£ millions)</th><th>Tax rate</th></tr></thead><tbody><tr><td>United Kingdom</td><td class="n">60</td><td class="n">25.0%</td></tr><tr><td>Ireland</td><td class="n">30</td><td class="n">12.5%</td></tr><tr><td>Marovia</td><td class="n">10</td><td class="n">30.0%</td></tr></tbody></table></div></figure>
+</div></div></div><div class="qcol" id="qcol-7"><hr class="qrule">
+<div class="q" id="q-25" data-n="25" data-set="7">
+<p class="stem" data-hl data-hll="Question 25" id="hb-7-s25"><span class="qn">25.</span>In Kingussie's consolidated balance sheet, Marovia Kitchens' land is reported at closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s25"><label class="opt" id="o-25-0"><input type="radio" name="q25" id="r25a" value="0"><span class="L">A.</span><span class="ot">£20 million</span></label><label class="opt" id="o-25-1"><input type="radio" name="q25" id="r25b" value="1"><span class="L">B.</span><span class="ot">£50 million</span></label><label class="opt" id="o-25-2"><input type="radio" name="q25" id="r25c" value="2"><span class="L">C.</span><span class="ot">£60 million</span></label></div>
+<p class="mk" id="mk-25" hidden></p></div>
+<div class="q" id="q-26" data-n="26" data-set="7">
+<p class="stem" data-hl data-hll="Question 26" id="hb-7-s26"><span class="qn">26.</span>In Marovia Kitchens' restated income statement, the net monetary assets give rise to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s26"><label class="opt" id="o-26-0"><input type="radio" name="q26" id="r26a" value="0"><span class="L">A.</span><span class="ot">a purchasing-power loss of MRV 80 million</span></label><label class="opt" id="o-26-1"><input type="radio" name="q26" id="r26b" value="1"><span class="L">B.</span><span class="ot">a purchasing-power gain of MRV 100 million</span></label><label class="opt" id="o-26-2"><input type="radio" name="q26" id="r26c" value="2"><span class="L">C.</span><span class="ot">a purchasing-power loss of MRV 100 million</span></label></div>
+<p class="mk" id="mk-26" hidden></p></div>
+<div class="q" id="q-27" data-n="27" data-set="7">
+<p class="stem" data-hl data-hll="Question 27" id="hb-7-s27"><span class="qn">27.</span>Kingussie's effective tax rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s27"><label class="opt" id="o-27-0"><input type="radio" name="q27" id="r27a" value="0"><span class="L">A.</span><span class="ot">21.75%</span></label><label class="opt" id="o-27-1"><input type="radio" name="q27" id="r27b" value="1"><span class="L">B.</span><span class="ot">22.50%</span></label><label class="opt" id="o-27-2"><input type="radio" name="q27" id="r27c" value="2"><span class="L">C.</span><span class="ot">25.00%</span></label></div>
+<p class="mk" id="mk-27" hidden></p></div>
+<div class="q" id="q-28" data-n="28" data-set="7">
+<p class="stem" data-hl data-hll="Question 28" id="hb-7-s28"><span class="qn">28.</span>Kingussie's organic sales growth this year is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s28"><label class="opt" id="o-28-0"><input type="radio" name="q28" id="r28a" value="0"><span class="L">A.</span><span class="ot">0%</span></label><label class="opt" id="o-28-1"><input type="radio" name="q28" id="r28b" value="1"><span class="L">B.</span><span class="ot">6%</span></label><label class="opt" id="o-28-2"><input type="radio" name="q28" id="r28c" value="2"><span class="L">C.</span><span class="ot">10%</span></label></div>
+<p class="mk" id="mk-28" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-8" data-set="8"><div class="w">
+<h2 class="setlbl">Item set 8 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-8"><div class="cin" id="cin-8">
+<p class="topic">TOPIC: FINANCIAL STATEMENT ANALYSIS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 8 vignette" id="hb-8-c0">Catriona Bain, a credit analyst at Moray Fixed Income, is reviewing Lochinver Financial Group, which owns Lochinver Bank and Lochinver Insurance, a property and casualty insurer.</p><p data-hl data-hll="Item set 8 vignette" id="hb-8-c1">Exhibit 1 gives Lochinver Bank's capital and funding figures. Bain measures the bank against the Basel III minimums plus the 2.5% capital conservation buffer: 7.0% for CET1, 8.5% for Tier 1 and 10.5% for total capital.</p><figure class="ex" data-hl data-hll="Item set 8, Exhibit 1" id="hb-8-x0"><figcaption><b>Exhibit 1</b>Lochinver Bank (£ billions)</figcaption><div class="scroll"><table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr><td>Common shares</td><td class="n">4.0</td></tr><tr><td>Retained earnings</td><td class="n">6.5</td></tr><tr><td>Accumulated other comprehensive income</td><td class="n">−0.5</td></tr><tr><td>Goodwill</td><td class="n">1.0</td></tr><tr><td>Other intangible assets</td><td class="n">0.4</td></tr><tr><td>Deferred tax assets deducted from capital</td><td class="n">0.1</td></tr><tr><td>Additional Tier 1 instruments</td><td class="n">1.0</td></tr><tr><td>Tier 2 instruments</td><td class="n">2.5</td></tr><tr><td>Risk-weighted assets</td><td class="n">100.0</td></tr><tr><td>High-quality liquid assets</td><td class="n">24.0</td></tr><tr><td>Net cash outflows over the next 30 days</td><td class="n">25.0</td></tr><tr><td>Available stable funding</td><td class="n">104.0</td></tr><tr><td>Required stable funding</td><td class="n">100.0</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 8 vignette" id="hb-8-c2">The bank plans to buy back £1.2 billion of its common shares, paid for from retained earnings. Nothing else would change.</p><p data-hl data-hll="Item set 8 vignette" id="hb-8-c3">Exhibit 2 gives Lochinver Insurance's underwriting figures for the year.</p><figure class="ex" data-hl data-hll="Item set 8, Exhibit 2" id="hb-8-x1"><figcaption><b>Exhibit 2</b>Lochinver Insurance (£ millions)</figcaption><div class="scroll"><table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr><td>Net premiums written</td><td class="n">2,100</td></tr><tr><td>Net premiums earned</td><td class="n">2,000</td></tr><tr><td>Losses</td><td class="n">1,300</td></tr><tr><td>Loss adjustment expenses</td><td class="n">160</td></tr><tr><td>Underwriting expenses</td><td class="n">580</td></tr><tr><td>Dividends to policyholders</td><td class="n">20</td></tr></tbody></table></div></figure>
+</div></div></div><div class="qcol" id="qcol-8"><hr class="qrule">
+<div class="q" id="q-29" data-n="29" data-set="8">
+<p class="stem" data-hl data-hll="Question 29" id="hb-8-s29"><span class="qn">29.</span>Lochinver Bank's CET1 ratio is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s29"><label class="opt" id="o-29-0"><input type="radio" name="q29" id="r29a" value="0"><span class="L">A.</span><span class="ot">8.5%</span></label><label class="opt" id="o-29-1"><input type="radio" name="q29" id="r29b" value="1"><span class="L">B.</span><span class="ot">9.5%</span></label><label class="opt" id="o-29-2"><input type="radio" name="q29" id="r29c" value="2"><span class="L">C.</span><span class="ot">10.0%</span></label></div>
+<p class="mk" id="mk-29" hidden></p></div>
+<div class="q" id="q-30" data-n="30" data-set="8">
+<p class="stem" data-hl data-hll="Question 30" id="hb-8-s30"><span class="qn">30.</span>After the buyback, Lochinver Bank would be below the buffer-inclusive minimum for:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s30"><label class="opt" id="o-30-0"><input type="radio" name="q30" id="r30a" value="0"><span class="L">A.</span><span class="ot">its CET1 ratio only</span></label><label class="opt" id="o-30-1"><input type="radio" name="q30" id="r30b" value="1"><span class="L">B.</span><span class="ot">none of its capital ratios</span></label><label class="opt" id="o-30-2"><input type="radio" name="q30" id="r30c" value="2"><span class="L">C.</span><span class="ot">its Tier 1 ratio only</span></label></div>
+<p class="mk" id="mk-30" hidden></p></div>
+<div class="q" id="q-31" data-n="31" data-set="8">
+<p class="stem" data-hl data-hll="Question 31" id="hb-8-s31"><span class="qn">31.</span>Lochinver Bank meets the Basel III minimum for:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s31"><label class="opt" id="o-31-0"><input type="radio" name="q31" id="r31a" value="0"><span class="L">A.</span><span class="ot">the liquidity coverage ratio only</span></label><label class="opt" id="o-31-1"><input type="radio" name="q31" id="r31b" value="1"><span class="L">B.</span><span class="ot">the net stable funding ratio only</span></label><label class="opt" id="o-31-2"><input type="radio" name="q31" id="r31c" value="2"><span class="L">C.</span><span class="ot">both the liquidity coverage ratio and the net stable funding ratio</span></label></div>
+<p class="mk" id="mk-31" hidden></p></div>
+<div class="q" id="q-32" data-n="32" data-set="8">
+<p class="stem" data-hl data-hll="Question 32" id="hb-8-s32"><span class="qn">32.</span>Lochinver Insurance's combined ratio after dividends is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s32"><label class="opt" id="o-32-0"><input type="radio" name="q32" id="r32a" value="0"><span class="L">A.</span><span class="ot">100.6%</span></label><label class="opt" id="o-32-1"><input type="radio" name="q32" id="r32b" value="1"><span class="L">B.</span><span class="ot">101.6%</span></label><label class="opt" id="o-32-2"><input type="radio" name="q32" id="r32c" value="2"><span class="L">C.</span><span class="ot">103.0%</span></label></div>
+<p class="mk" id="mk-32" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 32 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJGU0EgZnVsbCBtb2NrIChleGFtIG1vZGUpIiwgInNldHMiOiBbeyJuYW1lIjogIlRodXJzbyBUZWNobm9sb2dpZXMiLCAicXMiOiBbMSwgMiwgMywgNF19LCB7Im5hbWUiOiAiV2ljayBXaG9sZXNhbGUiLCAicXMiOiBbNSwgNiwgNywgOF19LCB7Im5hbWUiOiAiU3Rvcm5vd2F5IFNhbG1vbiIsICJxcyI6IFs5LCAxMCwgMTEsIDEyXX0sIHsibmFtZSI6ICJCcm9yYSBCcmV3aW5nIiwgInFzIjogWzEzLCAxNCwgMTUsIDE2XX0sIHsibmFtZSI6ICJQZXRlcmhlYWQgUHJlY2lzaW9uIiwgInFzIjogWzE3LCAxOCwgMTksIDIwXX0sIHsibmFtZSI6ICJUb2Jlcm1vcnkgVG9vbHMiLCAicXMiOiBbMjEsIDIyLCAyMywgMjRdfSwgeyJuYW1lIjogIktpbmd1c3NpZSBLaXRjaGVucyIsICJxcyI6IFsyNSwgMjYsIDI3LCAyOF19LCB7Im5hbWUiOiAiTG9jaGludmVyIEZpbmFuY2lhbCBHcm91cCIsICJxcyI6IFsyOSwgMzAsIDMxLCAzMl19XSwgInFzIjogeyIxIjogeyJhbnMiOiAxLCAidGFnIjogIkVRIExPUyA0IMK3IEV2YWx1YXRlIHJlcG9ydCBxdWFsaXR5OiBUaGUgQmVuZWlzaCBNLXNjb3JlIiwgInRyYXBzIjogWyJhY2NydWFscyBsZWZ0IG91dCIsICIiLCAic2lnbnMiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBhY2NydWFscyB0ZXJtLCA0LjY3OSDDlyAwLjA2LCB3aGljaCBhZGRzIDAuMjggdG8gdGhlIHNjb3JlLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgZWlnaHQgcHJvZHVjdHMgc3VtIHRvIDMuNDkxOiBEU1IgYWRkcyAxLjMzNCwgU0dJIDEuMjA0IGFuZCBhY2NydWFscyAwLjI4MSwgd2hpbGUgU0dBSSB0YWtlcyBvZmYgMC4xNTUgYW5kIExFVkkgMC4zNjAuIE0gPSDiiJI0Ljg0ICsgMy40OTEgPSA8Yj7iiJIxLjM1PC9iPiwgd2hpY2ggaXMgYWJvdmUg4oiSMS43OCwgc28gVGh1cnNvIGlzIGZsYWdnZWQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdHJlYXRzIHRoZSBTR0FJIGFuZCBMRVZJIGNvZWZmaWNpZW50cyBhcyBwb3NpdGl2ZS4gQm90aCBhcmUgbmVnYXRpdmUgaW4gdGhlIG1vZGVsLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA0Ljg0IFsrL+KIkl0gWytdIC45MiBbw5ddIDEuNDUgWytdIC41MjggW8OXXSAxLjEgWytdIC40MDQgW8OXXSAxLjIgWytdIC44OTIgW8OXXSAxLjM1IFsrXSAuMTE1IFvDl10gMS4wNSBb4oiSXSAuMTcyIFvDl10gLjkgWytdIDQuNjc5IFvDl10gLjA2IFviiJJdIC4zMjcgW8OXXSAxLjEgWz1dIOKGkiDiiJIxLjM0OSAoQU9TIG1vZGUgZG9lcyB0aGUgbXVsdGlwbGljYXRpb25zIGZpcnN0KSJ9LCAiMiI6IHsiYW5zIjogMiwgInRhZyI6ICJFUSBMT1MgNCDCtyBFdmFsdWF0ZSByZXBvcnQgcXVhbGl0eTogVGhlIEJlbmVpc2ggTS1zY29yZSIsICJ0cmFwcyI6IFsibW90aXZlLCBub3QgbWV0aG9kIiwgImV4cGVuc2VzIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHBpY2tzIHRoZSBncm9zcyBtYXJnaW4gaW5kZXguIEEgZmFsbGluZyBtYXJnaW4gZ2l2ZXMgbWFuYWdlcnMgYSBtb3RpdmUgdG8gbWFuaXB1bGF0ZSwgYnV0IGl0IGlzIG5vdCBhIHNpZ24gb2YgaG93IHJldmVudWUgaXMgYm9va2VkLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHBpY2tzIHRoZSBkZXByZWNpYXRpb24gaW5kZXgsIHdoaWNoIGZsYWdzIHNsb3dlciBkZXByZWNpYXRpb246IGFuIGV4cGVuc2UgY2hvaWNlLCBub3QgYSByZXZlbnVlIG9uZS4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgRFNSIGlzIGRheXMgc2FsZXMgaW4gcmVjZWl2YWJsZXMgdGhpcyB5ZWFyIG92ZXIgbGFzdCB5ZWFyLiBBdCAxLjQ1LCByZWNlaXZhYmxlcyBncmV3IG11Y2ggZmFzdGVyIHRoYW4gc2FsZXMuIFNhbGVzIGJvb2tlZCBidXQgbm90IHlldCBjb2xsZWN0ZWQgaXMgdGhlIGNsYXNzaWMgc2lnbiBvZiA8Yj5hZ2dyZXNzaXZlIHJldmVudWUgcmVjb2duaXRpb248L2I+LCBhbmQgdGhlIGJvbnVzIHRhcmdldHMgZ2l2ZSBUaHVyc28gYSBtb3RpdmUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMyI6IHsiYW5zIjogMiwgInRhZyI6ICJFUSBMT1MgOCDCtyBFdmFsdWF0ZSBlYXJuaW5ncyBxdWFsaXR5OiBUaGUgQWx0bWFuIFotc2NvcmUiLCAidHJhcHMiOiBbInNhbGVzIGxlZnQgb3V0IiwgIm1hcmtldCB2YWx1ZSBsZWZ0IG91dCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBzYWxlcy10by1hc3NldHMgdGVybSwgd2hpY2ggY2FycmllcyBhIGNvZWZmaWNpZW50IG9mIDEuMC4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSBtYXJrZXQgdmFsdWUgb2YgZXF1aXR5IHRlcm0sIDAuNiDDlyAwLjkwLiIsICJDIGlzIGNvcnJlY3QuIFogPSAxLjIoMC4xMCkgKyAxLjQoMC4yMCkgKyAzLjMoMC4wOCkgKyAwLjYoMC45MCkgKyAxLjAoMS4xMCkgPSAwLjEyMCArIDAuMjgwICsgMC4yNjQgKyAwLjU0MCArIDEuMTAwLiBaID0gPGI+Mi4zMDwvYj4sIGJldHdlZW4gMS44MSBhbmQgMi45OSwgc28gVGh1cnNvIHNpdHMgaW4gdGhlIGdyZXkgem9uZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMS4yIFvDl10gLjEgWytdIDEuNCBbw5ddIC4yIFsrXSAzLjMgW8OXXSAuMDggWytdIC42IFvDl10gLjkgWytdIDEuMSBbPV0g4oaSIDIuMzA0In0sICI0IjogeyJhbnMiOiAwLCAidGFnIjogIkVRIExPUyA5IMK3IEV2YWx1YXRlIGNhc2ggZmxvdyBxdWFsaXR5OiBJbmRpY2F0b3JzIG9mIGNhc2ggZmxvdyBxdWFsaXR5IiwgInRyYXBzIjogWyIiLCAiY2FzaCBpcyBraW5nIiwgImRpcmVjdGlvbiJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBmYWN0b3JpbmcgYnJpbmdzIGZvcndhcmQgY2FzaCB0aGF0IHdvdWxkIGhhdmUgY29tZSBpbiBsYXRlciwgYW5kIHBheWluZyBzdXBwbGllcnMgbGF0ZSBkZWxheXMgY2FzaCB0aGF0IG11c3Qgc3RpbGwgZ28gb3V0LiDCozEzIG1pbGxpb24gb2YgdGhlIMKjMTUgbWlsbGlvbiByaXNlIGNvbWVzIGZyb20gdGhlc2UgY2hvaWNlcywgc28gdGhlIGNhc2ggZmxvdyBpcyA8Yj5vZiBsb3cgcXVhbGl0eSBhbmQgd2lsbCBub3QgcmVjdXI8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRha2VzIGhpZ2hlciBvcGVyYXRpbmcgY2FzaCBmbG93IGF0IGZhY2UgdmFsdWUuIE1hbmFnZXJzIGNhbiB0aW1lIGNhc2ggZmxvd3MgdG9vLCBhcyBUaHVyc28gaGFzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJldmVyc2VzIHRoZSBlZmZlY3QuIFNlbGxpbmcgcmVjZWl2YWJsZXMgcmFpc2VzIG9wZXJhdGluZyBjYXNoIGZsb3cgaW4gdGhlIHllYXIgb2YgdGhlIHNhbGUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNSI6IHsiYW5zIjogMCwgInRhZyI6ICJJTiBMT1MgMSDCtyBBIGZyYW1ld29yayBmb3IgYW5hbHlzaXM6IEZpdmUtd2F5IER1UG9udCIsICJ0cmFwcyI6IFsiIiwgIm1hcmdpbiIsICJ0dXJub3ZlciJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBST0Ugcm9zZSBmcm9tIDE2LjglIHRvIDE4LjAlLiBFQklUIG1hcmdpbiBmZWxsIGZyb20gNy41JSB0byA2LjAlLCB0dXJub3ZlciBmcm9tIDEuNjAgdG8gMS41MCBhbmQgdGhlIGludGVyZXN0IGJ1cmRlbiBmcm9tIDAuOTMgdG8gMC44MzsgdGhlIHRheCBidXJkZW4gc3RheWVkIGF0IDAuNzUuIE9ubHkgbGV2ZXJhZ2Ugcm9zZSwgZnJvbSAyLjAgdG8gMy4yICgxLDYwMCDDtyA1MDApLCBzbyA8Yj5oaWdoZXIgbGV2ZXJhZ2U8L2I+IGxpZnRlZCBST0Ugd2hpbGUgdGhlIGJ1c2luZXNzIGl0c2VsZiBnb3Qgd2Vha2VyLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGFzc3VtZXMgdGhlIG1hcmdpbiByb3NlLiBFQklUIMO3IHJldmVudWUgZmVsbCBmcm9tIDcuNSUgdG8gNi4wJS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhc3N1bWVzIHR1cm5vdmVyIHJvc2UuIFJldmVudWUgw7cgYXNzZXRzIGZlbGwgZnJvbSAxLjYwIHRvIDEuNTAuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDkwIFvDt10gNTAwIFs9XSDihpIgMC4xODsgMTA1IFvDt10gNjI1IFs9XSDihpIgMC4xNjgifSwgIjYiOiB7ImFucyI6IDIsICJ0YWciOiAiSU4gTE9TIDEgwrcgQSBmcmFtZXdvcmsgZm9yIGFuYWx5c2lzOiBUYWtpbmcgb3V0IGFzc29jaWF0ZXMiLCAidHJhcHMiOiBbInRheGVkIGFnYWluIiwgInJlcG9ydGVkIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHJlbW92ZXMgb25seSAxOCDDlyAwLjc1LiBUaGUgc2hhcmUgb2YgYW4gYXNzb2NpYXRl4oCZcyBwcm9maXQgaXMgYWxyZWFkeSBhZnRlciB0YXguIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbGVhdmVzIEtlaXRoIGluLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSB0YWtpbmcgS2VpdGggb3V0IHJlbW92ZXMgJDE4IG1pbGxpb24gZnJvbSBwcm9maXQgYmVmb3JlIHRheCBhbmQgZnJvbSBuZXQgaW5jb21lLCBhbmQgdGhlICQyMDAgbWlsbGlvbiBpbnZlc3RtZW50IGZyb20gYXNzZXRzLiBOZXQgaW5jb21lIGJlY29tZXMgNzIsIHNvIFJPRSA9IDcyIMO3IDUwMCA9IDxiPjE0LjQlPC9iPi4gS2VpdGggYWRkcyAzLjYgcG9pbnRzIHRvIHRoZSByZXBvcnRlZCAxOC4wJS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogOTAgW+KIkl0gMTggWz1dIFvDt10gNTAwIFs9XSDihpIgMC4xNDQifSwgIjciOiB7ImFucyI6IDIsICJ0YWciOiAiSU4gTE9TIDEgwrcgQSBmcmFtZXdvcmsgZm9yIGFuYWx5c2lzOiBUYWtpbmcgb3V0IGFzc29jaWF0ZXMiLCAidHJhcHMiOiBbInRheCBidXJkZW4iLCAiaW50ZXJlc3QgYnVyZGVuIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3NlcyB0aGF0IGFmdGVyLXRheCBpbmNvbWUgYWRkZWQgdG8gYm90aCBuZXQgaW5jb21lIGFuZCBwcmUtdGF4IGluY29tZSBwdXNoZXMgTkkgw7cgUEJUIHVwLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1pc3NlcyB0aGF0IGluY29tZSBiZWxvdyBFQklUIGJ1dCBhYm92ZSBwcmUtdGF4IHByb2ZpdCBwdXNoZXMgUEJUIMO3IEVCSVQgdXAuIiwgIkMgaXMgY29ycmVjdC4gSW50ZXJlc3QgYnVyZGVuOiAxMjAgw7cgMTQ0ID0gMC44MzMgd2l0aCBLZWl0aCBhbmQgMTAyIMO3IDE0NCA9IDAuNzA4IHdpdGhvdXQuIFN0YXRlbWVudCAxIGlzIGNvcnJlY3QuIFRheCBidXJkZW46IDkwIMO3IDEyMCA9IDAuNzUwIHdpdGggS2VpdGggYW5kIDcyIMO3IDEwMiA9IDAuNzA2IHdpdGhvdXQsIGJlY2F1c2Ugbm8gdGF4IGlzIGNoYXJnZWQgb24gdGhlICQxOCBtaWxsaW9uLiA8Yj5Cb3RoIHN0YXRlbWVudHMgYXJlIGNvcnJlY3Q8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjgiOiB7ImFucyI6IDEsICJ0YWciOiAiSU4gTE9TIDMgwrcgQWRqdXN0aW5nIGZvciBjb21wYXJhYmlsaXR5OiBMSUZPIHRvIEZJRk8iLCAidHJhcHMiOiBbImRpcmVjdGlvbiIsICIiLCAid2hvbGUgcmVzZXJ2ZSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN1YnRyYWN0cyB0aGUgcmlzZSBpbiB0aGUgcmVzZXJ2ZS4gV2l0aCBwcmljZXMgcmlzaW5nLCBGSUZPIGdpdmVzIGxvd2VyIGNvc3Qgb2YgZ29vZHMgc29sZCBhbmQgaGlnaGVyIHByb2ZpdC4iLCAiQiBpcyBjb3JyZWN0LiBGSUZPIGNvc3Qgb2YgZ29vZHMgc29sZCA9IExJRk8gY29zdCBvZiBnb29kcyBzb2xkIOKIkiB0aGUgaW5jcmVhc2UgaW4gdGhlIExJRk8gcmVzZXJ2ZTogNTIg4oiSIDQwID0gMTIgbG93ZXIuIExvd2VyIGNvc3Qgb2YgZ29vZHMgc29sZCByYWlzZXMgRUJJVDogMTQ0ICsgMTIgPSA8Yj4kMTU2IG1pbGxpb248L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGFkZHMgdGhlIHdob2xlIHJlc2VydmUuIE9ubHkgdGhlIGNoYW5nZSBpbiB0aGUgcmVzZXJ2ZSBnb2VzIHRocm91Z2ggdGhpcyB5ZWFy4oCZcyBjb3N0IG9mIGdvb2RzIHNvbGQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDE0NCBbK10gWyhdIDUyIFviiJJdIDQwIFspXSBbPV0g4oaSIDE1NiJ9LCAiOSI6IHsiYW5zIjogMSwgInRhZyI6ICJJSSBMT1MgMSDCtyBDbGFzc2lmaWNhdGlvbiwgbWVhc3VyZW1lbnQgYW5kIGRpc2Nsb3N1cmU6IEFtb3J0aXNlZCBjb3N0IGFuZCBmYWlyIHZhbHVlIGZvciBhIGJvbmQiLCAidHJhcHMiOiBbImNvdXBvbiIsICIiLCAiZmFjZSB2YWx1ZSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRha2VzIHRoZSBjb3Vwb24gYXMgdGhlIGluY29tZSBhbmQgbGVhdmVzIG91dCB0aGUgYW1vcnRpc2VkIGRpc2NvdW50LiIsICJCIGlzIGNvcnJlY3QuIEludGVyZXN0IGluY29tZSA9IHRoZSBlZmZlY3RpdmUgcmF0ZSDDlyB0aGUgb3BlbmluZyBjYXJyeWluZyBhbW91bnQgPSA1JSDDlyA5NS42Ny4gPSA8Yj7CozQuNzggbWlsbGlvbjwvYj46IHRoZSDCozQuMDAgbWlsbGlvbiBjb3Vwb24gcGx1cyDCozAuNzggbWlsbGlvbiBvZiBkaXNjb3VudCBhbW9ydGlzZWQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXBwbGllcyB0aGUgNSUgeWllbGQgdG8gdGhlIGZhY2UgdmFsdWUgaW5zdGVhZCBvZiB0aGUgY2FycnlpbmcgYW1vdW50LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA5NS42NyBbw5ddIC4wNSBbPV0g4oaSIDQuNzgifSwgIjEwIjogeyJhbnMiOiAxLCAidGFnIjogIklJIExPUyAxIMK3IENsYXNzaWZpY2F0aW9uLCBtZWFzdXJlbWVudCBhbmQgZGlzY2xvc3VyZTogQW1vcnRpc2VkIGNvc3QgYW5kIGZhaXIgdmFsdWUgZm9yIGEgYm9uZCIsICJ0cmFwcyI6IFsibm8gT0NJIiwgIiIsICJjb3N0Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdHJlYXRzIHRoZSBib25kIGFzIGlmIGl0IHdlcmUgYXQgYW1vcnRpc2VkIGNvc3QsIHdoZXJlIGZhaXIgdmFsdWUgY2hhbmdlcyBhcmUgbm90IHJlY29nbmlzZWQuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGFtb3J0aXNlZCBjb3N0IGF0IHRoZSB5ZWFyIGVuZCA9IDk1LjY3IMOXIDEuMDUg4oiSIDQgPSA5Ni40NS4gT0NJID0gZmFpciB2YWx1ZSDiiJIgYW1vcnRpc2VkIGNvc3QgPSA5OC4yMSDiiJIgOTYuNDUgPSA8Yj7CozEuNzUgbWlsbGlvbjwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgc3VidHJhY3RzIHRoZSBwdXJjaGFzZSBwcmljZS4gVGhlIMKjMC43OCBtaWxsaW9uIG9mIGFtb3J0aXNhdGlvbiBpcyBhbHJlYWR5IGluIG5ldCBpbmNvbWUsIHNvIGl0IGNhbm5vdCBnbyBpbiBPQ0kgYXMgd2VsbC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogOTUuNjcgW8OXXSAxLjA1IFviiJJdIDQgWz1dIOKGkiA5Ni40NTsgOTguMjEgW+KIkl0gOTYuNDUgWz1dIOKGkiAxLjc1In0sICIxMSI6IHsiYW5zIjogMCwgInRhZyI6ICJJSSBMT1MgMSDCtyBDbGFzc2lmaWNhdGlvbiwgbWVhc3VyZW1lbnQgYW5kIGRpc2Nsb3N1cmU6IFRoZSBlcXVpdHkgbWV0aG9kIiwgInRyYXBzIjogWyIiLCAibm8gZXh0cmEgZGVwcmVjaWF0aW9uIiwgImRpdmlkZW5kcyJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIFNoYXJlIG9mIHByb2ZpdCA9IDI1JSDDlyA0MCDiiJIgMjUlIMOXIDQ4IMO3IDEwID0gMTAuMCDiiJIgMS4yID0gOC44LiBDYXJyeWluZyBhbW91bnQgPSA4MCArIDguOCDiiJIgMjUlIMOXIDE2ID0gPGI+wqM4NC44IG1pbGxpb248L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGxlYXZlcyBvdXQgdGhlIMKjMS4yIG1pbGxpb24gb2YgZGVwcmVjaWF0aW9uIG9uIFN0b3Jub3dheeKAmXMgc2hhcmUgb2YgdGhlIHBsYW504oCZcyBmYWlyIHZhbHVlIHVwbGlmdC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSDCozQuMCBtaWxsaW9uIGRpdmlkZW5kLCB3aGljaCBpcyBhIHJldHVybiBvZiB0aGUgaW52ZXN0bWVudCwgbm90IGluY29tZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogNDAgW8OXXSAuMjUgW+KIkl0gMTIgW8O3XSAxMCBbPV0g4oaSIDguODsgODAgWytdIDguOCBb4oiSXSA0IFs9XSDihpIgODQuOCJ9LCAiMTIiOiB7ImFucyI6IDIsICJ0YWciOiAiSUkgTE9TIDMgwrcgRWZmZWN0cyBvbiBzdGF0ZW1lbnRzIGFuZCByYXRpb3M6IFdoYXQgdGhlIGNob2ljZSBkb2VzIHRvIHRoZSByYXRpb3MiLCAidHJhcHMiOiBbImdhaW4gaW4gbmV0IGluY29tZSIsICJubyBjaGFuZ2UiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgcHV0cyB0aGUgZmFpciB2YWx1ZSBnYWluIGluIG5ldCBpbmNvbWUsIGFzIGF0IGZhaXIgdmFsdWUgdGhyb3VnaCBwcm9maXQgb3IgbG9zcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBtaXNzZXMgdGhhdCBGVk9DSSBjYXJyaWVzIHRoZSBib25kIGF0IGZhaXIgdmFsdWUgb24gdGhlIGJhbGFuY2Ugc2hlZXQuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIG5ldCBpbmNvbWUgZ2V0cyB0aGUgc2FtZSDCozQuNzggbWlsbGlvbiBvZiBpbnRlcmVzdCB1bmRlciBib3RoIGNsYXNzaWZpY2F0aW9ucy4gVW5kZXIgRlZPQ0kgdGhlIGJvbmQgaXMgY2FycmllZCBhdCA5OC4yMSByYXRoZXIgdGhhbiA5Ni40NSwgc28gPGI+bmV0IGluY29tZSBpcyB0aGUgc2FtZSBhbmQgdG90YWwgYXNzZXRzIGFyZSBoaWdoZXI8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjEzIjogeyJhbnMiOiAxLCAidGFnIjogIkVDIExPUyA0IMK3IFBvc3QtZW1wbG95bWVudCBiZW5lZml0cyBpbiB0aGUgc3RhdGVtZW50czogUGVuc2lvbiBjb3N0IHVuZGVyIElGUlMiLCAidHJhcHMiOiBbIlVTIEdBQVAiLCAiIiwgImdyb3NzIGludGVyZXN0Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgZ2l2ZXMgdGhlIFVTIEdBQVAgY29zdCwgd2hpY2ggdGFrZXMgb2ZmIGFuIGV4cGVjdGVkIHJldHVybiBvZiA3JSBvbiB0aGUgcGxhbiBhc3NldHMuIiwgIkIgaXMgY29ycmVjdC4gTmV0IGludGVyZXN0ID0gNSUgw5cgKDEsMjAwIOKIkiAxLDAwMCkgPSAxMC4gUHJvZml0IG9yIGxvc3MgPSBzZXJ2aWNlIGNvc3QgNjAgKyBuZXQgaW50ZXJlc3QgMTAgPSA8Yj7CozcwIG1pbGxpb248L2I+LiBUaGUgYWN0dWFyaWFsIGxvc3MgYW5kIHRoZSByZXR1cm4gYWJvdmUgNSUgZ28gdG8gT0NJLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGNoYXJnZXMgaW50ZXJlc3Qgb24gdGhlIHdob2xlIG9ibGlnYXRpb24gYW5kIGxlYXZlcyBvdXQgdGhlIGludGVyZXN0IGluY29tZSBvbiB0aGUgcGxhbiBhc3NldHMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEyMDAgW+KIkl0gMTAwMCBbPV0gW8OXXSAuMDUgWytdIDYwIFs9XSDihpIgNzAifSwgIjE0IjogeyJhbnMiOiAwLCAidGFnIjogIkVDIExPUyA0IMK3IFBvc3QtZW1wbG95bWVudCBiZW5lZml0cyBpbiB0aGUgc3RhdGVtZW50czogUGVuc2lvbiBjb3N0IHVuZGVyIFVTIEdBQVAiLCAidHJhcHMiOiBbIiIsICJ0b3RhbCBjb3N0IiwgIklGUlMiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0LiBJbnRlcmVzdCBjb3N0ID0gNSUgw5cgMSwyMDAgPSA2MDsgZXhwZWN0ZWQgcmV0dXJuID0gNyUgw5cgMSwwMDAgPSA3MC4gQ29zdCA9IDYwICsgNjAg4oiSIDcwID0gPGI+wqM1MCBtaWxsaW9uPC9iPiwgd2l0aCBubyBhbW9ydGlzYXRpb24gdGhpcyB5ZWFyLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGdpdmVzIHRoZSB0b3RhbCBwZXJpb2RpYyBwZW5zaW9uIGNvc3QsIHdoaWNoIGluY2x1ZGVzIHRoZSBhY3R1YXJpYWwgbG9zcyBhbmQgdGhlIGFjdHVhbCByZXR1cm4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgZ2l2ZXMgdGhlIElGUlMgY29zdC4gVVMgR0FBUCBjcmVkaXRzIHRoZSA3JSBleHBlY3RlZCByZXR1cm4gcmF0aGVyIHRoYW4gNSUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDYwIFsrXSAuMDUgW8OXXSAxMjAwIFviiJJdIC4wNyBbw5ddIDEwMDAgWz1dIOKGkiA1MCAoQU9TIG1vZGUpIn0sICIxNSI6IHsiYW5zIjogMiwgInRhZyI6ICJFQyBMT1MgMiDCtyBTaGFyZS1iYXNlZCBwYXkgaW4gdGhlIHN0YXRlbWVudHM6IFNoYXJlLWJhc2VkIGV4cGVuc2U6IGdyYW50LWRhdGUgdmFsdWUgb3ZlciB0aGUgdmVzdGluZyBwZXJpb2QiLCAidHJhcHMiOiBbIm5vIGZvcmZlaXR1cmVzIiwgImFsbCBhdCBvbmNlIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGxlYXZlcyBvdXQgdGhlIDE1JSBvZiBvcHRpb25zIEJyb3JhIGV4cGVjdHMgdG8gYmUgZm9yZmVpdGVkLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGV4cGVuc2VzIHRoZSB3aG9sZSBncmFudCBub3cgcmF0aGVyIHRoYW4gb3ZlciB0aGUgdGhyZWUteWVhciBzZXJ2aWNlIHBlcmlvZC4iLCAiQyBpcyBjb3JyZWN0LiBWYWx1ZSBleHBlY3RlZCB0byB2ZXN0ID0gMS4yIG1pbGxpb24gw5cgwqMzLjUwIMOXIDg1JSA9IMKjMy41NyBtaWxsaW9uLiBTcHJlYWQgb3ZlciB0aHJlZSB5ZWFyczogMy41NyDDtyAzID0gPGI+wqMxLjE5IG1pbGxpb248L2I+IGEgeWVhci4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMS4yIFvDl10gMy41IFvDl10gLjg1IFvDt10gMyBbPV0g4oaSIDEuMTkifSwgIjE2IjogeyJhbnMiOiAwLCAidGFnIjogIkVDIExPUyA1IMK3IE1vZGVsbGluZyBhbmQgdmFsdWluZyBwb3N0LWVtcGxveW1lbnQgYmVuZWZpdHM6IE1vZGVsbGluZyB0aGUgcGxhbiIsICJ0cmFwcyI6IFsiIiwgImRpcmVjdGlvbiIsICJwcmUtdGF4Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHRvdGFsIHBlcmlvZGljIHBlbnNpb24gY29zdCA9IDYwICsgNjAgKyAzMCDiiJIgOTAgPSA2MCwgc28gQnJvcmEgcGFpZCBpbiA4MCDiiJIgNjAgPSAyMCBtb3JlIHRoYW4gdGhlIGNvc3QuIFRoZSBleHRyYSAyMCwgb3IgMTUgYWZ0ZXIgdGF4LCB3b3JrcyBsaWtlIHJlcGF5aW5nIGJvcnJvd2luZzogPGI+YWRkIMKjMTUgbWlsbGlvbiBiYWNrIHRvIG9wZXJhdGluZyBjYXNoIGZsb3cgYW5kIHRha2UgaXQgb3V0IG9mIGZpbmFuY2luZzwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgcmV2ZXJzZXMgdGhlIGFkanVzdG1lbnQuIEFuIGV4dHJhIGNvbnRyaWJ1dGlvbiBwYXlzIGRvd24gYSBkZWJ0LWxpa2UgZGVmaWNpdCwgc28gaXQgYmVsb25ncyBpbiBmaW5hbmNpbmcsIG5vdCBvcGVyYXRpb25zLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIHByZS10YXggZ2FwIG9mIDIwLiBUaGUgY29udHJpYnV0aW9ucyBhcmUgdGF4LWRlZHVjdGlibGUsIHNvIHRoZSBjYXNoIGVmZmVjdCBpcyAyMCDDlyAoMSDiiJIgMjUlKS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogNjAgWytdIDYwIFsrXSAzMCBb4oiSXSA5MCBbPV0g4oaSIDYwOyA4MCBb4oiSXSA2MCBbPV0gW8OXXSAuNzUgWz1dIOKGkiAxNSJ9LCAiMTciOiB7ImFucyI6IDEsICJ0YWciOiAiSUkgTE9TIDEgwrcgQ2xhc3NpZmljYXRpb24sIG1lYXN1cmVtZW50IGFuZCBkaXNjbG9zdXJlOiBGdWxsIGFuZCBwYXJ0aWFsIGdvb2R3aWxsIiwgInRyYXBzIjogWyJwYXJ0aWFsIGdvb2R3aWxsIiwgIiIsICJib29rIHZhbHVlIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdXNlcyB0aGUgcGFydGlhbCBnb29kd2lsbCBtZXRob2QsIDI0MCDiiJIgODAlIMOXIDI1MCwgd2hpY2ggVVMgR0FBUCBkb2VzIG5vdCBhbGxvdy4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIHByaWNlIGltcGxpZXMgYSB2YWx1ZSBvZiAyNDAgw7cgMC44MCA9IDMwMCBmb3IgdGhlIHdob2xlIG9mIEZyYXNlcmJ1cmdoLiBGdWxsIGdvb2R3aWxsID0gMzAwIOKIkiBmYWlyIHZhbHVlIG9mIG5ldCBhc3NldHMgMjUwID0gPGI+JDUwIG1pbGxpb248L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1lYXN1cmVzIGdvb2R3aWxsIGFnYWluc3QgdGhlIGJvb2sgdmFsdWUgb2YgdGhlIG5ldCBhc3NldHMgcmF0aGVyIHRoYW4gdGhlaXIgZmFpciB2YWx1ZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMjQwIFvDt10gLjggWz1dIOKGkiAzMDA7IFviiJJdIDI1MCBbPV0g4oaSIDUwIn0sICIxOCI6IHsiYW5zIjogMiwgInRhZyI6ICJJSSBMT1MgMSDCtyBDbGFzc2lmaWNhdGlvbiwgbWVhc3VyZW1lbnQgYW5kIGRpc2Nsb3N1cmU6IFRoZSBhY3F1aXNpdGlvbiBtZXRob2QgYW5kIE5DSSIsICJ0cmFwcyI6IFsiYm9vayB2YWx1ZSIsICI4MCUgb25seSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhZGRzIEZyYXNlcmJ1cmdo4oCZcyBwbGFudCBhdCBpdHMgYm9vayB2YWx1ZSBvZiAxNTAgcmF0aGVyIHRoYW4gaXRzIGZhaXIgdmFsdWUuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWRkcyA4MCUgb2YgdGhlIGZhaXIgdmFsdWUsIGFzIGlmIHByb3BvcnRpb25hdGUgY29uc29saWRhdGlvbiBhcHBsaWVkLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgYWNxdWlzaXRpb24gbWV0aG9kIGJyaW5ncyBpbiBhbGwgb2YgRnJhc2VyYnVyZ2gncyBhc3NldHMgYXQgZmFpciB2YWx1ZSwgZXZlbiB0aG91Z2ggUGV0ZXJoZWFkIG93bnMgODAlLiBQUCZFID0gNTAwICsgMjAwID0gPGI+JDcwMCBtaWxsaW9uPC9iPi4gVGhlIDIwJSBvd25lZCBieSBvdGhlcnMgc2hvd3MgdXAgaW4gdGhlIG5vbmNvbnRyb2xsaW5nIGludGVyZXN0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA1MDAgWytdIDIwMCBbPV0g4oaSIDcwMCJ9LCAiMTkiOiB7ImFucyI6IDEsICJ0YWciOiAiSUkgTE9TIDEgwrcgQ2xhc3NpZmljYXRpb24sIG1lYXN1cmVtZW50IGFuZCBkaXNjbG9zdXJlOiBUaGUgYWNxdWlzaXRpb24gbWV0aG9kIGFuZCBOQ0kiLCAidHJhcHMiOiBbImdvb2R3aWxsIGFtb3J0aXNlZCIsICIiLCAib3duIGFjY291bnRzIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdGFrZXMgb2ZmIDUgb2YgZ29vZHdpbGwgYW1vcnRpc2F0aW9uIHRvby4gR29vZHdpbGwgaXMgbm90IGFtb3J0aXNlZDsgaXQgaXMgdGVzdGVkIGZvciBpbXBhaXJtZW50LiIsICJCIGlzIGNvcnJlY3QuIEV4dHJhIGRlcHJlY2lhdGlvbiA9IDUwIMO3IDEwID0gNSwgc28gRnJhc2VyYnVyZ2ggYWRkcyAzMCDiiJIgNSA9IDI1IHRvIGdyb3VwIG5ldCBpbmNvbWUuIE5DSSBzaGFyZSA9IDIwJSDDlyAyNSA9IDxiPiQ1LjAgbWlsbGlvbjwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdXNlcyBGcmFzZXJidXJnaOKAmXMgb3duIG5ldCBpbmNvbWUgb2YgMzAsIHdpdGhvdXQgdGhlIGV4dHJhIGRlcHJlY2lhdGlvbiBvbiB0aGUgZmFpciB2YWx1ZSB1cGxpZnQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDUwIFvDt10gMTAgWz1dIOKGkiA1OyAzMCBb4oiSXSA1IFs9XSBbw5ddIC4yIFs9XSDihpIgNSJ9LCAiMjAiOiB7ImFucyI6IDEsICJ0YWciOiAiSUkgTE9TIDIgwrcgSUZSUyBhbmQgVVMgR0FBUDogR29vZHdpbGwgaW1wYWlybWVudCIsICJ0cmFwcyI6IFsiODAlIG9ubHkiLCAiIiwgImFsbCBnb29kd2lsbCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRha2VzIG9ubHkgUGV0ZXJoZWFk4oCZcyA4MCUuIFdpdGggZnVsbCBnb29kd2lsbCB0aGUgd2hvbGUgbG9zcyBpcyByZWNvZ25pc2VkLCB0aGVuIHNwbGl0IHdpdGggdGhlIE5DSS4iLCAiQiBpcyBjb3JyZWN0LiBJbXBhaXJtZW50ID0gY2FycnlpbmcgYW1vdW50IOKIkiByZWNvdmVyYWJsZSBhbW91bnQgPSAzMDUg4oiSIDI4NSA9IDIwLCB3aGljaCBpcyBsZXNzIHRoYW4gdGhlICQ1MCBtaWxsaW9uIG9mIGdvb2R3aWxsLiBUaGUgd2hvbGUgPGI+JDIwIG1pbGxpb248L2I+IGlzIHJlY29nbmlzZWQsIGFuZCBzaGFyZWQgYmV0d2VlbiBQZXRlcmhlYWTigJlzIG93bmVycyBhbmQgdGhlIG5vbmNvbnRyb2xsaW5nIGludGVyZXN0LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHdyaXRlcyBvZmYgYWxsIHRoZSBnb29kd2lsbC4gVGhlIGxvc3MgaXMgb25seSB0aGUgc2hvcnRmYWxsIG9mIDIwLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAzMDUgW+KIkl0gMjg1IFs9XSDihpIgMjAifSwgIjIxIjogeyJhbnMiOiAyLCAidGFnIjogIk1PIExPUyAxIMK3IFByZXNlbnRhdGlvbiwgZnVuY3Rpb25hbCBhbmQgbG9jYWwgY3VycmVuY3k6IEN1cnJlbnQgcmF0ZSBvciB0ZW1wb3JhbDogd2hpY2ggbWV0aG9kIGFwcGxpZXMiLCAidHJhcHMiOiBbInJhdGVzIiwgImV4dGVuc2lvbiIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBwaWNrcyB0aGUgbWV0aG9kIGZyb20gdGhlIGRpcmVjdGlvbiBvZiB0aGUgZXhjaGFuZ2UgcmF0ZS4gVGhlIG1ldGhvZCBkZXBlbmRzIG9uIHRoZSBmdW5jdGlvbmFsIGN1cnJlbmN5LCBub3Qgb24gcmF0ZSBtb3Zlcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmVhdHMgTWFsbGFpZyBhcyBhbiBleHRlbnNpb24gb2YgdGhlIHBhcmVudC4gSXQgaXMgc2VsZi1jb250YWluZWQsIHNvIGl0cyBmdW5jdGlvbmFsIGN1cnJlbmN5IGlzIHRoZSBkb2xsYXIuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIE1hbGxhaWcgcnVucyBvbiBpdHMgb3duIGluIGRvbGxhcnM6IGxvY2FsIHN1cHBsaWVycywgbG9jYWwgcHJpY2VzLCBkb2xsYXIgYm9ycm93aW5nLCBsaXR0bGUgY2FzaCBzZW50IGhvbWUuIEl0cyBmdW5jdGlvbmFsIGN1cnJlbmN5IGlzIHRoZSBkb2xsYXIuIEEgZnVuY3Rpb25hbCBjdXJyZW5jeSBvdGhlciB0aGFuIHRoZSBwcmVzZW50YXRpb24gY3VycmVuY3kgbWVhbnMgPGI+dGhlIGN1cnJlbnQgcmF0ZSBtZXRob2Q8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIyIjogeyJhbnMiOiAwLCAidGFnIjogIk1PIExPUyA1IMK3IFRyYW5zbGF0aW5nIHRoZSBzdGF0ZW1lbnRzOiBFeHBvc3VyZTogbmV0IGFzc2V0cyBvciBuZXQgbW9uZXRhcnkgYXNzZXRzIiwgInRyYXBzIjogWyIiLCAidGVtcG9yYWwgZXhwb3N1cmUiLCAibmV0IGluY29tZSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSB1bmRlciB0aGUgY3VycmVudCByYXRlIG1ldGhvZCBldmVyeSBhc3NldCBhbmQgbGlhYmlsaXR5IGlzIGF0IHRoZSBjbG9zaW5nIHJhdGUsIHNvIHRoZSBleHBvc3VyZSBpcyB0aGUgJDQwMCBtaWxsaW9uIG9mIG5ldCBhc3NldHMuIE5ldCBhc3NldHMgaW4gYSB3ZWFrZW5pbmcgY3VycmVuY3kgbG9zZSB2YWx1ZSBpbiBwb3VuZHM6IDxiPmEgdHJhbnNsYXRpb24gbG9zcyBpbiBPQ0k8L2I+LCBpbiB0aGUgY3VtdWxhdGl2ZSB0cmFuc2xhdGlvbiBhZGp1c3RtZW50LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIHRlbXBvcmFsIGV4cG9zdXJlLCBuZXQgbW9uZXRhcnkgaXRlbXMsIGZvciB0aGUgY3VycmVudCByYXRlIG1ldGhvZC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBwdXRzIHRoZSB0cmFuc2xhdGlvbiBhZGp1c3RtZW50IGluIG5ldCBpbmNvbWUuIFVuZGVyIHRoZSBjdXJyZW50IHJhdGUgbWV0aG9kIGl0IGdvZXMgdG8gT0NJLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIzIjogeyJhbnMiOiAwLCAidGFnIjogIk1PIExPUyA1IMK3IFRyYW5zbGF0aW5nIHRoZSBzdGF0ZW1lbnRzOiBUaGUgdGVtcG9yYWwgbWV0aG9kOiByZW1lYXN1cmVtZW50IGdhaW4gb3IgbG9zcyIsICJ0cmFwcyI6IFsiIiwgIm5ldCBhc3NldHMiLCAiT0NJIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gTW9uZXRhcnkgYXNzZXRzOiBjYXNoIDUwICsgcmVjZWl2YWJsZXMgMTAwID0gMTUwLiBNb25ldGFyeSBsaWFiaWxpdGllczogcGF5YWJsZXMgODAgKyBkZWJ0IDIyMCA9IDMwMC4gTmV0IG1vbmV0YXJ5IGxpYWJpbGl0aWVzOiAkMTUwIG1pbGxpb24uIERvbGxhciBsaWFiaWxpdGllcyBzaHJpbmsgaW4gcG91bmRzIGFzIHRoZSBkb2xsYXIgd2Vha2Vucywgc28gdGhlIHJlc3VsdCBpcyA8Yj5hIGdhaW4sIGluIG5ldCBpbmNvbWU8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIG5ldCBhc3NldHMgZXhwb3N1cmUuIFVuZGVyIHRoZSB0ZW1wb3JhbCBtZXRob2Qgb25seSB0aGUgbW9uZXRhcnkgaXRlbXMgYXJlIGV4cG9zZWQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgcHV0cyB0aGUgcmVtZWFzdXJlbWVudCByZXN1bHQgaW4gT0NJLiBVbmRlciB0aGUgdGVtcG9yYWwgbWV0aG9kIGl0IGdvZXMgdGhyb3VnaCBuZXQgaW5jb21lLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA1MCBbK10gMTAwIFviiJJdIDgwIFviiJJdIDIyMCBbPV0g4oaSIOKIkjE1MCJ9LCAiMjQiOiB7ImFucyI6IDAsICJ0YWciOiAiTU8gTE9TIDYgwrcgRWZmZWN0cyBvbiBzdGF0ZW1lbnRzIGFuZCByYXRpb3M6IFdoYXQgZWFjaCBtZXRob2QgZG9lcyB0byByYXRpb3MiLCAidHJhcHMiOiBbIiIsICJzYW1lIHJhdGUiLCAic3dhcHBlZCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIEN1cnJlbnQgcmF0ZSBtZXRob2Q6IGV2ZXJ5IGxpbmUgYXQgMC43NSwgc28gdGhlIHJhdGlvIHN0YXlzIGF0IGl0cyBkb2xsYXIgdmFsdWUsIDMwMCDDtyA4MCA9IDMuNzUuIFRlbXBvcmFsIG1ldGhvZDogaW52ZW50b3J5IGF0IGl0cyBoaXN0b3JpY2FsIDAuNzcuICgxNTAgw5cgMC43NSArIDE1MCDDlyAwLjc3KSDDtyAoODAgw5cgMC43NSkgPSAyMjggw7cgNjAgPSA8Yj4zLjgwPC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmFuc2xhdGVzIGludmVudG9yeSBhdCB0aGUgY2xvc2luZyByYXRlIHVuZGVyIHRoZSB0ZW1wb3JhbCBtZXRob2QgdG9vLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN3YXBzIHRoZSBtZXRob2RzLiBUaGUgY3VycmVudCByYXRlIG1ldGhvZCBrZWVwcyB0aGUgZG9sbGFyIHJhdGlvOyB0aGUgdGVtcG9yYWwgbWV0aG9kIG1vdmVzIGl0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAxNTAgW8OXXSAuNzUgWytdIDE1MCBbw5ddIC43NyBbPV0g4oaSIDIyODsgODAgW8OXXSAuNzUgWz1dIOKGkiA2MDsgMjI4IFvDt10gNjAgWz1dIOKGkiAzLjgwIChBT1MgbW9kZSkifSwgIjI1IjogeyJhbnMiOiAxLCAidGFnIjogIk1PIExPUyA3IMK3IEh5cGVyaW5mbGF0aW9uYXJ5IGVjb25vbWllczogSHlwZXJpbmZsYXRpb246IElGUlMgYW5kIFVTIEdBQVAiLCAidHJhcHMiOiBbIm5vdCByZXN0YXRlZCIsICIiLCAiVVMgR0FBUCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyYW5zbGF0ZXMgdGhlIGhpc3RvcmljYWwgY29zdCBhdCB0aGUgY2xvc2luZyByYXRlIHdpdGhvdXQgcmVzdGF0aW5nIGl0IGZvciBpbmZsYXRpb24gZmlyc3QuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHJlc3RhdGUgdGhlIGxhbmQgZm9yIHRoZSBwcmljZSBpbmRleDogMSwwMDAgw5cgMjUwIMO3IDEwMCA9IE1SViAyLDUwMCBtaWxsaW9uLiBUcmFuc2xhdGUgYXQgdGhlIGNsb3NpbmcgcmF0ZTogMiw1MDAgw5cgMC4wMjAgPSA8Yj7CozUwIG1pbGxpb248L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIGhpc3RvcmljYWwgcmF0ZSwgYXMgdGhlIHRlbXBvcmFsIG1ldGhvZCBkb2VzIHVuZGVyIFVTIEdBQVAsIHJhdGhlciB0aGFuIElGUlMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwMDAgW8OXXSAyNTAgW8O3XSAxMDAgW8OXXSAuMDIgWz1dIOKGkiA1MCJ9LCAiMjYiOiB7ImFucyI6IDIsICJ0YWciOiAiTU8gTE9TIDcgwrcgSHlwZXJpbmZsYXRpb25hcnkgZWNvbm9taWVzOiBIeXBlcmluZmxhdGlvbjogSUZSUyBhbmQgVVMgR0FBUCIsICJ0cmFwcyI6IFsid3JvbmcgYmFzZSIsICJzaWduIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IG1lYXN1cmVzIHRoZSByaXNlIGFnYWluc3QgdGhlIGNsb3NpbmcgaW5kZXgsIDEg4oiSIDIwMCDDtyAyNTAgPSAyMCUsIGluc3RlYWQgb2YgdGhlIG9wZW5pbmcgb25lLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHRyZWF0cyB0aGUgcG9zaXRpb24gYXMgYSBnYWluLiBOZXQgbW9uZXRhcnkgbGlhYmlsaXRpZXMgZ2FpbiBpbiBpbmZsYXRpb247IG5ldCBtb25ldGFyeSBhc3NldHMgbG9zZS4iLCAiQyBpcyBjb3JyZWN0LiBQcmljZXMgcm9zZSBieSAyNTAgw7cgMjAwIOKIkiAxID0gMjUlIGR1cmluZyB0aGUgeWVhci4gSG9sZGluZyBNUlYgNDAwIG1pbGxpb24gb2YgbmV0IG1vbmV0YXJ5IGFzc2V0cyBsb3NlcyA0MDAgw5cgMjUlID0gPGI+TVJWIDEwMCBtaWxsaW9uPC9iPiBvZiBwdXJjaGFzaW5nIHBvd2VyLCBhIGxvc3MgaW4gbmV0IGluY29tZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMjUwIFvDt10gMjAwIFviiJJdIDEgWz1dIFvDl10gNDAwIFs9XSDihpIgMTAwIn0sICIyNyI6IHsiYW5zIjogMCwgInRhZyI6ICJNTyBMT1MgOCDCtyBUaGUgZWZmZWN0aXZlIHRheCByYXRlOiBUaGUgZWZmZWN0aXZlIHRheCByYXRlIG9mIGEgbXVsdGluYXRpb25hbCIsICJ0cmFwcyI6IFsiIiwgInNpbXBsZSBhdmVyYWdlIiwgImhvbWUgcmF0ZSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIFRheCA9IDYwIMOXIDI1JSArIDMwIMOXIDEyLjUlICsgMTAgw5cgMzAlID0gMTUuMDAgKyAzLjc1ICsgMy4wMCA9IMKjMjEuNzUgbWlsbGlvbi4gRWZmZWN0aXZlIHJhdGUgPSAyMS43NSDDtyAxMDAgPSA8Yj4yMS43NSU8L2I+LiBBIHNoaWZ0IG9mIHByb2ZpdCB0b3dhcmRzIElyZWxhbmQgd291bGQgbG93ZXIgaXQuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXZlcmFnZXMgdGhlIHRocmVlIHJhdGVzIHdpdGhvdXQgd2VpZ2h0aW5nIHRoZW0gYnkgaW5jb21lLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIFVLIHJhdGUgZm9yIGFsbCB0aGUgaW5jb21lLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA2MCBbw5ddIC4yNSBbK10gMzAgW8OXXSAuMTI1IFsrXSAxMCBbw5ddIC4zIFs9XSDihpIgMjEuNzUgKEFPUyBtb2RlKSJ9LCAiMjgiOiB7ImFucyI6IDIsICJ0YWciOiAiTU8gTE9TIDkgwrcgQ29tcG9uZW50cyBvZiBzYWxlcyBncm93dGg6IENvbXBvbmVudHMgb2Ygc2FsZXMgZ3Jvd3RoIiwgInRyYXBzIjogWyJzaWduIiwgInNpZ25zIHN3YXBwZWQiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgc3VidHJhY3RzIHRoZSBjdXJyZW5jeSBlZmZlY3QgaW5zdGVhZCBvZiBhZGRpbmcgaXQgYmFjay4gQ3VycmVuY3kgdG9vayBncm93dGggYXdheSwgc28gb3JnYW5pYyBncm93dGggaXMgaGlnaGVyIHRoYW4gcmVwb3J0ZWQuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYWRkcyB0aGUgYWNxdWlzaXRpb25zIGFuZCB0YWtlcyB0aGUgY3VycmVuY3kgZWZmZWN0IG9mZiBhZ2Fpbi4iLCAiQyBpcyBjb3JyZWN0LiA4JSA9IG9yZ2FuaWMgKyAzJSDiiJIgNSUuIE9yZ2FuaWMgZ3Jvd3RoID0gOCDiiJIgMyArIDUgPSA8Yj4xMCU8L2I+OiB0aGUgdW5kZXJseWluZyBidXNpbmVzcyBncmV3IGZhc3RlciB0aGFuIHRoZSByZXBvcnRlZCBmaWd1cmUgc3VnZ2VzdHMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDggW+KIkl0gMyBbK10gNSBbPV0g4oaSIDEwIn0sICIyOSI6IHsiYW5zIjogMCwgInRhZyI6ICJGTiBMT1MgMiDCtyBGaW5hbmNpYWwgcmVndWxhdGlvbjogQ2FwaXRhbCBhZGVxdWFjeTogdGllcnMgYW5kIHJhdGlvcyIsICJ0cmFwcyI6IFsiIiwgIlRpZXIgMSIsICJubyBkZWR1Y3Rpb25zIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gQ0VUMSA9IDQuMCArIDYuNSDiiJIgMC41IOKIkiAxLjAg4oiSIDAuNCDiiJIgMC4xID0gwqM4LjUgYmlsbGlvbi4gQ0VUMSByYXRpbyA9IDguNSDDtyAxMDAgPSA8Yj44LjUlPC9iPiwgYWJvdmUgdGhlIDcuMCUgd2l0aCB0aGUgYnVmZmVyLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGFkZHMgdGhlIEFkZGl0aW9uYWwgVGllciAxIGluc3RydW1lbnRzLiBUaGV5IGNvdW50IGluIFRpZXIgMSwgbm90IGluIENFVDEuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbGVhdmVzIG91dCB0aGUgZGVkdWN0aW9ucyBmb3IgZ29vZHdpbGwsIGludGFuZ2libGVzIGFuZCBkZWZlcnJlZCB0YXggYXNzZXRzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA0IFsrXSA2LjUgW+KIkl0gLjUgW+KIkl0gMSBb4oiSXSAuNCBb4oiSXSAuMSBbPV0g4oaSIDguNTsgW8O3XSAxMDAgWz1dIOKGkiAwLjA4NSJ9LCAiMzAiOiB7ImFucyI6IDIsICJ0YWciOiAiRk4gTE9TIDIgwrcgRmluYW5jaWFsIHJlZ3VsYXRpb246IENhcGl0YWwgYWRlcXVhY3k6IHRpZXJzIGFuZCByYXRpb3MiLCAidHJhcHMiOiBbIkNFVDEiLCAiQ0VUMSBvbmx5IGNoZWNrZWQiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXNzdW1lcyB0aGUgYnV5YmFjayB0YWtlcyBDRVQxIGJlbG93IGl0cyA3LjAlIHJlcXVpcmVtZW50LiBBdCA3LjMlIGl0IHN0aWxsIGNsZWFycyBpdDsgdGhlIHNob3J0ZmFsbCBpcyBpbiBUaWVyIDEuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgc3RvcHMgYWZ0ZXIgY2hlY2tpbmcgQ0VUMS4gVGllciAxIG9mIDguMyUgaXMgYmVsb3cgdGhlIDguNSUgaXQgbmVlZHMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIENFVDEgZmFsbHMgdG8gOC41IOKIkiAxLjIgPSA3LjMsIGEgcmF0aW8gb2YgNy4zJTogYWJvdmUgNy4wJS4gVGllciAxID0gNy4zICsgMS4wID0gOC4zLCBvciA4LjMlOiBiZWxvdyA4LjUlLiBUb3RhbCBjYXBpdGFsID0gOC4zICsgMi41ID0gMTAuOCwgb3IgMTAuOCU6IGFib3ZlIDEwLjUlLiBPbmx5IDxiPnRoZSBUaWVyIDEgcmF0aW88L2I+IGZhbGxzIHNob3J0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiA4LjUgW+KIkl0gMS4yIFs9XSDihpIgNy4zOyBbK10gMSBbPV0g4oaSIDguMzsgWytdIDIuNSBbPV0g4oaSIDEwLjgifSwgIjMxIjogeyJhbnMiOiAxLCAidGFnIjogIkZOIExPUyAyIMK3IEZpbmFuY2lhbCByZWd1bGF0aW9uOiBMaXF1aWRpdHkgYW5kIHN0YWJsZSBmdW5kaW5nOiBMQ1IgYW5kIE5TRlIiLCAidHJhcHMiOiBbInN3YXBwZWQiLCAiIiwgImNsb3NlIGVub3VnaCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN3YXBzIHRoZSByZXN1bHRzOiB0aGUgTENSIGlzIHRoZSBvbmUgYmVsb3cgMTAwJS4iLCAiQiBpcyBjb3JyZWN0LiBMQ1IgPSBoaWdoLXF1YWxpdHkgbGlxdWlkIGFzc2V0cyDDtyAzMC1kYXkgbmV0IGNhc2ggb3V0Zmxvd3MgPSAyNCDDtyAyNSA9IDk2JSwgYmVsb3cgMTAwJS4gTlNGUiA9IGF2YWlsYWJsZSDDtyByZXF1aXJlZCBzdGFibGUgZnVuZGluZyA9IDEwNCDDtyAxMDAgPSAxMDQlLCBhYm92ZSAxMDAlLiBJdCBtZWV0cyA8Yj50aGUgTlNGUiBvbmx5PC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB0cmVhdHMgOTYlIGFzIHBhc3NpbmcuIFRoZSBMQ1IgbWluaW11bSBpcyAxMDAlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAyNCBbw7ddIDI1IFs9XSDihpIgMC45NjsgMTA0IFvDt10gMTAwIFs9XSDihpIgMS4wNCJ9LCAiMzIiOiB7ImFucyI6IDEsICJ0YWciOiAiRk4gTE9TIDYgwrcgQW5hbHl6aW5nIGFuIGluc3VyYW5jZSBjb21wYW55OiBQcm9wZXJ0eSBhbmQgY2FzdWFsdHk6IHRoZSBjb21iaW5lZCByYXRpbyIsICJ0cmFwcyI6IFsiZGl2aWRlbmRzIGxlZnQgb3V0IiwgIiIsICJvbmUgYmFzZSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN0b3BzIGF0IHRoZSBjb21iaW5lZCByYXRpbyBhbmQgbGVhdmVzIG91dCB0aGUgcG9saWN5aG9sZGVyIGRpdmlkZW5kcy4iLCAiQiBpcyBjb3JyZWN0LiBMb3NzIGFuZCBMQUUgcmF0aW8gPSAxLDQ2MCDDtyAyLDAwMCA9IDczLjAlLiBFeHBlbnNlIHJhdGlvID0gNTgwIMO3IDIsMTAwID0gMjcuNiUuIENvbWJpbmVkID0gMTAwLjYlLiBBZGQgZGl2aWRlbmRzIG9mIDIwIMO3IDIsMDAwID0gMS4wJTogPGI+MTAxLjYlPC9iPi4gQWJvdmUgMTAwJSwgc28gdW5kZXJ3cml0aW5nIGxvc3QgbW9uZXkgYmVmb3JlIGludmVzdG1lbnQgaW5jb21lLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IGRpdmlkZXMgdGhlIHVuZGVyd3JpdGluZyBleHBlbnNlcyBieSBwcmVtaXVtcyBlYXJuZWQuIFRoZSBleHBlbnNlIHJhdGlvIHVzZXMgcHJlbWl1bXMgd3JpdHRlbi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTMwMCBbK10gMTYwIFs9XSBbw7ddIDIwMDAgWz1dIOKGkiAwLjczMDsgNTgwIFvDt10gMjEwMCBbPV0g4oaSIDAuMjc2MjsgMjAgW8O3XSAyMDAwIFs9XSDihpIgMC4wMTAifX19';
+const CFG = { key: 'fsamock-official-v1', mins: 96 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
