@@ -1,0 +1,1293 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.457
+Integration of Financial Statement Analysis Techniques, LOS 3: exam cases.
+
+2
+00:00:06.077 --> 00:00:09.752
+The LOS: evaluate the quality of a company’s financial data
+
+3
+00:00:09.752 --> 00:00:13.489
+and recommend appropriate adjustments to improve quality and
+
+4
+00:00:13.489 --> 00:00:17.413
+comparability with similar companies, including adjustments for
+
+5
+00:00:17.413 --> 00:00:21.275
+differences in accounting standards, methods, and assumptions.
+
+6
+00:00:21.894 --> 00:00:26.513
+In plain words: put every company on one basis before comparing them.
+
+7
+00:00:26.513 --> 00:00:30.729
+Move LIFO to FIFO, put depreciation on the peers’ useful lives,
+
+8
+00:00:30.729 --> 00:00:33.674
+treat capitalised interest and interest paid
+
+9
+00:00:33.674 --> 00:00:36.886
+the way the peers do, then recompute the ratios.
+
+10
+00:00:37.506 --> 00:00:42.190
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+11
+00:00:42.190 --> 00:00:46.939
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+12
+00:00:46.939 --> 00:00:51.818
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+13
+00:00:53.788 --> 00:00:54.737
+LIFO to FIFO.
+
+14
+00:00:54.737 --> 00:00:58.240
+Inventory takes all of it; COGS only the change.
+
+15
+00:00:58.860 --> 00:00:59.698
+Useful lives.
+
+16
+00:00:59.698 --> 00:01:02.149
+EBIT is pre-tax: the whole difference.
+
+17
+00:01:02.769 --> 00:01:04.539
+Cash flow classification.
+
+18
+00:01:04.539 --> 00:01:06.309
+Total cash never changes.
+
+19
+00:01:07.479 --> 00:01:13.090
+A rising LIFO reserve means FIFO COGS is lower and the FIFO margin higher.
+
+20
+00:01:13.090 --> 00:01:16.579
+To remember it: Rising reserve, rising margin.
+
+21
+00:01:17.199 --> 00:01:22.332
+Current assets rise by the whole reserve, so the FIFO current ratio is higher.
+
+22
+00:01:22.332 --> 00:01:25.623
+To remember it: Inventory takes the whole reserve.
+
+23
+00:01:26.243 --> 00:01:28.831
+A longer useful life than peers’ flatters
+
+24
+00:01:28.831 --> 00:01:31.672
+EBIT by the whole difference in depreciation.
+
+25
+00:01:31.672 --> 00:01:34.450
+To remember it: Longer life, smaller charge.
+
+26
+00:01:35.070 --> 00:01:38.507
+Moving capitalised interest into operating lowers
+
+27
+00:01:38.507 --> 00:01:42.154
+CFO and capex together; free cash flow is unchanged.
+
+28
+00:01:42.154 --> 00:01:45.030
+To remember it: Same cash, different box.
+
+29
+00:01:46.200 --> 00:01:50.641
+When it says “on a FIFO basis”: Inventory + reserve;
+
+30
+00:01:50.641 --> 00:01:54.228
+COGS − change; equity + reserve × (1 − t).
+
+31
+00:01:54.848 --> 00:01:58.759
+When it says “on the peers’ basis”: Undo each choice, then recompute.
+
+32
+00:01:59.379 --> 00:02:03.482
+When it says “adjusted CFO”: Move each item to where the peers show it.
+
+33
+00:02:04.102 --> 00:02:07.223
+When it says “margin”: Adjust the numerator, keep revenue.
+
+34
+00:02:08.393 --> 00:02:10.572
+LOS 2: spotting the choices.
+
+35
+00:02:11.192 --> 00:02:14.793
+Level I FSA: LIFO, FIFO and depreciation.
+
+36
+00:02:15.413 --> 00:02:18.861
+Evaluating Quality LOS 9: underlying CFO.
+
+37
+00:02:19.481 --> 00:02:22.178
+LOS 5: balance sheet modifications.
+
+38
+00:02:23.348 --> 00:02:25.189
+Case 1: Borrowdale Metals.
+
+39
+00:02:25.189 --> 00:02:29.223
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+40
+00:02:29.843 --> 00:02:32.810
+Read the four questions first, so you know what to hunt for.
+
+41
+00:02:33.430 --> 00:02:37.056
+Then read the case once, marking the numbers each question needs.
+
+42
+00:02:37.676 --> 00:02:39.578
+Budget 3 minutes a question.
+
+43
+00:02:39.578 --> 00:02:44.267
+A long calculation can take 4; a concept question should take 1 or 2.
+
+44
+00:02:44.887 --> 00:02:46.208
+Stuck after 4 minutes?
+
+45
+00:02:46.208 --> 00:02:48.250
+Pick your best answer and move on.
+
+46
+00:02:48.250 --> 00:02:50.593
+There is no penalty for a wrong answer.
+
+47
+00:02:51.763 --> 00:02:53.040
+Borrowdale Metals.
+
+48
+00:02:53.040 --> 00:02:58.787
+LIFO to FIFO: cost of goods sold, the gross margin, equity and the current ratio.
+
+49
+00:02:59.407 --> 00:03:00.757
+Read the whole case now.
+
+50
+00:03:00.757 --> 00:03:03.459
+Pause the video if you need longer on this page.
+
+51
+00:03:06.129 --> 00:03:07.522
+And the four questions.
+
+52
+00:03:07.522 --> 00:03:10.915
+Do them now, at exam pace: about 12 minutes for the set.
+
+53
+00:03:12.085 --> 00:03:15.692
+Here is the whole case and all four questions on one screen.
+
+54
+00:03:15.692 --> 00:03:18.396
+Pause the video now and do them at exam pace.
+
+55
+00:03:18.396 --> 00:03:22.423
+Write down your answers, and how sure you are, before you carry on.
+
+56
+00:03:27.043 --> 00:03:27.315
+Done?
+
+57
+00:03:27.315 --> 00:03:30.907
+Let's go through it together, the way you'd tackle it in the exam.
+
+58
+00:03:32.377 --> 00:03:34.042
+Let's read the case together.
+
+59
+00:03:34.042 --> 00:03:37.661
+As we go, I'll mark what matters, and which question it is for.
+
+60
+00:03:38.681 --> 00:03:42.311
+Paragraph 2: inventory, COGS, revenue and the reserve.
+
+61
+00:03:43.231 --> 00:03:45.968
+Paragraph 3: equity and the current position.
+
+62
+00:03:46.888 --> 00:03:48.544
+That is everything we need.
+
+63
+00:03:48.544 --> 00:03:50.139
+Now, question by question.
+
+64
+00:03:51.709 --> 00:03:53.154
+Question 1.
+
+65
+00:03:53.154 --> 00:04:03.922
+On a FIFO basis, Borrowdale’s cost of goods sold is closest to: A, $7,840 million.
+
+66
+00:04:03.922 --> 00:04:06.286
+B, $7,540 million.
+
+67
+00:04:06.286 --> 00:04:08.650
+C, $7,760 million.
+
+68
+00:04:09.270 --> 00:04:10.931
+So what is it really asking?
+
+69
+00:04:10.931 --> 00:04:13.303
+COGS moves by the change in the reserve.
+
+70
+00:04:13.923 --> 00:04:14.963
+Where do we look?
+
+71
+00:04:14.963 --> 00:04:15.697
+Paragraph 2.
+
+72
+00:04:16.317 --> 00:04:17.785
+So, the numbers we need.
+
+73
+00:04:18.405 --> 00:04:22.243
+COGS: $7,800m, from paragraph 2.
+
+74
+00:04:22.863 --> 00:04:27.520
+Reserve: 220 → 260, from paragraph 2.
+
+75
+00:04:28.690 --> 00:04:29.633
+The formula.
+
+76
+00:04:29.633 --> 00:04:34.426
+FIFO COGS = LIFO COGS − (ending reserve − beginning reserve).
+
+77
+00:04:34.426 --> 00:04:37.176
+And our numbers are right under it.
+
+78
+00:04:37.796 --> 00:04:38.658
+Your turn first.
+
+79
+00:04:38.658 --> 00:04:42.753
+Have a go with these numbers, then press play and we will check it together.
+
+80
+00:04:45.873 --> 00:04:47.337
+Right, here's how I'd work it.
+
+81
+00:04:48.157 --> 00:04:50.213
+First, the reserve rose by 40.
+
+82
+00:04:50.833 --> 00:04:57.465
+Then, 7,800 − 40 = $7,760 million
+
+83
+00:04:58.635 --> 00:04:59.869
+Which one would you pick?
+
+84
+00:04:59.869 --> 00:05:01.497
+Let us check each option in turn.
+
+85
+00:05:03.317 --> 00:05:08.069
+A is incorrect because $7,840 million adds the change;
+
+86
+00:05:08.069 --> 00:05:11.501
+a rising reserve makes FIFO COGS lower.
+
+87
+00:05:12.121 --> 00:05:16.244
+B is incorrect because $7,540 million subtracts
+
+88
+00:05:16.244 --> 00:05:20.718
+the whole reserve; only the change belongs in COGS.
+
+89
+00:05:21.338 --> 00:05:30.256
+C is correct because LIFO COGS of 7,800 less the 40 rise in the reserve is 7,760.
+
+90
+00:05:30.876 --> 00:05:32.146
+So the answer is C.
+
+91
+00:05:32.766 --> 00:05:35.053
+Remember it: COGS takes only the change.
+
+92
+00:05:35.673 --> 00:05:37.032
+Time: 30 seconds.
+
+93
+00:05:38.802 --> 00:05:40.204
+Question 2.
+
+94
+00:05:40.204 --> 00:05:48.738
+On a FIFO basis, Borrowdale’s gross margin is closest to: A, 25.0%.
+
+95
+00:05:48.738 --> 00:05:49.884
+B, 25.4%.
+
+96
+00:05:49.884 --> 00:05:51.031
+C, 27.5%.
+
+97
+00:05:51.651 --> 00:05:53.467
+So what is it really asking?
+
+98
+00:05:53.467 --> 00:05:54.634
+Use the FIFO COGS.
+
+99
+00:05:55.254 --> 00:05:56.255
+Where do we look?
+
+100
+00:05:56.255 --> 00:05:58.786
+Paragraph 2, and your answer to Question 1.
+
+101
+00:05:59.406 --> 00:06:00.874
+So, the numbers we need.
+
+102
+00:06:01.494 --> 00:06:05.335
+Revenue: $10,400m, from paragraph 2.
+
+103
+00:06:05.955 --> 00:06:10.347
+FIFO COGS: 7,760, from Question 1.
+
+104
+00:06:11.517 --> 00:06:12.471
+The formula.
+
+105
+00:06:12.471 --> 00:06:15.812
+Gross margin = (revenue − COGS) ÷ revenue.
+
+106
+00:06:15.812 --> 00:06:18.595
+And our numbers are right under it.
+
+107
+00:06:19.215 --> 00:06:20.077
+Your turn first.
+
+108
+00:06:20.077 --> 00:06:24.172
+Have a go with these numbers, then press play and we will check it together.
+
+109
+00:06:27.292 --> 00:06:28.756
+Right, here's how I'd work it.
+
+110
+00:06:29.576 --> 00:06:36.635
+First, 10,400 − 7,760 = 2,640.
+
+111
+00:06:37.255 --> 00:06:46.999
+Then, 2,640 ÷ 10,400 = 25.4%, against 25.0% on LIFO.
+
+112
+00:06:48.169 --> 00:06:49.403
+Which one would you pick?
+
+113
+00:06:49.403 --> 00:06:51.031
+Let us check each option in turn.
+
+114
+00:06:52.851 --> 00:06:56.747
+A is incorrect because 25.0% is the LIFO margin.
+
+115
+00:06:57.367 --> 00:07:07.023
+B is correct because FIFO gross profit of 2,640 over revenue of 10,400 is 25.4%.
+
+116
+00:07:07.643 --> 00:07:13.341
+C is incorrect because 27.5% uses COGS less the whole reserve.
+
+117
+00:07:13.961 --> 00:07:15.265
+So the answer is B.
+
+118
+00:07:15.885 --> 00:07:18.697
+Remember it: Rising reserve, rising margin.
+
+119
+00:07:19.317 --> 00:07:20.676
+Time: 30 seconds.
+
+120
+00:07:22.446 --> 00:07:23.959
+Question 3.
+
+121
+00:07:23.959 --> 00:07:33.861
+On a FIFO basis, Borrowdale’s equity is closest to: A, $4,405.4 million.
+
+122
+00:07:33.861 --> 00:07:36.612
+B, $4,460.0 million.
+
+123
+00:07:36.612 --> 00:07:39.363
+C, $4,254.6 million.
+
+124
+00:07:39.983 --> 00:07:41.666
+So what is it really asking?
+
+125
+00:07:41.666 --> 00:07:43.890
+The owners get the reserve after tax.
+
+126
+00:07:44.510 --> 00:07:45.561
+Where do we look?
+
+127
+00:07:45.561 --> 00:07:46.737
+Paragraphs 2 and 3.
+
+128
+00:07:47.357 --> 00:07:48.825
+So, the numbers we need.
+
+129
+00:07:49.445 --> 00:07:53.223
+Equity: $4,200m, from paragraph 3.
+
+130
+00:07:53.843 --> 00:07:58.178
+Reserve, tax: 260, 21%, from paragraph 2.
+
+131
+00:07:59.348 --> 00:08:00.304
+The formula.
+
+132
+00:08:00.304 --> 00:08:03.573
+FIFO equity = equity + reserve × (1 − t).
+
+133
+00:08:03.573 --> 00:08:06.362
+And our numbers are right under it.
+
+134
+00:08:06.982 --> 00:08:07.844
+Your turn first.
+
+135
+00:08:07.844 --> 00:08:11.939
+Have a go with these numbers, then press play and we will check it together.
+
+136
+00:08:15.059 --> 00:08:16.523
+Right, here's how I'd work it.
+
+137
+00:08:17.343 --> 00:08:30.185
+First, 260 × 0.79 = 205.4 to equity; 260 × 0.21 = 54.6 to deferred tax.
+
+138
+00:08:30.805 --> 00:08:38.884
+Then, 4,200 + 205.4 = $4,405.4 million
+
+139
+00:08:40.054 --> 00:08:41.288
+Which one would you pick?
+
+140
+00:08:41.288 --> 00:08:42.916
+Let us check each option in turn.
+
+141
+00:08:44.736 --> 00:08:50.992
+A is correct because equity rises by the ending
+
+142
+00:08:50.992 --> 00:08:57.381
+reserve after tax: 4,200 + 260 × 0.79 = 4,405.4.
+
+143
+00:08:58.001 --> 00:09:04.825
+B is incorrect because $4,460 million adds the whole reserve, ignoring tax.
+
+144
+00:09:05.445 --> 00:09:12.490
+C is incorrect because $4,254.6 million adds only the tax part.
+
+145
+00:09:13.110 --> 00:09:14.369
+So the answer is A.
+
+146
+00:09:14.989 --> 00:09:18.484
+Remember it: Owners get (1 − t), the taxman t.
+
+147
+00:09:19.104 --> 00:09:20.464
+Time: 30 seconds.
+
+148
+00:09:22.234 --> 00:09:23.425
+Question 4.
+
+149
+00:09:23.425 --> 00:09:30.680
+On a FIFO basis, Borrowdale’s current ratio is closest to: A, 1.50.
+
+150
+00:09:30.680 --> 00:09:31.547
+B, 1.60.
+
+151
+00:09:31.547 --> 00:09:32.413
+C, 1.63.
+
+152
+00:09:33.033 --> 00:09:34.687
+So what is it really asking?
+
+153
+00:09:34.687 --> 00:09:37.109
+Current assets rise by the whole reserve.
+
+154
+00:09:37.729 --> 00:09:38.803
+Where do we look?
+
+155
+00:09:38.803 --> 00:09:39.561
+Paragraph 3.
+
+156
+00:09:40.181 --> 00:09:41.649
+So, the numbers we need.
+
+157
+00:09:42.269 --> 00:09:47.148
+Current assets, liabilities: 3,000 and 2,000, from paragraph 3.
+
+158
+00:09:48.318 --> 00:09:49.137
+The formula.
+
+159
+00:09:49.137 --> 00:09:52.346
+FIFO current assets = current assets + reserve.
+
+160
+00:09:52.346 --> 00:09:54.735
+And our numbers are right under it.
+
+161
+00:09:55.355 --> 00:09:56.217
+Your turn first.
+
+162
+00:09:56.217 --> 00:10:00.312
+Have a go with these numbers, then press play and we will check it together.
+
+163
+00:10:03.432 --> 00:10:04.895
+Right, here's how I'd work it.
+
+164
+00:10:05.715 --> 00:10:13.545
+First, 3,000 + 260 = 3,260; current liabilities stay 2,000.
+
+165
+00:10:14.165 --> 00:10:20.122
+Then, 3,260 ÷ 2,000 = 1.63
+
+166
+00:10:21.292 --> 00:10:22.526
+Which one would you pick?
+
+167
+00:10:22.526 --> 00:10:24.154
+Let us check each option in turn.
+
+168
+00:10:25.974 --> 00:10:29.720
+A is incorrect because 1.50 is the LIFO ratio.
+
+169
+00:10:30.340 --> 00:10:33.560
+B is incorrect because 1.60 adds only the
+
+170
+00:10:33.560 --> 00:10:37.328
+after-tax reserve; inventory rises by all of it.
+
+171
+00:10:37.948 --> 00:10:48.530
+C is correct because inventory rises by the full 260, so 3,260 ÷ 2,000 = 1.63.
+
+172
+00:10:49.150 --> 00:10:50.420
+So the answer is C.
+
+173
+00:10:51.040 --> 00:10:53.709
+Remember it: Inventory takes the whole reserve.
+
+174
+00:10:54.328 --> 00:10:55.688
+Time: 30 seconds.
+
+175
+00:10:57.458 --> 00:10:58.244
+That's case 1.
+
+176
+00:10:58.244 --> 00:11:00.098
+Check your answers against these.
+
+177
+00:11:00.718 --> 00:11:02.247
+Here is what this case trained.
+
+178
+00:11:04.417 --> 00:11:06.089
+Case 2: Wasdale Retail.
+
+179
+00:11:06.089 --> 00:11:10.231
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+180
+00:11:10.851 --> 00:11:14.665
+Same routine: questions first, then the case, 3 minutes a question.
+
+181
+00:11:15.835 --> 00:11:16.912
+Wasdale Retail.
+
+182
+00:11:16.912 --> 00:11:20.504
+Useful lives, the margin, CFO on the peers’ basis,
+
+183
+00:11:20.504 --> 00:11:22.946
+and a statement on free cash flow.
+
+184
+00:11:23.566 --> 00:11:24.917
+Read the whole case now.
+
+185
+00:11:24.917 --> 00:11:27.618
+Pause the video if you need longer on this page.
+
+186
+00:11:30.288 --> 00:11:31.682
+And the four questions.
+
+187
+00:11:31.682 --> 00:11:35.075
+Do them now, at exam pace: about 12 minutes for the set.
+
+188
+00:11:36.245 --> 00:11:39.851
+Here is the whole case and all four questions on one screen.
+
+189
+00:11:39.851 --> 00:11:42.556
+Pause the video now and do them at exam pace.
+
+190
+00:11:42.556 --> 00:11:46.583
+Write down your answers, and how sure you are, before you carry on.
+
+191
+00:11:51.203 --> 00:11:51.475
+Done?
+
+192
+00:11:51.475 --> 00:11:55.066
+Let's go through it together, the way you'd tackle it in the exam.
+
+193
+00:11:56.536 --> 00:11:58.202
+Let's read the case together.
+
+194
+00:11:58.202 --> 00:12:01.821
+As we go, I'll mark what matters, and which question it is for.
+
+195
+00:12:02.841 --> 00:12:05.788
+Paragraph 2: a longer useful life than peers.
+
+196
+00:12:06.708 --> 00:12:10.169
+Paragraph 3: two kinds of interest, outside operating.
+
+197
+00:12:11.089 --> 00:12:13.237
+Paragraph 4: a statement to test.
+
+198
+00:12:14.157 --> 00:12:15.813
+That is everything we need.
+
+199
+00:12:15.813 --> 00:12:17.408
+Now, question by question.
+
+200
+00:12:18.978 --> 00:12:20.329
+Question 5.
+
+201
+00:12:20.329 --> 00:12:28.557
+On its peers’ basis, Wasdale’s EBIT is closest to: A, $930 million.
+
+202
+00:12:28.557 --> 00:12:30.521
+B, $960 million.
+
+203
+00:12:30.521 --> 00:12:32.486
+C, $630 million.
+
+204
+00:12:33.106 --> 00:12:35.027
+So what is it really asking?
+
+205
+00:12:35.027 --> 00:12:37.497
+Depreciation on 10 years against 14.
+
+206
+00:12:38.117 --> 00:12:39.157
+Where do we look?
+
+207
+00:12:39.157 --> 00:12:39.891
+Paragraph 2.
+
+208
+00:12:40.511 --> 00:12:41.979
+So, the numbers we need.
+
+209
+00:12:42.599 --> 00:12:46.246
+Cost: $4,200m, from paragraph 2.
+
+210
+00:12:46.866 --> 00:12:49.756
+Lives: 14 against 10, from paragraph 2.
+
+211
+00:12:50.376 --> 00:12:54.138
+EBIT: $1,050m, from paragraph 2.
+
+212
+00:12:55.308 --> 00:12:56.644
+The formula.
+
+213
+00:12:56.644 --> 00:13:00.431
+Δ EBIT = −(cost ÷ 10 − cost ÷ 14).
+
+214
+00:13:00.431 --> 00:13:04.329
+And our numbers are right under it.
+
+215
+00:13:04.949 --> 00:13:05.811
+Your turn first.
+
+216
+00:13:05.811 --> 00:13:09.906
+Have a go with these numbers, then press play and we will check it together.
+
+217
+00:13:13.026 --> 00:13:14.489
+Right, here's how I'd work it.
+
+218
+00:13:15.309 --> 00:13:26.957
+First, 4,200 ÷ 10 = 420 against 4,200 ÷ 14 = 300: 120 more depreciation.
+
+219
+00:13:27.577 --> 00:13:33.907
+Then, 1,050 − 120 = $930 million
+
+220
+00:13:35.077 --> 00:13:36.310
+Which one would you pick?
+
+221
+00:13:36.310 --> 00:13:37.939
+Let us check each option in turn.
+
+222
+00:13:39.759 --> 00:13:43.732
+A is correct because depreciation on the peers’
+
+223
+00:13:43.732 --> 00:13:47.537
+10 years is 120 higher, so EBIT falls to 930.
+
+224
+00:13:48.157 --> 00:13:51.758
+B is incorrect because $960 million deducts
+
+225
+00:13:51.758 --> 00:13:55.275
+the after-tax difference; EBIT is pre-tax.
+
+226
+00:13:55.895 --> 00:13:59.448
+C is incorrect because $630 million deducts the
+
+227
+00:13:59.448 --> 00:14:03.000
+whole 10-year charge instead of the difference.
+
+228
+00:14:03.620 --> 00:14:04.879
+So the answer is A.
+
+229
+00:14:05.499 --> 00:14:07.428
+Remember it: EBIT is pre-tax.
+
+230
+00:14:08.048 --> 00:14:09.357
+Time: about a minute.
+
+231
+00:14:11.127 --> 00:14:12.450
+Question 6.
+
+232
+00:14:12.450 --> 00:14:20.507
+On its peers’ basis, Wasdale’s EBIT margin is closest to: A, 15.0%.
+
+233
+00:14:20.507 --> 00:14:21.589
+B, 13.7%.
+
+234
+00:14:21.589 --> 00:14:22.671
+C, 13.3%.
+
+235
+00:14:23.291 --> 00:14:25.106
+So what is it really asking?
+
+236
+00:14:25.106 --> 00:14:26.857
+Adjusted EBIT over revenue.
+
+237
+00:14:27.477 --> 00:14:28.515
+Where do we look?
+
+238
+00:14:28.515 --> 00:14:31.143
+Paragraph 2, and your answer to Question 5.
+
+239
+00:14:31.763 --> 00:14:33.231
+So, the numbers we need.
+
+240
+00:14:33.851 --> 00:14:37.431
+Revenue: $7,000m, from paragraph 2.
+
+241
+00:14:38.051 --> 00:14:41.613
+Adjusted EBIT: 930, from Question 5.
+
+242
+00:14:42.783 --> 00:14:43.742
+The formula.
+
+243
+00:14:43.742 --> 00:14:46.380
+Margin = adjusted EBIT ÷ revenue.
+
+244
+00:14:46.380 --> 00:14:49.178
+And our numbers are right under it.
+
+245
+00:14:49.798 --> 00:14:50.660
+Your turn first.
+
+246
+00:14:50.660 --> 00:14:54.755
+Have a go with these numbers, then press play and we will check it together.
+
+247
+00:14:57.875 --> 00:14:59.339
+Right, here's how I'd work it.
+
+248
+00:15:00.158 --> 00:15:07.792
+930 ÷ 7,000 = 13.3%, against 15.0% reported.
+
+249
+00:15:08.963 --> 00:15:10.196
+Which one would you pick?
+
+250
+00:15:10.196 --> 00:15:11.825
+Let us check each option in turn.
+
+251
+00:15:13.645 --> 00:15:17.329
+A is incorrect because 15.0% is the reported margin.
+
+252
+00:15:17.949 --> 00:15:23.678
+B is incorrect because 13.7% deducts only the after-tax difference.
+
+253
+00:15:24.298 --> 00:15:32.322
+C is correct because adjusted EBIT of 930 over revenue of 7,000 is 13.3%.
+
+254
+00:15:32.942 --> 00:15:34.213
+So the answer is C.
+
+255
+00:15:34.833 --> 00:15:37.528
+Remember it: Adjust the numerator, keep revenue.
+
+256
+00:15:38.148 --> 00:15:39.526
+Time: 20 seconds.
+
+257
+00:15:41.296 --> 00:15:42.698
+Question 7.
+
+258
+00:15:42.698 --> 00:15:51.109
+On its peers’ basis, Wasdale’s CFO is closest to: A, $910 million.
+
+259
+00:15:51.109 --> 00:15:53.148
+B, $892 million.
+
+260
+00:15:53.148 --> 00:15:55.187
+C, $942 million.
+
+261
+00:15:55.807 --> 00:15:57.489
+So what is it really asking?
+
+262
+00:15:57.489 --> 00:15:59.953
+Both kinds of interest go into operating.
+
+263
+00:16:00.573 --> 00:16:01.647
+Where do we look?
+
+264
+00:16:01.647 --> 00:16:02.405
+Paragraph 3.
+
+265
+00:16:03.025 --> 00:16:04.494
+So, the numbers we need.
+
+266
+00:16:05.114 --> 00:16:09.300
+CFO: $960m, from paragraph 3.
+
+267
+00:16:09.920 --> 00:16:14.328
+Interest: 18 capitalised, 50 in financing, from paragraph 3.
+
+268
+00:16:15.498 --> 00:16:16.483
+The formula.
+
+269
+00:16:16.483 --> 00:16:21.901
+Adjusted CFO = CFO − capitalised interest − interest in financing.
+
+270
+00:16:21.901 --> 00:16:24.774
+And our numbers are right under it.
+
+271
+00:16:25.394 --> 00:16:26.256
+Your turn first.
+
+272
+00:16:26.256 --> 00:16:30.351
+Have a go with these numbers, then press play and we will check it together.
+
+273
+00:16:33.471 --> 00:16:34.934
+Right, here's how I'd work it.
+
+274
+00:16:35.754 --> 00:16:39.587
+First, capitalised interest, in investing: −18.
+
+275
+00:16:39.587 --> 00:16:42.278
+Interest paid, in financing: −50.
+
+276
+00:16:42.898 --> 00:16:49.418
+Then, 960 − 18 − 50 = $892 million
+
+277
+00:16:50.588 --> 00:16:51.822
+Which one would you pick?
+
+278
+00:16:51.822 --> 00:16:53.450
+Let us check each option in turn.
+
+279
+00:16:55.270 --> 00:17:00.444
+A is incorrect because $910 million moves only the interest paid.
+
+280
+00:17:01.064 --> 00:17:06.614
+B is correct because moving both the capitalised and the
+
+281
+00:17:06.614 --> 00:17:12.460
+expensed interest into operating gives 960 − 18 − 50 = 892.
+
+282
+00:17:13.080 --> 00:17:19.591
+C is incorrect because $942 million moves only the capitalised interest.
+
+283
+00:17:20.211 --> 00:17:21.515
+So the answer is B.
+
+284
+00:17:22.135 --> 00:17:24.339
+Remember it: Same cash, different box.
+
+285
+00:17:24.959 --> 00:17:26.318
+Time: 30 seconds.
+
+286
+00:17:28.088 --> 00:17:28.880
+Question 8.
+
+287
+00:17:28.880 --> 00:17:32.550
+Bowes’s statement is best described as: A, correct.
+
+288
+00:17:32.550 --> 00:17:37.084
+B, incorrect, because free cash flow falls by only $50 million.
+
+289
+00:17:37.084 --> 00:17:41.402
+C, incorrect, because free cash flow does not change at all.
+
+290
+00:17:42.022 --> 00:17:43.688
+So what is it really asking?
+
+291
+00:17:43.688 --> 00:17:45.652
+Which adjustment moves capex too?
+
+292
+00:17:46.272 --> 00:17:47.330
+Where do we look?
+
+293
+00:17:47.330 --> 00:17:48.077
+Paragraph 4.
+
+294
+00:17:48.697 --> 00:17:50.165
+So, the numbers we need.
+
+295
+00:17:50.785 --> 00:17:54.054
+Statement: both fall by 68, from paragraph 4.
+
+296
+00:17:55.224 --> 00:17:56.302
+The formula.
+
+297
+00:17:56.302 --> 00:17:57.920
+FCF = CFO − capex.
+
+298
+00:17:57.920 --> 00:18:01.065
+And our numbers are right under it.
+
+299
+00:18:01.685 --> 00:18:02.547
+Your turn first.
+
+300
+00:18:02.547 --> 00:18:06.642
+Have a go with these numbers, then press play and we will check it together.
+
+301
+00:18:09.762 --> 00:18:11.225
+Right, here's how I'd work it.
+
+302
+00:18:12.045 --> 00:18:19.913
+First, capitalised interest: CFO −18 and capex −18, so FCF is unchanged by it.
+
+303
+00:18:20.533 --> 00:18:27.970
+Then, interest paid: CFO −50, capex unchanged, so FCF falls by 50, not 68.
+
+304
+00:18:29.140 --> 00:18:30.374
+Which one would you pick?
+
+305
+00:18:30.374 --> 00:18:32.002
+Let us check each option in turn.
+
+306
+00:18:33.822 --> 00:18:38.054
+A is incorrect because only the interest paid lowers free cash flow;
+
+307
+00:18:38.054 --> 00:18:40.917
+the capitalised interest lowers capex as well.
+
+308
+00:18:41.537 --> 00:18:47.127
+B is correct because moving capitalised interest changes CFO and capex equally,
+
+309
+00:18:47.127 --> 00:18:51.725
+while moving the 50 of interest paid lowers free cash flow by 50.
+
+310
+00:18:52.345 --> 00:18:56.745
+C is incorrect because moving the interest paid does lower free cash flow.
+
+311
+00:18:57.365 --> 00:18:58.669
+So the answer is B.
+
+312
+00:18:59.289 --> 00:19:02.300
+Remember it: Capex moves with capitalised costs.
+
+313
+00:19:02.920 --> 00:19:04.229
+Time: about a minute.
+
+314
+00:19:04.849 --> 00:19:05.609
+Still unsure?
+
+315
+00:19:05.609 --> 00:19:07.188
+Rewatch the lesson on this.
+
+316
+00:19:08.958 --> 00:19:09.744
+That's case 2.
+
+317
+00:19:09.744 --> 00:19:11.598
+Check your answers against these.
+
+318
+00:19:12.218 --> 00:19:13.747
+Here is what this case trained.
+
+319
+00:19:15.917 --> 00:19:23.194
+LIFO to FIFO: inventory + reserve, COGS − change, equity + reserve × (1 − t).
+
+320
+00:19:23.814 --> 00:19:27.699
+Put depreciation on the peers’ lives: the whole difference hits EBIT.
+
+321
+00:19:28.319 --> 00:19:32.417
+Move capitalised interest and interest paid to where the peers put them.
+
+322
+00:19:33.037 --> 00:19:37.895
+Capitalised items move capex too, so free cash flow only feels the rest.
+
+323
+00:19:38.515 --> 00:19:42.623
+Next: LOS 4, changes in standards, methods and assumptions.

@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.543
+This module is about one company investing in another.
+
+2
+00:00:03.543 --> 00:00:06.459
+What matters is how much say the investor has,
+
+3
+00:00:06.459 --> 00:00:09.566
+because that decides how the investment is shown.
+
+4
+00:00:10.186 --> 00:00:13.942
+With no significant influence, usually under 20 percent,
+
+5
+00:00:13.942 --> 00:00:18.302
+it's a financial asset, shown at fair value or at amortised cost.
+
+6
+00:00:18.922 --> 00:00:23.649
+With significant influence, usually 20 to 50 percent, it's an associate.
+
+7
+00:00:23.649 --> 00:00:27.194
+It uses the equity method: one line on each statement.
+
+8
+00:00:27.814 --> 00:00:31.480
+Joint control with other investors makes it a joint venture.
+
+9
+00:00:31.480 --> 00:00:33.435
+That uses the equity method too.
+
+10
+00:00:34.055 --> 00:00:38.383
+With control, usually over 50 percent, it's a business combination,
+
+11
+00:00:38.383 --> 00:00:41.290
+and every line of the target is consolidated.
+
+12
+00:00:41.910 --> 00:00:44.925
+And a special purpose or variable interest entity
+
+13
+00:00:44.925 --> 00:00:47.756
+is consolidated by whoever really controls it.
+
+14
+00:00:48.376 --> 00:00:52.657
+So the more say you have, the more of the other company comes onto your statements.
+
+15
+00:00:54.027 --> 00:00:58.669
+Under IFRS 9, a financial asset goes into one of three boxes.
+
+16
+00:00:59.289 --> 00:01:03.792
+Amortised cost is for debt held to collect its contractual cash flows,
+
+17
+00:01:03.792 --> 00:01:07.265
+when those cash flows are only principal and interest.
+
+18
+00:01:07.265 --> 00:01:09.452
+Changes in fair value are ignored.
+
+19
+00:01:10.072 --> 00:01:13.043
+Fair value through other comprehensive income
+
+20
+00:01:13.043 --> 00:01:16.013
+is for debt held both to collect and to sell.
+
+21
+00:01:16.013 --> 00:01:21.492
+Shares can go here too, but only by an irrevocable choice made when they're bought.
+
+22
+00:01:21.492 --> 00:01:23.407
+Fair value changes go to OCI.
+
+23
+00:01:24.027 --> 00:01:27.768
+Everything else goes to fair value through profit or loss:
+
+24
+00:01:27.768 --> 00:01:31.315
+trading securities, derivatives, and shares by default.
+
+25
+00:01:31.315 --> 00:01:33.250
+Fair value changes hit profit.
+
+26
+00:01:33.870 --> 00:01:37.636
+In every box, interest and dividends go to profit.
+
+27
+00:01:37.636 --> 00:01:41.853
+And when FVOCI debt is sold, its gains move into profit.
+
+28
+00:01:41.853 --> 00:01:44.188
+Gains on FVOCI shares never do.
+
+29
+00:01:45.558 --> 00:01:46.405
+Let's work one.
+
+30
+00:01:46.405 --> 00:01:49.904
+Clee Insurance buys four investments at the start of the year.
+
+31
+00:01:50.524 --> 00:01:55.546
+Bond A is held to collect its cash flows, so it's at amortised cost.
+
+32
+00:01:55.546 --> 00:01:58.870
+It pays 25 of interest, which goes to profit.
+
+33
+00:01:58.870 --> 00:02:02.415
+Its fair value falls to 480, but that's ignored.
+
+34
+00:02:03.035 --> 00:02:08.934
+Bond B is held to collect and to sell, so it's at fair value through OCI.
+
+35
+00:02:08.934 --> 00:02:15.076
+Its 16 of interest goes to profit, and the rise from 400 to 420 goes to OCI.
+
+36
+00:02:15.696 --> 00:02:19.509
+Shares C are held for trading: fair value through profit.
+
+37
+00:02:19.509 --> 00:02:23.188
+The dividend of 9 and the gain of 30 both go to profit.
+
+38
+00:02:23.808 --> 00:02:26.737
+Shares D were put into FVOCI when bought.
+
+39
+00:02:26.737 --> 00:02:31.380
+The dividend of 6 goes to profit, and the fall of 10 goes to OCI.
+
+40
+00:02:32.000 --> 00:02:35.428
+So profit gets 86, and OCI gets plus 10.
+
+41
+00:02:36.048 --> 00:02:39.758
+On the balance sheet, A stays at its cost of 500
+
+42
+00:02:39.758 --> 00:02:43.390
+and the others are at fair value: 1,440 in all.
+
+43
+00:02:43.390 --> 00:02:47.177
+Notice that bond A's fall in value shows nowhere.
+
+44
+00:02:48.547 --> 00:02:50.711
+Can an investment move between boxes?
+
+45
+00:02:51.331 --> 00:02:54.049
+Debt can, but only when the business model for
+
+46
+00:02:54.049 --> 00:02:56.885
+managing it changes, and only from that date on.
+
+47
+00:02:57.505 --> 00:02:59.596
+Shares put into FVOCI stay there.
+
+48
+00:02:59.596 --> 00:03:03.525
+The choice is irrevocable, and their gains never reach profit.
+
+49
+00:03:04.145 --> 00:03:06.844
+Debt designated at fair value through profit,
+
+50
+00:03:06.844 --> 00:03:10.202
+to avoid an accounting mismatch, can't move back either.
+
+51
+00:03:10.822 --> 00:03:16.350
+And for debt at amortised cost or FVOCI, impairment uses expected credit losses:
+
+52
+00:03:16.350 --> 00:03:20.219
+a loss allowance is built up before any default happens.
+
+53
+00:03:21.589 --> 00:03:22.920
+Why does the box matter?
+
+54
+00:03:23.540 --> 00:03:27.129
+First, the same loss can hide in three places:
+
+55
+00:03:27.129 --> 00:03:31.967
+ignored at amortised cost, in OCI at FVOCI, in profit at FVPL.
+
+56
+00:03:31.967 --> 00:03:34.932
+So read the note, not just net income.
+
+57
+00:03:35.552 --> 00:03:39.521
+Second, fair value through profit makes earnings swing with the market.
+
+58
+00:03:39.521 --> 00:03:42.595
+Take those swings out when you judge the core business.
+
+59
+00:03:43.215 --> 00:03:46.535
+And third, comprehensive income, profit plus OCI,
+
+60
+00:03:46.535 --> 00:03:50.736
+treats every fair value change the same way, whatever the box.
+
+61
+00:03:52.106 --> 00:03:52.913
+Your turn.
+
+62
+00:03:52.913 --> 00:03:58.157
+A bond bought for 800, held to collect, is worth 770 at year-end.
+
+63
+00:03:58.157 --> 00:04:02.594
+Shares bought for 250, held for trading, are worth 280.
+
+64
+00:04:02.594 --> 00:04:07.596
+What goes to profit, what goes to OCI, and what shows nowhere?
+
+65
+00:04:23.736 --> 00:04:28.141
+The bond is at amortised cost, so its fall of 30 shows nowhere.
+
+66
+00:04:28.141 --> 00:04:29.260
+It stays at 800.
+
+67
+00:04:29.880 --> 00:04:34.593
+The shares are at fair value through profit, so their gain of 30 goes to profit.
+
+68
+00:04:35.213 --> 00:04:36.866
+And nothing goes to OCI.
+
+69
+00:04:38.236 --> 00:04:38.816
+To recap.
+
+70
+00:04:38.816 --> 00:04:42.355
+The more say an investor has, the more it consolidates:
+
+71
+00:04:42.355 --> 00:04:45.831
+financial asset, associate, joint venture, subsidiary.
+
+72
+00:04:46.451 --> 00:04:51.265
+Amortised cost is for debt held to collect, with only principal and interest.
+
+73
+00:04:51.265 --> 00:04:52.891
+Its fair value is ignored.
+
+74
+00:04:53.511 --> 00:04:59.054
+FVOCI is for debt held to collect and sell, or shares by an irrevocable choice.
+
+75
+00:04:59.054 --> 00:05:02.632
+FVPL takes everything else, with changes in profit.
+
+76
+00:05:03.252 --> 00:05:07.749
+And only debt can move between boxes, when the business model changes.
+
+77
+00:05:07.749 --> 00:05:11.540
+Next: associates and joint ventures, and the equity method.

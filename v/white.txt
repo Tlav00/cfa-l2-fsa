@@ -38,6 +38,8 @@ eq-x11
 eq-x12
 eq-x13
 eq-xm
+ii-l01a
+ii-l01b
 in-e0
 in-e1
 in-e2
@@ -54,3 +56,7 @@ in-p3
 in-p4
 in-x01
 in-x02
+in-x03
+in-x04
+in-x05
+in-xm

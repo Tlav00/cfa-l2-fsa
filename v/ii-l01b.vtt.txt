@@ -1,0 +1,305 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.019
+An associate is a company over which the investor
+
+2
+00:00:03.019 --> 00:00:05.562
+has significant influence, but not control.
+
+3
+00:00:06.182 --> 00:00:09.258
+That's usually 20 to 50 percent of the voting shares.
+
+4
+00:00:09.258 --> 00:00:12.044
+But look for the signs, whatever the percentage.
+
+5
+00:00:12.664 --> 00:00:17.497
+A seat on the board, or a say in the investee's policies, including its dividends.
+
+6
+00:00:18.117 --> 00:00:22.207
+Material transactions between the two, or managers moving between them.
+
+7
+00:00:22.827 --> 00:00:27.616
+Or technology that the investee depends on, which only the investor provides.
+
+8
+00:00:28.236 --> 00:00:31.557
+A joint venture is different: control is shared
+
+9
+00:00:31.557 --> 00:00:34.665
+by agreement, so no one party decides alone.
+
+10
+00:00:34.665 --> 00:00:38.552
+Both IFRS and US GAAP use the equity method for it too.
+
+11
+00:00:39.921 --> 00:00:44.115
+The equity method puts the whole investment on one line of each statement.
+
+12
+00:00:44.735 --> 00:00:49.511
+On the balance sheet, the investment starts at cost, rises by the investor's
+
+13
+00:00:49.511 --> 00:00:53.785
+share of the investee's profit, and falls by the dividends received.
+
+14
+00:00:53.785 --> 00:00:56.677
+None of the investee's assets or debt come in.
+
+15
+00:00:57.297 --> 00:01:00.160
+On the income statement, the investor books its
+
+16
+00:01:00.160 --> 00:01:02.962
+share of the investee's profit as it's earned.
+
+17
+00:01:02.962 --> 00:01:06.861
+Dividends are not income: they hand back part of the investment.
+
+18
+00:01:07.481 --> 00:01:08.960
+So, one line, one line.
+
+19
+00:01:08.960 --> 00:01:12.947
+Profit goes into the investment, and dividends come out of it.
+
+20
+00:01:14.317 --> 00:01:17.440
+Investors usually pay more than book value.
+
+21
+00:01:17.440 --> 00:01:21.798
+Bridgnorth Brewing pays 600 for 30 percent of Clun Maltings.
+
+22
+00:01:21.798 --> 00:01:25.720
+Clun's book value is 1,500, and its plant is worth 200
+
+23
+00:01:25.720 --> 00:01:29.569
+more than its book value, with 10 years of life left.
+
+24
+00:01:30.189 --> 00:01:33.220
+Thirty percent of book value is 450.
+
+25
+00:01:33.840 --> 00:01:36.871
+Thirty percent of the plant's extra value is 60.
+
+26
+00:01:36.871 --> 00:01:39.839
+That's depreciated over the 10 years: 6 a year.
+
+27
+00:01:40.459 --> 00:01:42.757
+Whatever is left, 90, is goodwill.
+
+28
+00:01:42.757 --> 00:01:44.041
+It isn't amortised.
+
+29
+00:01:44.661 --> 00:01:48.070
+So the extra value of assets with a life is written off
+
+30
+00:01:48.070 --> 00:01:51.418
+like any other asset, and it lowers the equity income.
+
+31
+00:01:51.418 --> 00:01:56.005
+The goodwill stays inside the investment line, tested only for impairment.
+
+32
+00:01:57.375 --> 00:01:58.350
+Now the year.
+
+33
+00:01:58.350 --> 00:02:01.351
+Clun earns 200 and pays dividends of 50.
+
+34
+00:02:01.971 --> 00:02:05.845
+Bridgnorth's share of the profit is 30 percent of 200: 60.
+
+35
+00:02:06.465 --> 00:02:08.660
+Less the extra depreciation of 6.
+
+36
+00:02:09.280 --> 00:02:11.210
+So the equity income is 54.
+
+37
+00:02:11.830 --> 00:02:14.979
+The dividends received are 30 percent of 50: 15.
+
+38
+00:02:14.979 --> 00:02:18.194
+They come out of the investment, not into income.
+
+39
+00:02:18.814 --> 00:02:25.056
+So the investment ends the year at 600 plus 54 minus 15: 639.
+
+40
+00:02:25.676 --> 00:02:29.517
+Notice that cash received is only 15, but income is 54.
+
+41
+00:02:29.517 --> 00:02:33.848
+The equity method books what Clun earns, not what it pays out.
+
+42
+00:02:35.218 --> 00:02:37.401
+What if the two trade with each other?
+
+43
+00:02:37.401 --> 00:02:40.159
+Clun sells malt to Bridgnorth at a profit of 40,
+
+44
+00:02:40.159 --> 00:02:43.490
+and at year-end half of it is still in Bridgnorth's stock.
+
+45
+00:02:44.110 --> 00:02:48.291
+The profit on the unsold half isn't yet real for the group.
+
+46
+00:02:48.291 --> 00:02:53.534
+So Bridgnorth defers its share: 30 percent of 40 times a half, which is 6.
+
+47
+00:02:53.534 --> 00:02:59.132
+Equity income falls from 54 to 48, until the malt is sold to outside customers.
+
+48
+00:02:59.752 --> 00:03:03.470
+The same rule applies both ways, upstream and downstream.
+
+49
+00:03:03.470 --> 00:03:07.317
+Only the investor's share of the unsold profit is deferred.
+
+50
+00:03:08.687 --> 00:03:09.635
+Two more rules.
+
+51
+00:03:10.255 --> 00:03:12.241
+There's a fair value option.
+
+52
+00:03:12.241 --> 00:03:14.583
+US GAAP lets any investor use it.
+
+53
+00:03:14.583 --> 00:03:20.329
+IFRS allows it only for venture capital firms, mutual funds and similar entities.
+
+54
+00:03:20.949 --> 00:03:21.965
+And impairment.
+
+55
+00:03:21.965 --> 00:03:25.824
+The investment is written down when its value falls below
+
+56
+00:03:25.824 --> 00:03:29.481
+its carrying amount: on objective evidence under IFRS,
+
+57
+00:03:29.481 --> 00:03:33.206
+or when the fall is other than temporary under US GAAP.
+
+58
+00:03:33.826 --> 00:03:38.173
+If losses take the investment to zero, the investor stops booking them,
+
+59
+00:03:38.173 --> 00:03:41.052
+unless it has guaranteed the associate's debts.
+
+60
+00:03:42.422 --> 00:03:43.178
+Your turn.
+
+61
+00:03:43.178 --> 00:03:48.248
+An investor buys 25 percent of an associate for 400, at book value.
+
+62
+00:03:48.248 --> 00:03:51.956
+The associate earns 120 and pays dividends of 40.
+
+63
+00:03:51.956 --> 00:03:56.951
+What is the equity income, and what is the investment at year-end?
+
+64
+00:04:13.091 --> 00:04:17.001
+Equity income is 25 percent of 120: 30.
+
+65
+00:04:17.621 --> 00:04:20.510
+Dividends received are 25 percent of 40: 10.
+
+66
+00:04:20.510 --> 00:04:22.612
+They come out of the investment.
+
+67
+00:04:23.232 --> 00:04:27.747
+So the investment is 400 plus 30 minus 10: 420.
+
+68
+00:04:29.117 --> 00:04:29.726
+To recap.
+
+69
+00:04:29.726 --> 00:04:32.702
+Significant influence or joint control means
+
+70
+00:04:32.702 --> 00:04:35.813
+the equity method: one line on each statement.
+
+71
+00:04:36.433 --> 00:04:40.540
+The investment is cost plus the share of profit, minus dividends.
+
+72
+00:04:40.540 --> 00:04:42.119
+Dividends are not income.
+
+73
+00:04:42.739 --> 00:04:46.079
+When you pay more than book value, depreciate the part that
+
+74
+00:04:46.079 --> 00:04:49.531
+belongs to assets with a life, and keep the rest as goodwill.
+
+75
+00:04:50.151 --> 00:04:55.140
+And defer the investor's share of unsold profit on sales in either direction.
+
+76
+00:04:55.140 --> 00:04:59.482
+Next: business combinations, goodwill and special purpose entities.
