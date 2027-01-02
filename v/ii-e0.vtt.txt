@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.171
+End of chapter for Intercorporate Investments: every formula and must-remember fact.
+
+2
+00:00:05.791 --> 00:00:08.594
+It covers all three LOS: classification,
+
+3
+00:00:08.594 --> 00:00:13.431
+measurement and disclosure; the differences between IFRS and US GAAP;
+
+4
+00:00:13.431 --> 00:00:17.216
+and how each method changes the statements and ratios.
+
+5
+00:00:17.836 --> 00:00:21.546
+One place for every formula and every fact you need to remember,
+
+6
+00:00:21.546 --> 00:00:23.865
+so you can copy them into your notebook.
+
+7
+00:00:23.865 --> 00:00:26.184
+Pause after each card and write it down.
+
+8
+00:00:26.804 --> 00:00:30.495
+First the formulas, then the rules with a memory trick for each.
+
+9
+00:00:30.495 --> 00:00:32.629
+Pause the video whenever you need to.
+
+10
+00:00:34.599 --> 00:00:35.799
+The equity method.
+
+11
+00:00:35.799 --> 00:00:37.466
+Profit in, dividends out.
+
+12
+00:00:37.466 --> 00:00:39.133
+Dividends are not income.
+
+13
+00:00:39.753 --> 00:00:41.200
+An excess purchase price.
+
+14
+00:00:41.200 --> 00:00:44.729
+Depreciate your share of the extra value; never the goodwill.
+
+15
+00:00:45.349 --> 00:00:46.559
+Unrealised profit.
+
+16
+00:00:46.559 --> 00:00:49.113
+Upstream or downstream, the same rule.
+
+17
+00:00:50.283 --> 00:00:51.126
+Equity income.
+
+18
+00:00:51.126 --> 00:00:52.811
+Three pieces, in that order.
+
+19
+00:00:53.431 --> 00:00:54.922
+Partial goodwill.
+
+20
+00:00:54.922 --> 00:00:55.799
+IFRS only.
+
+21
+00:00:56.419 --> 00:00:57.405
+Full goodwill.
+
+22
+00:00:57.405 --> 00:00:59.448
+The whole company’s goodwill.
+
+23
+00:00:59.448 --> 00:01:00.575
+IFRS or US GAAP.
+
+24
+00:01:01.746 --> 00:01:03.003
+A bargain purchase.
+
+25
+00:01:03.003 --> 00:01:06.113
+A gain in profit, after re-checking the values.
+
+26
+00:01:06.733 --> 00:01:08.353
+IFRS goodwill impairment.
+
+27
+00:01:08.353 --> 00:01:11.269
+Goodwill first, then the unit’s other assets.
+
+28
+00:01:11.889 --> 00:01:13.673
+US GAAP goodwill impairment.
+
+29
+00:01:13.673 --> 00:01:16.859
+Step one: is the carrying amount above fair value?
+
+30
+00:01:16.859 --> 00:01:17.814
+Step two: this.
+
+31
+00:01:18.984 --> 00:01:21.537
+A bond at amortised cost or FVOCI.
+
+32
+00:01:21.537 --> 00:01:23.714
+The coupon is not the income.
+
+33
+00:01:24.334 --> 00:01:25.288
+Method effects.
+
+34
+00:01:25.288 --> 00:01:27.068
+Same profit, different size.
+
+35
+00:01:28.238 --> 00:01:30.154
+No say: a financial asset.
+
+36
+00:01:30.154 --> 00:01:34.721
+A say, usually 20% to 50%: an associate, on the equity method.
+
+37
+00:01:34.721 --> 00:01:38.699
+Shared control: a joint venture, on the equity method.
+
+38
+00:01:38.699 --> 00:01:40.247
+Control: consolidate.
+
+39
+00:01:40.247 --> 00:01:44.151
+To remember it: No say, a say, a shared say, the say.
+
+40
+00:01:44.771 --> 00:01:48.125
+IFRS 9 debt: held to collect, amortised cost;
+
+41
+00:01:48.125 --> 00:01:52.820
+collect and sell, FVOCI, recycled on sale; anything else, FVPL.
+
+42
+00:01:52.820 --> 00:01:56.174
+To remember it: Debt recycles, shares do not.
+
+43
+00:01:56.794 --> 00:02:03.022
+IFRS 9 shares: FVPL, or an irrevocable choice of FVOCI that never recycles.
+
+44
+00:02:03.022 --> 00:02:05.513
+Dividends always go to profit.
+
+45
+00:02:05.513 --> 00:02:09.498
+To remember it: Shares: profit, or OCI for good.
+
+46
+00:02:10.118 --> 00:02:14.626
+US GAAP debt: held to maturity, available for sale or trading.
+
+47
+00:02:14.626 --> 00:02:19.133
+US GAAP shares: fair value through profit, with no OCI choice.
+
+48
+00:02:19.133 --> 00:02:22.332
+To remember it: US GAAP shares: profit only.
+
+49
+00:02:23.502 --> 00:02:28.871
+IFRS reclassifies debt only when the business model changes, and equity never.
+
+50
+00:02:28.871 --> 00:02:31.899
+To remember it: New business model, new box.
+
+51
+00:02:32.519 --> 00:02:37.553
+The fair value option for associates: any investor under US GAAP;
+
+52
+00:02:37.553 --> 00:02:42.509
+only venture capital firms, mutual funds and similar under IFRS.
+
+53
+00:02:42.509 --> 00:02:44.987
+To remember it: US GAAP: anyone.
+
+54
+00:02:44.987 --> 00:02:45.916
+IFRS: funds.
+
+55
+00:02:46.536 --> 00:02:51.173
+Acquisition method: fair value every identifiable asset and liability,
+
+56
+00:02:51.173 --> 00:02:55.280
+unrecorded intangibles too; contingent payments at fair value;
+
+57
+00:02:55.280 --> 00:02:58.592
+deal costs and planned restructuring are expenses.
+
+58
+00:02:58.592 --> 00:03:02.898
+To remember it: Fair value everything; your plans are your costs.
+
+59
+00:03:03.518 --> 00:03:07.463
+Goodwill is never amortised, is tested at least every year,
+
+60
+00:03:07.463 --> 00:03:09.937
+and its impairment is never reversed.
+
+61
+00:03:09.937 --> 00:03:12.477
+To remember it: Tested, not amortised.
+
+62
+00:03:12.477 --> 00:03:13.547
+Once gone, gone.
+
+63
+00:03:14.717 --> 00:03:20.407
+An SPE or variable interest entity is consolidated by its controller under IFRS,
+
+64
+00:03:20.407 --> 00:03:25.102
+or its primary beneficiary under US GAAP, whoever owns its shares.
+
+65
+00:03:25.102 --> 00:03:27.592
+To remember it: Who takes the risk?
+
+66
+00:03:28.212 --> 00:03:32.715
+A consolidated securitisation is borrowing: the receivables stay,
+
+67
+00:03:32.715 --> 00:03:35.903
+the notes are debt, and the cash is financing.
+
+68
+00:03:35.903 --> 00:03:38.744
+To remember it: Consolidated sale = loan.
+
+69
+00:03:39.364 --> 00:03:44.259
+Net income to the parent and the parent’s equity are the same under every method.
+
+70
+00:03:44.259 --> 00:03:47.824
+The equity method shows the least revenue, assets and debt.
+
+71
+00:03:47.824 --> 00:03:50.483
+To remember it: Same profit, different size.
+
+72
+00:03:51.103 --> 00:03:54.686
+Full goodwill adds to assets and to the NCI in equity:
+
+73
+00:03:54.686 --> 00:03:57.937
+lower ROA and leverage, and more to impair later.
+
+74
+00:03:57.937 --> 00:04:01.453
+To remember it: Full goodwill: bigger, lower returns.
+
+75
+00:04:02.623 --> 00:04:06.584
+Find the say first: none, influence, shared control or control.
+
+76
+00:04:06.584 --> 00:04:08.093
+That decides the method.
+
+77
+00:04:08.713 --> 00:04:12.588
+Equity method: share of profit, less extra depreciation and
+
+78
+00:04:12.588 --> 00:04:16.595
+your share of unsold profit; dividends reduce the investment.
+
+79
+00:04:17.215 --> 00:04:20.733
+Acquisition: fair value everything, then goodwill,
+
+80
+00:04:20.733 --> 00:04:24.040
+full or partial under IFRS, full under US GAAP.
+
+81
+00:04:24.660 --> 00:04:27.072
+The method changes size, not profit:
+
+82
+00:04:27.072 --> 00:04:30.890
+the equity method looks slimmest, and NCI sits in equity.
+
+83
+00:04:31.510 --> 00:04:32.788
+Next: item set A.

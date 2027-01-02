@@ -1,0 +1,649 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.976
+End of chapter, item set B for Intercorporate Investments: Montgomery Tools.
+
+2
+00:00:05.596 --> 00:00:08.949
+It covers LOS 1 and 2: partial and full goodwill,
+
+3
+00:00:08.949 --> 00:00:14.354
+the non-controlling interest, and a goodwill impairment under IFRS and US GAAP.
+
+4
+00:00:14.974 --> 00:00:20.330
+A tools group buys ninety percent of a fixings maker with a brand it never recorded.
+
+5
+00:00:20.330 --> 00:00:24.283
+Four questions: partial goodwill, the NCI under full goodwill,
+
+6
+00:00:24.283 --> 00:00:27.663
+and the impairment a year later under both standards.
+
+7
+00:00:28.283 --> 00:00:31.681
+One item set, four questions, laid out like the exam.
+
+8
+00:00:31.681 --> 00:00:34.695
+Do it at exam pace first, about twelve minutes,
+
+9
+00:00:34.695 --> 00:00:37.452
+then we go through every question together.
+
+10
+00:00:39.422 --> 00:00:41.570
+Item set B: Montgomery Tools.
+
+11
+00:00:41.570 --> 00:00:45.792
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+12
+00:00:46.412 --> 00:00:49.379
+Read the four questions first, so you know what to hunt for.
+
+13
+00:00:49.999 --> 00:00:53.625
+Then read the case once, marking the numbers each question needs.
+
+14
+00:00:54.245 --> 00:00:56.147
+Budget 3 minutes a question.
+
+15
+00:00:56.147 --> 00:01:00.835
+A long calculation can take 4; a concept question should take 1 or 2.
+
+16
+00:01:01.455 --> 00:01:02.777
+Stuck after 4 minutes?
+
+17
+00:01:02.777 --> 00:01:04.819
+Pick your best answer and move on.
+
+18
+00:01:04.819 --> 00:01:07.162
+There is no penalty for a wrong answer.
+
+19
+00:01:08.332 --> 00:01:09.417
+Montgomery Tools.
+
+20
+00:01:09.417 --> 00:01:12.354
+Partial goodwill, the NCI under full goodwill,
+
+21
+00:01:12.354 --> 00:01:16.185
+and a goodwill impairment a year later under both standards.
+
+22
+00:01:16.805 --> 00:01:18.156
+Read the whole case now.
+
+23
+00:01:18.156 --> 00:01:20.857
+Pause the video if you need longer on this page.
+
+24
+00:01:23.527 --> 00:01:24.921
+And the four questions.
+
+25
+00:01:24.921 --> 00:01:28.314
+Do them now, at exam pace: about 12 minutes for the set.
+
+26
+00:01:29.484 --> 00:01:33.090
+Here is the whole case and all four questions on one screen.
+
+27
+00:01:33.090 --> 00:01:35.795
+Pause the video now and do them at exam pace.
+
+28
+00:01:35.795 --> 00:01:39.822
+Write down your answers, and how sure you are, before you carry on.
+
+29
+00:01:44.442 --> 00:01:44.714
+Done?
+
+30
+00:01:44.714 --> 00:01:48.305
+Let's go through it together, the way you'd tackle it in the exam.
+
+31
+00:01:49.775 --> 00:01:51.441
+Let's read the case together.
+
+32
+00:01:51.441 --> 00:01:55.060
+As we go, I'll mark what matters, and which question it is for.
+
+33
+00:01:56.080 --> 00:01:59.226
+Paragraph 1: ninety percent, and the value of the whole.
+
+34
+00:02:00.146 --> 00:02:03.968
+Paragraph 2: recorded net assets and a brand never recorded.
+
+35
+00:02:04.888 --> 00:02:07.603
+Paragraph 3: the NCI at fair value.
+
+36
+00:02:08.523 --> 00:02:10.767
+Paragraph 4: the test a year later.
+
+37
+00:02:11.687 --> 00:02:13.344
+That is everything we need.
+
+38
+00:02:13.344 --> 00:02:14.939
+Now, question by question.
+
+39
+00:02:16.509 --> 00:02:17.569
+Question 5.
+
+40
+00:02:17.569 --> 00:02:24.894
+Had Montgomery measured the NCI at its share of the identifiable net assets,
+
+41
+00:02:24.894 --> 00:02:30.003
+goodwill would have been closest to: A, $360 million.
+
+42
+00:02:30.003 --> 00:02:31.545
+B, $495 million.
+
+43
+00:02:31.545 --> 00:02:33.087
+C, $400 million.
+
+44
+00:02:33.707 --> 00:02:35.316
+So what is it really asking?
+
+45
+00:02:35.316 --> 00:02:39.280
+Fair value of the net assets, then the price less Montgomery’s share.
+
+46
+00:02:39.900 --> 00:02:40.908
+Where do we look?
+
+47
+00:02:40.908 --> 00:02:42.034
+Paragraphs 1 and 2.
+
+48
+00:02:42.654 --> 00:02:44.123
+So, the numbers we need.
+
+49
+00:02:44.743 --> 00:02:50.358
+Price: $1,710m for 90%, from paragraph 1.
+
+50
+00:02:50.978 --> 00:02:56.422
+Recorded net assets: $1,350m, from paragraph 2.
+
+51
+00:02:57.042 --> 00:03:01.596
+Brand: $150m, unrecorded, from paragraph 2.
+
+52
+00:03:02.766 --> 00:03:03.740
+The formula.
+
+53
+00:03:03.740 --> 00:03:06.256
+Price − 90% × FV of net assets.
+
+54
+00:03:06.256 --> 00:03:09.097
+And our numbers are right under it.
+
+55
+00:03:09.717 --> 00:03:10.579
+Your turn first.
+
+56
+00:03:10.579 --> 00:03:14.674
+Have a go with these numbers, then press play and we will check it together.
+
+57
+00:03:17.794 --> 00:03:19.258
+Right, here's how I'd work it.
+
+58
+00:03:20.078 --> 00:03:29.645
+First, fair value of the identifiable net assets = 1,350 + 150 = 1,500.
+
+59
+00:03:30.265 --> 00:03:39.106
+Then, 1,710 − 90% × 1,500 = $360 million
+
+60
+00:03:40.276 --> 00:03:41.509
+Which one would you pick?
+
+61
+00:03:41.509 --> 00:03:43.138
+Let us check each option in turn.
+
+62
+00:03:44.958 --> 00:03:54.658
+A is correct because the price of 1,710 less 90% of the net assets of 1,500 is 360.
+
+63
+00:03:55.278 --> 00:03:58.766
+B is incorrect because $495 million leaves
+
+64
+00:03:58.766 --> 00:04:02.336
+the unrecorded brand out of the net assets.
+
+65
+00:04:02.956 --> 00:04:08.828
+C is incorrect because $400 million is full goodwill, with the NCI at fair value.
+
+66
+00:04:09.448 --> 00:04:10.707
+So the answer is A.
+
+67
+00:04:11.327 --> 00:04:13.283
+Remember it: Fair value everything.
+
+68
+00:04:13.903 --> 00:04:15.212
+Time: about a minute.
+
+69
+00:04:16.982 --> 00:04:18.332
+Question 6.
+
+70
+00:04:18.332 --> 00:04:25.817
+On the purchase date, the NCI is closest to: A, $150 million.
+
+71
+00:04:25.817 --> 00:04:27.781
+B, $190 million.
+
+72
+00:04:27.781 --> 00:04:29.744
+C, $135 million.
+
+73
+00:04:30.364 --> 00:04:32.171
+So what is it really asking?
+
+74
+00:04:32.171 --> 00:04:35.591
+Montgomery chose fair value: the NCI’s share of what?
+
+75
+00:04:36.211 --> 00:04:37.250
+Where do we look?
+
+76
+00:04:37.250 --> 00:04:38.412
+Paragraphs 1 and 3.
+
+77
+00:04:39.032 --> 00:04:40.500
+So, the numbers we need.
+
+78
+00:04:41.120 --> 00:04:45.230
+Whole company: $1,900m, from paragraph 1.
+
+79
+00:04:46.400 --> 00:04:47.362
+The formula.
+
+80
+00:04:47.362 --> 00:04:50.247
+NCI = 10% × FV of the whole company.
+
+81
+00:04:50.247 --> 00:04:53.052
+And our numbers are right under it.
+
+82
+00:04:53.672 --> 00:04:54.534
+Your turn first.
+
+83
+00:04:54.534 --> 00:04:58.628
+Have a go with these numbers, then press play and we will check it together.
+
+84
+00:05:01.748 --> 00:05:03.212
+Right, here's how I'd work it.
+
+85
+00:05:04.032 --> 00:05:09.472
+First, 10% × 1,900 = $190 million
+
+86
+00:05:10.092 --> 00:05:15.754
+Then, full goodwill is 1,900 − 1,500 = 400.
+
+87
+00:05:16.924 --> 00:05:18.158
+Which one would you pick?
+
+88
+00:05:18.158 --> 00:05:19.786
+Let us check each option in turn.
+
+89
+00:05:21.606 --> 00:05:28.146
+A is incorrect because $150 million measures the NCI at its share of the net assets.
+
+90
+00:05:28.766 --> 00:05:31.942
+B is correct because, at fair value,
+
+91
+00:05:31.942 --> 00:05:37.852
+the NCI is 10% of the whole company’s value of 1,900, which is 190.
+
+92
+00:05:38.472 --> 00:05:43.598
+C is incorrect because $135 million uses book value.
+
+93
+00:05:44.218 --> 00:05:45.522
+So the answer is B.
+
+94
+00:05:46.142 --> 00:05:49.361
+Remember it: Full goodwill: NCI on the whole company.
+
+95
+00:05:49.981 --> 00:05:51.358
+Time: 20 seconds.
+
+96
+00:05:53.128 --> 00:05:54.258
+Question 7.
+
+97
+00:05:54.258 --> 00:05:58.570
+A year later, the goodwill impairment loss
+
+98
+00:05:58.570 --> 00:06:02.883
+under IFRS is closest to: A, $130 million.
+
+99
+00:06:02.883 --> 00:06:04.526
+B, $400 million.
+
+100
+00:06:04.526 --> 00:06:06.169
+C, $200 million.
+
+101
+00:06:06.789 --> 00:06:08.480
+So what is it really asking?
+
+102
+00:06:08.480 --> 00:06:11.681
+One step: carrying amount against recoverable amount.
+
+103
+00:06:12.301 --> 00:06:13.359
+Where do we look?
+
+104
+00:06:13.359 --> 00:06:14.106
+Paragraph 4.
+
+105
+00:06:14.726 --> 00:06:16.194
+So, the numbers we need.
+
+106
+00:06:16.814 --> 00:06:21.205
+Carrying amount: $2,050m, from paragraph 4.
+
+107
+00:06:21.825 --> 00:06:27.081
+Recoverable amount: $1,850m, from paragraph 4.
+
+108
+00:06:28.251 --> 00:06:28.834
+The rule.
+
+109
+00:06:28.834 --> 00:06:31.230
+Carrying amount − recoverable amount.
+
+110
+00:06:31.230 --> 00:06:33.497
+And our numbers are right under it.
+
+111
+00:06:34.117 --> 00:06:34.979
+Your turn first.
+
+112
+00:06:34.979 --> 00:06:39.074
+Have a go with these numbers, then press play and we will check it together.
+
+113
+00:06:42.194 --> 00:06:43.658
+Right, here's how I'd work it.
+
+114
+00:06:44.478 --> 00:06:50.793
+First, 2,050 − 1,850 = $200 million
+
+115
+00:06:51.413 --> 00:06:55.157
+Then, less than the 400 of goodwill, so it all comes off goodwill.
+
+116
+00:06:56.327 --> 00:06:57.560
+Which one would you pick?
+
+117
+00:06:57.560 --> 00:06:59.189
+Let us check each option in turn.
+
+118
+00:07:01.009 --> 00:07:06.460
+A is incorrect because $130 million is the two-step US GAAP loss.
+
+119
+00:07:07.080 --> 00:07:11.600
+B is incorrect because $400 million writes off all the goodwill.
+
+120
+00:07:12.220 --> 00:07:16.914
+C is correct because the unit’s carrying amount of
+
+121
+00:07:16.914 --> 00:07:21.889
+2,050 exceeds its recoverable amount of 1,850 by 200.
+
+122
+00:07:22.509 --> 00:07:23.779
+So the answer is C.
+
+123
+00:07:24.399 --> 00:07:26.514
+Remember it: IFRS: one step.
+
+124
+00:07:27.134 --> 00:07:28.512
+Time: 20 seconds.
+
+125
+00:07:30.282 --> 00:07:31.427
+Question 8.
+
+126
+00:07:31.427 --> 00:07:39.649
+Under the two-step US GAAP test, the loss would be closest to: A, $130 million.
+
+127
+00:07:39.649 --> 00:07:41.315
+B, $200 million.
+
+128
+00:07:41.315 --> 00:07:42.980
+C, $270 million.
+
+129
+00:07:43.600 --> 00:07:45.235
+So what is it really asking?
+
+130
+00:07:45.235 --> 00:07:47.805
+Step two: goodwill against implied goodwill.
+
+131
+00:07:48.425 --> 00:07:49.448
+Where do we look?
+
+132
+00:07:49.448 --> 00:07:52.035
+Paragraph 4, and your answer to Question 6.
+
+133
+00:07:52.655 --> 00:07:54.123
+So, the numbers we need.
+
+134
+00:07:54.743 --> 00:07:57.170
+Goodwill: 400, from Question 6.
+
+135
+00:07:57.790 --> 00:08:03.348
+FV of net assets: $1,580m, from paragraph 4.
+
+136
+00:08:04.518 --> 00:08:05.206
+The rule.
+
+137
+00:08:05.206 --> 00:08:08.496
+Goodwill − (FV of unit − FV of net assets).
+
+138
+00:08:08.496 --> 00:08:11.173
+And our numbers are right under it.
+
+139
+00:08:11.793 --> 00:08:12.655
+Your turn first.
+
+140
+00:08:12.655 --> 00:08:16.750
+Have a go with these numbers, then press play and we will check it together.
+
+141
+00:08:19.870 --> 00:08:21.333
+Right, here's how I'd work it.
+
+142
+00:08:22.153 --> 00:08:30.719
+First, step one: 2,050 is above 1,850, so it is impaired.
+
+143
+00:08:30.719 --> 00:08:36.580
+Implied goodwill = 1,850 − 1,580 = 270.
+
+144
+00:08:37.200 --> 00:08:42.346
+Then, 400 − 270 = $130 million
+
+145
+00:08:43.516 --> 00:08:44.749
+Which one would you pick?
+
+146
+00:08:44.749 --> 00:08:46.378
+Let us check each option in turn.
+
+147
+00:08:48.198 --> 00:08:54.732
+A is correct because goodwill of 400 less implied goodwill of 270 is 130.
+
+148
+00:08:55.352 --> 00:09:00.531
+B is incorrect because $200 million is the IFRS one-step loss.
+
+149
+00:09:01.151 --> 00:09:07.105
+C is incorrect because $270 million is the implied goodwill, not the loss.
+
+150
+00:09:07.725 --> 00:09:08.984
+So the answer is A.
+
+151
+00:09:09.604 --> 00:09:11.875
+Remember it: Two steps, implied goodwill.
+
+152
+00:09:12.495 --> 00:09:13.804
+Time: about a minute.
+
+153
+00:09:15.574 --> 00:09:16.588
+That's item set B.
+
+154
+00:09:16.588 --> 00:09:18.447
+Check your answers against these.
+
+155
+00:09:19.067 --> 00:09:20.835
+Here is what this item set trained.
+
+156
+00:09:23.005 --> 00:09:26.696
+Fair value the net assets first, unrecorded brands included.
+
+157
+00:09:27.316 --> 00:09:30.617
+Partial goodwill: price less your share of the net assets;
+
+158
+00:09:30.617 --> 00:09:33.122
+full: the whole company less the net assets.
+
+159
+00:09:33.742 --> 00:09:38.468
+IFRS impairment: carrying amount less recoverable amount, in one step.
+
+160
+00:09:39.088 --> 00:09:41.482
+US GAAP: goodwill less implied goodwill.
+
+161
+00:09:41.482 --> 00:09:43.277
+Either can be the bigger loss.
+
+162
+00:09:43.897 --> 00:09:47.606
+Next: item set C, on what the method does to the ratios.

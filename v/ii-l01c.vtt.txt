@@ -1,0 +1,317 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.657
+With control, IFRS and US GAAP both use the acquisition method.
+
+2
+00:00:04.657 --> 00:00:05.449
+Four steps.
+
+3
+00:00:06.069 --> 00:00:11.148
+First, measure the target's identifiable assets and liabilities at fair value,
+
+4
+00:00:11.148 --> 00:00:15.967
+including intangibles it never recorded, such as brands or customer lists.
+
+5
+00:00:16.587 --> 00:00:21.861
+Second, consolidate 100 percent of every line, even when the acquirer owns less.
+
+6
+00:00:21.861 --> 00:00:24.564
+All the revenue, assets and debt come in.
+
+7
+00:00:25.184 --> 00:00:29.070
+Third, show the part the acquirer doesn't own as a non-controlling
+
+8
+00:00:29.070 --> 00:00:32.250
+interest: a line in equity, and a share of net income.
+
+9
+00:00:32.870 --> 00:00:35.452
+And fourth, whatever is left over is goodwill:
+
+10
+00:00:35.452 --> 00:00:38.484
+the price paid above the fair value of the net assets.
+
+11
+00:00:39.854 --> 00:00:44.862
+How big is goodwill when the acquirer buys less than 100 percent?
+
+12
+00:00:44.862 --> 00:00:49.253
+Oswestry Outdoor pays 800 for 80 percent of Wem Textiles.
+
+13
+00:00:49.253 --> 00:00:55.493
+Wem's identifiable net assets are worth 750, and the whole of Wem is worth 1,000.
+
+14
+00:00:56.113 --> 00:01:01.933
+With full goodwill, the non-controlling interest is measured at fair value.
+
+15
+00:01:01.933 --> 00:01:06.511
+Goodwill is the whole company's value minus its net assets:
+
+16
+00:01:06.511 --> 00:01:08.839
+1,000 minus 750, which is 250.
+
+17
+00:01:09.459 --> 00:01:13.942
+With partial goodwill, goodwill is only the acquirer's:
+
+18
+00:01:13.942 --> 00:01:17.364
+800 minus 80 percent of 750, which is 200.
+
+19
+00:01:17.984 --> 00:01:23.084
+The non-controlling interest is 20 percent of 1,000, or 200,
+
+20
+00:01:23.084 --> 00:01:28.693
+under full goodwill, and 20 percent of 750, or 150, under partial.
+
+21
+00:01:29.313 --> 00:01:30.725
+IFRS allows either.
+
+22
+00:01:30.725 --> 00:01:33.251
+US GAAP allows only full goodwill.
+
+23
+00:01:33.871 --> 00:01:36.761
+So full goodwill puts the whole company's goodwill
+
+24
+00:01:36.761 --> 00:01:39.708
+on the balance sheet, and US GAAP only allows full.
+
+25
+00:01:41.078 --> 00:01:44.523
+Occasionally the buyer pays less than the net assets are worth.
+
+26
+00:01:45.143 --> 00:01:49.013
+Suppose Oswestry had paid 560 for its 80 percent.
+
+27
+00:01:49.013 --> 00:01:55.095
+Its share of the net assets, 80 percent of 750, is 600: 40 more than it paid.
+
+28
+00:01:55.095 --> 00:01:57.780
+After re-checking the fair values,
+
+29
+00:01:57.780 --> 00:02:02.835
+that 40 is a gain in profit straight away, under both standards.
+
+30
+00:02:03.455 --> 00:02:06.573
+And whatever the price, goodwill is never amortised.
+
+31
+00:02:06.573 --> 00:02:10.591
+It stays at cost and is tested for impairment at least once a year.
+
+32
+00:02:11.961 --> 00:02:13.300
+Now impairment.
+
+33
+00:02:13.300 --> 00:02:20.624
+Oswestry's Shifnal unit has a carrying amount of 1,400, including goodwill of 300.
+
+34
+00:02:20.624 --> 00:02:27.143
+The unit is worth 1,300, and its identifiable net assets are worth 1,150.
+
+35
+00:02:27.763 --> 00:02:29.276
+IFRS uses one step.
+
+36
+00:02:29.276 --> 00:02:34.135
+The loss is the carrying amount minus the recoverable amount:
+
+37
+00:02:34.135 --> 00:02:36.684
+1,400 minus 1,300, which is 100.
+
+38
+00:02:36.684 --> 00:02:41.941
+It's taken from goodwill first, then from the unit's other assets.
+
+39
+00:02:42.561 --> 00:02:46.105
+The curriculum's US GAAP test has two steps.
+
+40
+00:02:46.105 --> 00:02:50.455
+Step one: is the carrying amount above the fair value?
+
+41
+00:02:50.455 --> 00:02:53.999
+1,400 is above 1,300, so yes, it's impaired.
+
+42
+00:02:54.619 --> 00:02:59.255
+Step two measures the loss on goodwill itself.
+
+43
+00:02:59.255 --> 00:03:05.101
+Implied goodwill is the unit's value minus its net assets:
+
+44
+00:03:05.101 --> 00:03:08.326
+1,300 minus 1,150, which is 150.
+
+45
+00:03:08.326 --> 00:03:11.753
+So the loss is 300 minus 150: 150.
+
+46
+00:03:12.373 --> 00:03:15.733
+And neither standard lets a goodwill impairment be reversed.
+
+47
+00:03:17.103 --> 00:03:22.107
+Last, special purpose entities, called variable interest entities in US GAAP.
+
+48
+00:03:22.107 --> 00:03:25.681
+A sponsor sets one up for a single job, such as holding
+
+49
+00:03:25.681 --> 00:03:29.386
+receivables or leased aircraft, usually funded with debt.
+
+50
+00:03:30.006 --> 00:03:31.430
+Who consolidates it?
+
+51
+00:03:31.430 --> 00:03:34.921
+The party that bears most of its expected losses,
+
+52
+00:03:34.921 --> 00:03:39.338
+or gets most of its expected returns: its primary beneficiary.
+
+53
+00:03:39.338 --> 00:03:42.116
+Owning few or no shares doesn't matter.
+
+54
+00:03:42.116 --> 00:03:44.894
+IFRS asks the same question as control.
+
+55
+00:03:45.514 --> 00:03:49.231
+So a sponsor that keeps the riskiest slice must consolidate.
+
+56
+00:03:49.231 --> 00:03:51.832
+The assets and the entity's debt come back
+
+57
+00:03:51.832 --> 00:03:54.744
+onto its balance sheet, and its leverage rises.
+
+58
+00:03:56.114 --> 00:03:56.822
+Your turn.
+
+59
+00:03:56.822 --> 00:04:00.219
+An acquirer pays 540 for 60 percent of a target.
+
+60
+00:04:00.219 --> 00:04:03.830
+The target's identifiable net assets are worth 700,
+
+61
+00:04:03.830 --> 00:04:06.236
+and the whole target is worth 900.
+
+62
+00:04:06.236 --> 00:04:09.847
+What are goodwill and the non-controlling interest,
+
+63
+00:04:09.847 --> 00:04:13.174
+under full goodwill and under partial goodwill?
+
+64
+00:04:29.314 --> 00:04:34.161
+Under full goodwill, goodwill is 900 minus 700: 200.
+
+65
+00:04:34.161 --> 00:04:39.288
+The non-controlling interest is 40 percent of 900: 360.
+
+66
+00:04:39.908 --> 00:04:46.706
+Under partial goodwill, goodwill is 540 minus 60 percent of 700: 120.
+
+67
+00:04:46.706 --> 00:04:52.125
+The non-controlling interest is 40 percent of 700: 280.
+
+68
+00:04:52.745 --> 00:04:55.532
+And only full goodwill is allowed under US GAAP.
+
+69
+00:04:56.902 --> 00:04:57.492
+To recap.
+
+70
+00:04:57.492 --> 00:05:00.569
+With control, measure everything at fair value,
+
+71
+00:05:00.569 --> 00:05:05.348
+consolidate 100 percent, and show the rest as a non-controlling interest.
+
+72
+00:05:05.968 --> 00:05:10.205
+Full goodwill is the whole company's value minus its net assets.
+
+73
+00:05:10.205 --> 00:05:13.515
+Partial goodwill is the price minus the acquirer's
+
+74
+00:05:13.515 --> 00:05:16.759
+share of the net assets, and only IFRS allows it.
+
+75
+00:05:17.379 --> 00:05:20.689
+For impairment, IFRS uses one step on the unit.
+
+76
+00:05:20.689 --> 00:05:25.055
+The curriculum's US GAAP test uses two, with implied goodwill.
+
+77
+00:05:25.675 --> 00:05:28.910
+And special purpose entities are consolidated
+
+78
+00:05:28.910 --> 00:05:32.289
+by their primary beneficiary, whatever it owns.
+
+79
+00:05:32.289 --> 00:05:34.877
+Next: IFRS and US GAAP side by side.

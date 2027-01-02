@@ -1,0 +1,269 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.072
+The same investment can look very different depending on the method.
+
+2
+00:00:04.072 --> 00:00:06.630
+Tenbury Foods owns half of Stretton Dairies.
+
+3
+00:00:07.250 --> 00:00:12.948
+On its own, Tenbury has revenue of 3,000, expenses of 2,800,
+
+4
+00:00:12.948 --> 00:00:19.595
+assets of 2,500 and liabilities of 1,200, not counting the investment.
+
+5
+00:00:20.215 --> 00:00:24.345
+Stretton has revenue of 800, expenses of 600,
+
+6
+00:00:24.345 --> 00:00:27.925
+assets of 1,600 and liabilities of 600.
+
+7
+00:00:27.925 --> 00:00:31.137
+It earns 200 and pays no dividends.
+
+8
+00:00:31.757 --> 00:00:35.365
+Tenbury paid 400 for its half, at book value.
+
+9
+00:00:35.365 --> 00:00:40.096
+So at year-end the investment is 400 plus half of 200: 500.
+
+10
+00:00:40.716 --> 00:00:43.383
+We'll show it three ways: the equity method,
+
+11
+00:00:43.383 --> 00:00:46.716
+proportionate consolidation and the acquisition method.
+
+12
+00:00:46.716 --> 00:00:49.261
+Proportionate consolidation is rare today,
+
+13
+00:00:49.261 --> 00:00:52.291
+but the exam still compares it with the other two.
+
+14
+00:00:53.661 --> 00:00:55.721
+Here are the three methods side by side.
+
+15
+00:00:56.341 --> 00:01:00.988
+Under the equity method, only Tenbury's own revenue
+
+16
+00:01:00.988 --> 00:01:05.088
+of 3,000 shows, plus one line of income: 100.
+
+17
+00:01:05.088 --> 00:01:06.728
+Net income is 300.
+
+18
+00:01:06.728 --> 00:01:10.737
+Assets are 2,500 plus the investment: 3,000.
+
+19
+00:01:10.737 --> 00:01:14.656
+Liabilities are 1,200, and equity is 1,800.
+
+20
+00:01:15.276 --> 00:01:20.640
+Proportionate consolidation adds half of every Stretton line:
+
+21
+00:01:20.640 --> 00:01:25.829
+revenue of 3,400, assets of 3,300 and liabilities of 1,500.
+
+22
+00:01:25.829 --> 00:01:28.908
+Net income and equity don't change.
+
+23
+00:01:29.528 --> 00:01:33.248
+The acquisition method adds all of Stretton:
+
+24
+00:01:33.248 --> 00:01:38.237
+revenue of 3,800, assets of 4,100 and liabilities of 1,800.
+
+25
+00:01:38.237 --> 00:01:42.465
+Consolidated profit is 400, but 100 belongs to the
+
+26
+00:01:42.465 --> 00:01:47.370
+non-controlling interest, so Tenbury's share is still 300.
+
+27
+00:01:47.990 --> 00:01:50.982
+And equity rises to 2,300, because the
+
+28
+00:01:50.982 --> 00:01:54.839
+non-controlling interest of 500 counts as equity.
+
+29
+00:01:55.459 --> 00:01:58.607
+So: same profit, same parent equity, different size.
+
+30
+00:01:59.977 --> 00:02:01.198
+Now the ratios.
+
+31
+00:02:01.198 --> 00:02:06.894
+Profit margin is 300 over revenue: 10 percent under the equity method,
+
+32
+00:02:06.894 --> 00:02:10.719
+8.8 under proportionate, 7.9 under acquisition.
+
+33
+00:02:11.339 --> 00:02:15.713
+Return on assets: 10 percent, 9.1 and 7.3.
+
+34
+00:02:16.333 --> 00:02:21.815
+Liabilities over equity: 0.67, 0.83 and 0.78.
+
+35
+00:02:22.435 --> 00:02:25.484
+So the equity method looks best on every ratio,
+
+36
+00:02:25.484 --> 00:02:29.052
+because it shows the smallest revenue, assets and debt.
+
+37
+00:02:29.052 --> 00:02:32.295
+Acquisition leverage beats proportionate here only
+
+38
+00:02:32.295 --> 00:02:36.122
+because the non-controlling interest of 500 sits in equity.
+
+39
+00:02:36.742 --> 00:02:39.333
+Think of the equity method as the slim view:
+
+40
+00:02:39.333 --> 00:02:41.982
+one line each, so the ratios look their best.
+
+41
+00:02:43.352 --> 00:02:46.532
+The goodwill choice moves the ratios too.
+
+42
+00:02:46.532 --> 00:02:50.798
+From the Wem Textiles deal: full goodwill of 250 with a
+
+43
+00:02:50.798 --> 00:02:56.150
+non-controlling interest of 200, or partial goodwill of 200 with 150.
+
+44
+00:02:56.770 --> 00:02:59.916
+Full goodwill adds 50 to assets and 50 to equity,
+
+45
+00:02:59.916 --> 00:03:02.291
+through the non-controlling interest.
+
+46
+00:03:02.291 --> 00:03:03.961
+Net income doesn't change.
+
+47
+00:03:04.581 --> 00:03:07.790
+So under full goodwill, return on assets is lower,
+
+48
+00:03:07.790 --> 00:03:11.898
+return on equity is lower, and liabilities over equity is lower.
+
+49
+00:03:11.898 --> 00:03:14.594
+Partial goodwill gives the higher returns.
+
+50
+00:03:15.214 --> 00:03:18.045
+And later impairments are bigger under full goodwill,
+
+51
+00:03:18.045 --> 00:03:20.395
+because there's more goodwill to write down.
+
+52
+00:03:21.765 --> 00:03:22.463
+Your turn.
+
+53
+00:03:22.463 --> 00:03:26.721
+A parent's net income to its owners is 90 under every method.
+
+54
+00:03:26.721 --> 00:03:31.678
+Its assets are 900 under the equity method and 1,200 under acquisition.
+
+55
+00:03:31.678 --> 00:03:35.866
+What is return on assets under each, and which looks better?
+
+56
+00:03:52.006 --> 00:03:55.645
+Under the equity method, 90 over 900: 10 percent.
+
+57
+00:03:56.265 --> 00:04:01.259
+Under acquisition, 90 over 1,200: 7.5 percent.
+
+58
+00:04:01.879 --> 00:04:05.817
+So the equity method looks better: the same profit on fewer assets.
+
+59
+00:04:07.187 --> 00:04:07.694
+To recap.
+
+60
+00:04:07.694 --> 00:04:12.373
+Net income to the parent, and the parent's equity, are the same under every method.
+
+61
+00:04:12.993 --> 00:04:16.901
+The equity method shows the smallest revenue, assets and debt,
+
+62
+00:04:16.901 --> 00:04:20.620
+so it gives the best margin, return on assets and leverage.
+
+63
+00:04:21.240 --> 00:04:24.372
+The acquisition method brings in every line in full,
+
+64
+00:04:24.372 --> 00:04:27.263
+with the non-controlling interest inside equity.
+
+65
+00:04:27.883 --> 00:04:30.896
+And full goodwill means more assets and equity,
+
+66
+00:04:30.896 --> 00:04:33.717
+lower returns, and bigger impairments later.
+
+67
+00:04:33.717 --> 00:04:35.961
+Next: the end-of-chapter questions.
