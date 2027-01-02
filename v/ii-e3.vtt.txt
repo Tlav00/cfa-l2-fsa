@@ -1,0 +1,673 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.976
+End of chapter, item set C for Intercorporate Investments: Welshpool Hotels.
+
+2
+00:00:05.596 --> 00:00:09.869
+It covers LOS 3: the equity method, proportionate consolidation and
+
+3
+00:00:09.869 --> 00:00:14.079
+the acquisition method compared, and what each does to the ratios.
+
+4
+00:00:14.699 --> 00:00:18.804
+A hotel group with a fifty percent joint venture in leisure parks.
+
+5
+00:00:18.804 --> 00:00:23.655
+Four questions: the margin under the equity method, assets under proportionate
+
+6
+00:00:23.655 --> 00:00:28.196
+consolidation, leverage under the acquisition method, and two statements.
+
+7
+00:00:28.816 --> 00:00:32.214
+One item set, four questions, laid out like the exam.
+
+8
+00:00:32.214 --> 00:00:35.228
+Do it at exam pace first, about twelve minutes,
+
+9
+00:00:35.228 --> 00:00:37.985
+then we go through every question together.
+
+10
+00:00:39.955 --> 00:00:42.121
+Item set C: Welshpool Hotels.
+
+11
+00:00:42.121 --> 00:00:46.453
+Questions 9 to 12, twelve points, 12 minutes at exam pace.
+
+12
+00:00:47.073 --> 00:00:50.040
+Read the four questions first, so you know what to hunt for.
+
+13
+00:00:50.660 --> 00:00:54.286
+Then read the case once, marking the numbers each question needs.
+
+14
+00:00:54.906 --> 00:00:56.808
+Budget 3 minutes a question.
+
+15
+00:00:56.808 --> 00:01:01.496
+A long calculation can take 4; a concept question should take 1 or 2.
+
+16
+00:01:02.116 --> 00:01:03.438
+Stuck after 4 minutes?
+
+17
+00:01:03.438 --> 00:01:05.480
+Pick your best answer and move on.
+
+18
+00:01:05.480 --> 00:01:07.822
+There is no penalty for a wrong answer.
+
+19
+00:01:08.992 --> 00:01:10.075
+Welshpool Hotels.
+
+20
+00:01:10.075 --> 00:01:14.976
+The margin under the equity method, assets under proportionate consolidation,
+
+21
+00:01:14.976 --> 00:01:18.668
+leverage under the acquisition method, and two statements.
+
+22
+00:01:19.288 --> 00:01:20.639
+Read the whole case now.
+
+23
+00:01:20.639 --> 00:01:23.340
+Pause the video if you need longer on this page.
+
+24
+00:01:26.010 --> 00:01:27.404
+And the four questions.
+
+25
+00:01:27.404 --> 00:01:30.797
+Do them now, at exam pace: about 12 minutes for the set.
+
+26
+00:01:31.967 --> 00:01:35.573
+Here is the whole case and all four questions on one screen.
+
+27
+00:01:35.573 --> 00:01:38.278
+Pause the video now and do them at exam pace.
+
+28
+00:01:38.278 --> 00:01:42.305
+Write down your answers, and how sure you are, before you carry on.
+
+29
+00:01:46.925 --> 00:01:47.197
+Done?
+
+30
+00:01:47.197 --> 00:01:50.788
+Let's go through it together, the way you'd tackle it in the exam.
+
+31
+00:01:52.258 --> 00:01:53.924
+Let's read the case together.
+
+32
+00:01:53.924 --> 00:01:57.543
+As we go, I'll mark what matters, and which question it is for.
+
+33
+00:01:58.563 --> 00:02:02.409
+Paragraph 1: a fifty percent joint venture, bought at book value.
+
+34
+00:02:03.329 --> 00:02:05.901
+Exhibit 1: both companies, line by line.
+
+35
+00:02:06.821 --> 00:02:09.301
+Paragraph 3: three methods to compare.
+
+36
+00:02:10.221 --> 00:02:11.178
+Paragraph 4.
+
+37
+00:02:11.178 --> 00:02:15.647
+Mark: lowers Welshpool’s return on assets but leaves its
+
+38
+00:02:15.647 --> 00:02:20.515
+net income unchanged; and the NCI in Newtown is $300 million.
+
+39
+00:02:20.515 --> 00:02:22.430
+That is for Question 12.
+
+40
+00:02:23.350 --> 00:02:25.006
+That is everything we need.
+
+41
+00:02:25.006 --> 00:02:26.601
+Now, question by question.
+
+42
+00:02:28.171 --> 00:02:29.415
+Question 9.
+
+43
+00:02:29.415 --> 00:02:38.350
+Under the equity method, Welshpool’s net profit margin is closest to: A, 10.7%.
+
+44
+00:02:38.350 --> 00:02:39.368
+B, 12.5%.
+
+45
+00:02:39.368 --> 00:02:40.273
+C, 9.4%.
+
+46
+00:02:40.893 --> 00:02:42.565
+So what is it really asking?
+
+47
+00:02:42.565 --> 00:02:44.954
+Net income over Welshpool’s own revenue.
+
+48
+00:02:45.574 --> 00:02:46.633
+Where do we look?
+
+49
+00:02:46.633 --> 00:02:47.257
+Exhibit 1.
+
+50
+00:02:47.877 --> 00:02:49.345
+So, the numbers we need.
+
+51
+00:02:49.965 --> 00:02:56.242
+Welshpool: revenue 2,400, expenses 2,160, from Exhibit 1.
+
+52
+00:02:56.862 --> 00:03:01.220
+Newtown profit: 800 − 680, from Exhibit 1.
+
+53
+00:03:02.390 --> 00:03:03.259
+The formula.
+
+54
+00:03:03.259 --> 00:03:04.781
+Net income ÷ revenue.
+
+55
+00:03:04.781 --> 00:03:07.316
+And our numbers are right under it.
+
+56
+00:03:07.936 --> 00:03:08.798
+Your turn first.
+
+57
+00:03:08.798 --> 00:03:12.893
+Have a go with these numbers, then press play and we will check it together.
+
+58
+00:03:16.013 --> 00:03:17.477
+Right, here's how I'd work it.
+
+59
+00:03:18.297 --> 00:03:31.202
+First, net income = 2,400 − 2,160 + 50% × (800 − 680) = 240 + 60 = 300.
+
+60
+00:03:31.822 --> 00:03:36.996
+Then, 300 ÷ 2,400 = 12.5%
+
+61
+00:03:38.166 --> 00:03:39.400
+Which one would you pick?
+
+62
+00:03:39.400 --> 00:03:41.028
+Let us check each option in turn.
+
+63
+00:03:42.848 --> 00:03:45.975
+A is incorrect because 10.7% adds half of
+
+64
+00:03:45.975 --> 00:03:49.559
+Newtown’s revenue, proportionate consolidation.
+
+65
+00:03:50.179 --> 00:03:54.220
+B is correct because net income of 300 over
+
+66
+00:03:54.220 --> 00:03:58.168
+Welshpool’s own revenue of 2,400 is 12.5%.
+
+67
+00:03:58.788 --> 00:04:04.962
+C is incorrect because 9.4% adds all of Newtown’s revenue, the acquisition method.
+
+68
+00:04:05.582 --> 00:04:06.886
+So the answer is B.
+
+69
+00:04:07.506 --> 00:04:08.946
+Remember it: The slim view.
+
+70
+00:04:09.566 --> 00:04:10.875
+Time: about a minute.
+
+71
+00:04:12.645 --> 00:04:13.911
+Question 10.
+
+72
+00:04:13.911 --> 00:04:17.497
+Under proportionate consolidation,
+
+73
+00:04:17.497 --> 00:04:23.720
+Welshpool’s total assets are closest to: A, $3,300 million.
+
+74
+00:04:23.720 --> 00:04:25.619
+B, $4,600 million.
+
+75
+00:04:25.619 --> 00:04:27.518
+C, $3,800 million.
+
+76
+00:04:28.138 --> 00:04:29.796
+So what is it really asking?
+
+77
+00:04:29.796 --> 00:04:31.810
+Own assets plus half of Newtown’s.
+
+78
+00:04:32.430 --> 00:04:33.489
+Where do we look?
+
+79
+00:04:33.489 --> 00:04:34.113
+Exhibit 1.
+
+80
+00:04:34.733 --> 00:04:36.201
+So, the numbers we need.
+
+81
+00:04:36.821 --> 00:04:40.736
+Assets: 3,000 and 1,600, from Exhibit 1.
+
+82
+00:04:41.906 --> 00:04:42.721
+The formula.
+
+83
+00:04:42.721 --> 00:04:44.283
+Own + share × investee.
+
+84
+00:04:44.283 --> 00:04:46.659
+And our numbers are right under it.
+
+85
+00:04:47.279 --> 00:04:48.141
+Your turn first.
+
+86
+00:04:48.141 --> 00:04:52.236
+Have a go with these numbers, then press play and we will check it together.
+
+87
+00:04:55.356 --> 00:04:56.819
+Right, here's how I'd work it.
+
+88
+00:04:57.639 --> 00:05:04.658
+First, 3,000 + 50% × 1,600 = $3,800 million
+
+89
+00:05:05.278 --> 00:05:08.244
+Then, the investment line of 300 disappears:
+
+90
+00:05:08.244 --> 00:05:12.152
+its share of Newtown’s assets and liabilities replaces it.
+
+91
+00:05:13.322 --> 00:05:14.556
+Which one would you pick?
+
+92
+00:05:14.556 --> 00:05:16.185
+Let us check each option in turn.
+
+93
+00:05:18.005 --> 00:05:21.179
+A is incorrect because $3,300 million is the
+
+94
+00:05:21.179 --> 00:05:24.570
+equity method figure, with the investment line.
+
+95
+00:05:25.190 --> 00:05:28.827
+B is incorrect because $4,600 million adds all
+
+96
+00:05:28.827 --> 00:05:32.306
+of Newtown’s assets, the acquisition method.
+
+97
+00:05:32.926 --> 00:05:37.424
+C is correct because proportionate consolidation adds
+
+98
+00:05:37.424 --> 00:05:42.431
+half of Newtown’s 1,600 to Welshpool’s 3,000, giving 3,800.
+
+99
+00:05:43.051 --> 00:05:44.321
+So the answer is C.
+
+100
+00:05:44.941 --> 00:05:46.747
+Remember it: Share of every line.
+
+101
+00:05:47.367 --> 00:05:48.745
+Time: 20 seconds.
+
+102
+00:05:50.515 --> 00:05:51.710
+Question 11.
+
+103
+00:05:51.710 --> 00:05:55.795
+Under the acquisition method, Welshpool’s
+
+104
+00:05:55.795 --> 00:06:00.876
+liabilities-to-equity ratio is closest to: A, 1.19.
+
+105
+00:06:00.876 --> 00:06:01.673
+B, 1.39.
+
+106
+00:06:01.673 --> 00:06:02.470
+C, 0.83.
+
+107
+00:06:03.090 --> 00:06:04.862
+So what is it really asking?
+
+108
+00:06:04.862 --> 00:06:08.089
+All the liabilities, over equity including the NCI.
+
+109
+00:06:08.709 --> 00:06:09.768
+Where do we look?
+
+110
+00:06:09.768 --> 00:06:10.392
+Exhibit 1.
+
+111
+00:06:11.012 --> 00:06:12.480
+So, the numbers we need.
+
+112
+00:06:13.100 --> 00:06:17.403
+Liabilities: 1,500 and 1,000, from Exhibit 1.
+
+113
+00:06:18.023 --> 00:06:24.295
+Welshpool equity: 1,800, from 3,000 + 300 − 1,500.
+
+114
+00:06:25.465 --> 00:06:26.405
+The formula.
+
+115
+00:06:26.405 --> 00:06:29.225
+Liabilities ÷ (parent equity + NCI).
+
+116
+00:06:29.225 --> 00:06:31.967
+And our numbers are right under it.
+
+117
+00:06:32.587 --> 00:06:33.449
+Your turn first.
+
+118
+00:06:33.449 --> 00:06:37.544
+Have a go with these numbers, then press play and we will check it together.
+
+119
+00:06:40.664 --> 00:06:42.128
+Right, here's how I'd work it.
+
+120
+00:06:42.948 --> 00:06:49.456
+First, liabilities = 1,500 + 1,000 = 2,500.
+
+121
+00:06:49.456 --> 00:06:58.841
+Equity = 1,800 + NCI of 50% × (1,600 − 1,000) = 300, so 2,100.
+
+122
+00:06:59.461 --> 00:07:05.413
+Then, 2,500 ÷ 2,100 = 1.19
+
+123
+00:07:06.583 --> 00:07:07.817
+Which one would you pick?
+
+124
+00:07:07.817 --> 00:07:09.445
+Let us check each option in turn.
+
+125
+00:07:11.265 --> 00:07:15.728
+A is correct because liabilities of 2,500 over
+
+126
+00:07:15.728 --> 00:07:20.578
+total equity of 2,100, including the NCI, is 1.19.
+
+127
+00:07:21.198 --> 00:07:25.969
+B is incorrect because 1.39 leaves the NCI out of equity.
+
+128
+00:07:26.589 --> 00:07:31.039
+C is incorrect because 0.83 is the equity method ratio.
+
+129
+00:07:31.659 --> 00:07:32.917
+So the answer is A.
+
+130
+00:07:33.537 --> 00:07:35.795
+Remember it: NCI sits in equity.
+
+131
+00:07:36.415 --> 00:07:37.724
+Time: about a minute.
+
+132
+00:07:39.494 --> 00:07:40.373
+Question 12.
+
+133
+00:07:40.373 --> 00:07:43.304
+Which of Dolman’s statements is correct?
+
+134
+00:07:43.304 --> 00:07:44.769
+A, Statement 1 only.
+
+135
+00:07:44.769 --> 00:07:46.234
+B, Statement 2 only.
+
+136
+00:07:46.234 --> 00:07:47.626
+C, Both statements.
+
+137
+00:07:48.246 --> 00:07:49.759
+So what is it really asking?
+
+138
+00:07:49.759 --> 00:07:51.812
+Check each claim against your numbers.
+
+139
+00:07:52.432 --> 00:07:53.490
+Where do we look?
+
+140
+00:07:53.490 --> 00:07:54.237
+Paragraph 4.
+
+141
+00:07:55.407 --> 00:07:55.951
+The rule.
+
+142
+00:07:55.951 --> 00:07:57.646
+Same profit, different size.
+
+143
+00:07:58.266 --> 00:07:59.128
+Your turn first.
+
+144
+00:07:59.128 --> 00:08:03.223
+Have a go with these numbers, then press play and we will check it together.
+
+145
+00:08:06.343 --> 00:08:07.806
+Right, here's how I'd work it.
+
+146
+00:08:08.626 --> 00:08:16.572
+First, Statement 1: ROA falls from 9.1% to 7.9%; net income stays at 300.
+
+147
+00:08:16.572 --> 00:08:17.443
+Correct.
+
+148
+00:08:18.063 --> 00:08:23.480
+Then, Statement 2: the NCI is 50% of Newtown’s net assets of 600,
+
+149
+00:08:23.480 --> 00:08:27.231
+which is 300, and it is part of total equity.
+
+150
+00:08:27.231 --> 00:08:27.898
+Correct.
+
+151
+00:08:29.068 --> 00:08:30.301
+Which one would you pick?
+
+152
+00:08:30.301 --> 00:08:31.930
+Let us check each option in turn.
+
+153
+00:08:33.750 --> 00:08:36.732
+A is incorrect because Statement 2 is also correct.
+
+154
+00:08:37.352 --> 00:08:40.436
+B is incorrect because Statement 1 is also correct.
+
+155
+00:08:41.056 --> 00:08:46.623
+C is correct because proportionate consolidation adds assets but not profit,
+
+156
+00:08:46.623 --> 00:08:50.872
+and under acquisition the NCI of 300 sits in total equity.
+
+157
+00:08:51.492 --> 00:08:52.762
+So the answer is C.
+
+158
+00:08:53.382 --> 00:08:55.712
+Remember it: Same profit, different size.
+
+159
+00:08:56.332 --> 00:08:57.692
+Time: 30 seconds.
+
+160
+00:08:59.462 --> 00:09:00.483
+That's item set C.
+
+161
+00:09:00.483 --> 00:09:02.356
+Check your answers against these.
+
+162
+00:09:02.976 --> 00:09:04.744
+Here is what this item set trained.
+
+163
+00:09:06.914 --> 00:09:10.342
+Net income is the same under every method: work it out once.
+
+164
+00:09:10.962 --> 00:09:15.186
+Proportionate: your share of every line; acquisition: every line in full.
+
+165
+00:09:15.806 --> 00:09:19.258
+Under acquisition, total equity includes the NCI.
+
+166
+00:09:19.258 --> 00:09:21.090
+Divide by it for leverage.
+
+167
+00:09:21.710 --> 00:09:26.309
+The equity method shows the best margin and ROA and the lowest leverage.
+
+168
+00:09:26.929 --> 00:09:30.913
+That completes the end-of-chapter questions for Intercorporate Investments.

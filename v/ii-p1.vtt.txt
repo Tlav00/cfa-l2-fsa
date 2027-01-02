@@ -1,0 +1,621 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.805
+Practice, warm-up item set: Rhayader Paper.
+
+2
+00:00:03.425 --> 00:00:06.931
+It covers a warm-up item set: significant influence,
+
+3
+00:00:06.931 --> 00:00:12.527
+equity income with a downstream sale, a bargain purchase, and a US GAAP share gain.
+
+4
+00:00:13.147 --> 00:00:17.314
+A paper maker with a small stake and a board seat, an associate it
+
+5
+00:00:17.314 --> 00:00:21.796
+sells chemicals to, a mill bought cheaply, and a US rival’s share gain.
+
+6
+00:00:22.416 --> 00:00:24.259
+Four short questions to warm up.
+
+7
+00:00:24.259 --> 00:00:27.599
+Try each one before we work it, about five minutes in all.
+
+8
+00:00:29.569 --> 00:00:31.313
+Warm-up: Rhayader Paper.
+
+9
+00:00:31.313 --> 00:00:35.382
+Questions 1 to 4, twelve points, 5 minutes at exam pace.
+
+10
+00:00:36.002 --> 00:00:37.697
+Read the four questions first.
+
+11
+00:00:38.317 --> 00:00:39.775
+Aim for about a minute each.
+
+12
+00:00:40.945 --> 00:00:41.980
+Rhayader Paper.
+
+13
+00:00:41.980 --> 00:00:46.190
+Significant influence, equity income after a downstream sale,
+
+14
+00:00:46.190 --> 00:00:50.055
+a bargain purchase, and where a US GAAP share gain goes.
+
+15
+00:00:50.675 --> 00:00:52.025
+Read the whole case now.
+
+16
+00:00:52.025 --> 00:00:54.727
+Pause the video if you need longer on this page.
+
+17
+00:00:57.397 --> 00:00:58.839
+And the four questions.
+
+18
+00:00:58.839 --> 00:01:02.289
+Do them now, at exam pace: about 5 minutes for the set.
+
+19
+00:01:03.459 --> 00:01:07.065
+Here is the whole case and all four questions on one screen.
+
+20
+00:01:07.065 --> 00:01:09.770
+Pause the video now and do them at exam pace.
+
+21
+00:01:09.770 --> 00:01:13.797
+Write down your answers, and how sure you are, before you carry on.
+
+22
+00:01:18.417 --> 00:01:18.689
+Done?
+
+23
+00:01:18.689 --> 00:01:22.280
+Let's go through it together, the way you'd tackle it in the exam.
+
+24
+00:01:23.750 --> 00:01:25.416
+Let's read the case together.
+
+25
+00:01:25.416 --> 00:01:29.035
+As we go, I'll mark what matters, and which question it is for.
+
+26
+00:01:30.055 --> 00:01:33.087
+Paragraph 1: eighteen percent and two board seats.
+
+27
+00:01:34.007 --> 00:01:36.720
+Paragraph 2: an associate, and a sale to it.
+
+28
+00:01:37.640 --> 00:01:40.244
+Paragraph 3: a mill bought below its value.
+
+29
+00:01:41.164 --> 00:01:43.443
+Paragraph 4: a US GAAP rival.
+
+30
+00:01:44.363 --> 00:01:46.020
+That is everything we need.
+
+31
+00:01:46.020 --> 00:01:47.615
+Now, question by question.
+
+32
+00:01:49.185 --> 00:01:49.967
+Question 1.
+
+33
+00:01:49.967 --> 00:01:54.090
+Rhayader most likely accounts for its stake in Crossgates:
+
+34
+00:01:54.090 --> 00:01:56.934
+A, at fair value through profit or loss.
+
+35
+00:01:56.934 --> 00:01:58.783
+B, with the equity method.
+
+36
+00:01:58.783 --> 00:02:00.987
+C, by consolidating Crossgates.
+
+37
+00:02:01.607 --> 00:02:03.240
+So what is it really asking?
+
+38
+00:02:03.240 --> 00:02:04.816
+Is there a say, or control?
+
+39
+00:02:05.436 --> 00:02:06.522
+Where do we look?
+
+40
+00:02:06.522 --> 00:02:07.288
+Paragraph 1.
+
+41
+00:02:07.908 --> 00:02:09.377
+So, the numbers we need.
+
+42
+00:02:09.997 --> 00:02:14.104
+Crossgates: 18%, 2 of 6 directors, from paragraph 1.
+
+43
+00:02:15.274 --> 00:02:15.847
+The rule.
+
+44
+00:02:15.847 --> 00:02:18.013
+A say, not control: equity method.
+
+45
+00:02:18.013 --> 00:02:20.243
+And our numbers are right under it.
+
+46
+00:02:20.863 --> 00:02:21.725
+Your turn first.
+
+47
+00:02:21.725 --> 00:02:25.820
+Have a go with these numbers, then press play and we will check it together.
+
+48
+00:02:28.940 --> 00:02:30.403
+Right, here's how I'd work it.
+
+49
+00:02:31.223 --> 00:02:36.407
+First, eighteen percent is below 20%, but two board seats give Rhayader a say.
+
+50
+00:02:37.027 --> 00:02:39.704
+Then, A say without control: the equity method.
+
+51
+00:02:40.874 --> 00:02:42.107
+Which one would you pick?
+
+52
+00:02:42.107 --> 00:02:43.736
+Let us check each option in turn.
+
+53
+00:02:45.556 --> 00:02:47.918
+A is incorrect because the board seats give
+
+54
+00:02:47.918 --> 00:02:50.884
+significant influence, so it is not a passive holding.
+
+55
+00:02:51.504 --> 00:02:57.085
+B is correct because two of six board seats show significant influence, even at 18%.
+
+56
+00:02:57.705 --> 00:03:01.458
+C is incorrect because two of six directors is not control.
+
+57
+00:03:02.078 --> 00:03:03.382
+So the answer is B.
+
+58
+00:03:04.002 --> 00:03:06.672
+Remember it: Look for the say, not the percentage.
+
+59
+00:03:07.292 --> 00:03:08.670
+Time: 20 seconds.
+
+60
+00:03:10.440 --> 00:03:11.460
+Question 2.
+
+61
+00:03:11.460 --> 00:03:18.967
+Rhayader’s equity income from Nantmel for the year is closest to: A, $60 million.
+
+62
+00:03:18.967 --> 00:03:20.357
+B, $40 million.
+
+63
+00:03:20.357 --> 00:03:21.747
+C, $54 million.
+
+64
+00:03:22.367 --> 00:03:24.113
+So what is it really asking?
+
+65
+00:03:24.113 --> 00:03:27.169
+Share of profit, less the share of unsold profit.
+
+66
+00:03:27.789 --> 00:03:28.829
+Where do we look?
+
+67
+00:03:28.829 --> 00:03:29.563
+Paragraph 2.
+
+68
+00:03:30.183 --> 00:03:31.651
+So, the numbers we need.
+
+69
+00:03:32.271 --> 00:03:34.740
+Stake: 30%, from paragraph 2.
+
+70
+00:03:35.360 --> 00:03:38.855
+Nantmel profit: $200m, from paragraph 2.
+
+71
+00:03:39.475 --> 00:03:43.521
+Unsold profit: 40 × 50%, from paragraph 2.
+
+72
+00:03:44.691 --> 00:03:45.576
+The formula.
+
+73
+00:03:45.576 --> 00:03:48.230
+Share of NI − share × unsold profit.
+
+74
+00:03:48.230 --> 00:03:50.810
+And our numbers are right under it.
+
+75
+00:03:51.430 --> 00:03:52.292
+Your turn first.
+
+76
+00:03:52.292 --> 00:03:56.386
+Have a go with these numbers, then press play and we will check it together.
+
+77
+00:03:59.506 --> 00:04:00.970
+Right, here's how I'd work it.
+
+78
+00:04:01.790 --> 00:04:06.892
+First, share of profit: 30% × 200 = 60.
+
+79
+00:04:06.892 --> 00:04:10.686
+Deferred: 30% × 40 × 50% = 6.
+
+80
+00:04:11.306 --> 00:04:14.793
+Then, 60 − 6 = $54 million
+
+81
+00:04:15.963 --> 00:04:17.197
+Which one would you pick?
+
+82
+00:04:17.197 --> 00:04:18.825
+Let us check each option in turn.
+
+83
+00:04:20.645 --> 00:04:26.161
+A is incorrect because $60 million forgets the profit on the chemicals still unused.
+
+84
+00:04:26.781 --> 00:04:30.062
+B is incorrect because $40 million defers all
+
+85
+00:04:30.062 --> 00:04:33.416
+20 of the unsold profit, not Rhayader’s share.
+
+86
+00:04:34.036 --> 00:04:37.887
+C is correct because the share of profit of 60 less
+
+87
+00:04:37.887 --> 00:04:41.814
+Rhayader’s 30% share of the unsold profit, 6, is 54.
+
+88
+00:04:42.434 --> 00:04:43.704
+So the answer is C.
+
+89
+00:04:44.324 --> 00:04:46.157
+Remember it: Your share, both ways.
+
+90
+00:04:46.777 --> 00:04:48.086
+Time: about a minute.
+
+91
+00:04:49.856 --> 00:04:50.793
+Question 3.
+
+92
+00:04:50.793 --> 00:04:55.395
+The purchase of Newbridge Mill most likely results in:
+
+93
+00:04:55.395 --> 00:04:58.378
+A, a gain of $30 million in profit.
+
+94
+00:04:58.378 --> 00:05:03.320
+B, negative goodwill of $30 million, deducted from assets.
+
+95
+00:05:03.320 --> 00:05:06.047
+C, a gain of $30 million in OCI.
+
+96
+00:05:06.667 --> 00:05:08.198
+So what is it really asking?
+
+97
+00:05:08.198 --> 00:05:10.275
+Compare the price with the net assets.
+
+98
+00:05:10.895 --> 00:05:11.970
+Where do we look?
+
+99
+00:05:11.970 --> 00:05:12.728
+Paragraph 3.
+
+100
+00:05:13.348 --> 00:05:14.816
+So, the numbers we need.
+
+101
+00:05:15.436 --> 00:05:19.216
+Price: $450m, from paragraph 3.
+
+102
+00:05:19.836 --> 00:05:24.406
+FV net assets: $480m, from paragraph 3.
+
+103
+00:05:25.576 --> 00:05:26.502
+The formula.
+
+104
+00:05:26.502 --> 00:05:28.972
+Gain = FV of net assets − price.
+
+105
+00:05:28.972 --> 00:05:31.673
+And our numbers are right under it.
+
+106
+00:05:32.293 --> 00:05:33.155
+Your turn first.
+
+107
+00:05:33.155 --> 00:05:37.250
+Have a go with these numbers, then press play and we will check it together.
+
+108
+00:05:40.370 --> 00:05:41.833
+Right, here's how I'd work it.
+
+109
+00:05:42.653 --> 00:05:49.678
+First, 480 − 450 = 30: Rhayader paid less than the net assets are worth.
+
+110
+00:05:50.298 --> 00:05:54.310
+Then, after re-checking the values, the 30 is a gain in profit.
+
+111
+00:05:55.480 --> 00:05:56.714
+Which one would you pick?
+
+112
+00:05:56.714 --> 00:05:58.342
+Let us check each option in turn.
+
+113
+00:06:00.162 --> 00:06:02.613
+A is correct because a bargain purchase,
+
+114
+00:06:02.613 --> 00:06:06.472
+once the values are re-checked, is a gain recognised in profit.
+
+115
+00:06:07.092 --> 00:06:11.143
+B is incorrect because neither standard allows negative goodwill.
+
+116
+00:06:11.763 --> 00:06:15.649
+C is incorrect because the gain goes to profit, not OCI.
+
+117
+00:06:16.269 --> 00:06:17.528
+So the answer is A.
+
+118
+00:06:18.148 --> 00:06:20.129
+Remember it: A bargain is a gain.
+
+119
+00:06:20.749 --> 00:06:22.126
+Time: 20 seconds.
+
+120
+00:06:23.896 --> 00:06:24.776
+Question 4.
+
+121
+00:06:24.776 --> 00:06:30.690
+The US rival most likely recognises the $12 million share gain: A, in OCI.
+
+122
+00:06:30.690 --> 00:06:32.049
+B, in net income.
+
+123
+00:06:32.049 --> 00:06:37.084
+C, in OCI, and moves it to net income when the shares are sold.
+
+124
+00:06:37.704 --> 00:06:39.486
+So what is it really asking?
+
+125
+00:06:39.486 --> 00:06:42.223
+Does US GAAP give an OCI choice for shares?
+
+126
+00:06:42.843 --> 00:06:43.901
+Where do we look?
+
+127
+00:06:43.901 --> 00:06:44.648
+Paragraph 4.
+
+128
+00:06:45.268 --> 00:06:46.737
+So, the numbers we need.
+
+129
+00:06:47.357 --> 00:06:51.412
+US rival: share gain $12m, from paragraph 4.
+
+130
+00:06:52.582 --> 00:06:53.223
+The rule.
+
+131
+00:06:53.223 --> 00:06:54.718
+US GAAP shares: FVPL.
+
+132
+00:06:54.718 --> 00:06:57.210
+And our numbers are right under it.
+
+133
+00:06:57.830 --> 00:06:58.692
+Your turn first.
+
+134
+00:06:58.692 --> 00:07:02.787
+Have a go with these numbers, then press play and we will check it together.
+
+135
+00:07:05.907 --> 00:07:07.370
+Right, here's how I'd work it.
+
+136
+00:07:08.190 --> 00:07:10.898
+First, US GAAP measures equity shares at
+
+137
+00:07:10.898 --> 00:07:14.013
+fair value through profit, with no OCI choice.
+
+138
+00:07:14.633 --> 00:07:16.433
+Then, the gain is in net income.
+
+139
+00:07:17.603 --> 00:07:18.836
+Which one would you pick?
+
+140
+00:07:18.836 --> 00:07:20.465
+Let us check each option in turn.
+
+141
+00:07:22.285 --> 00:07:27.182
+A is incorrect because US GAAP offers no OCI option for equity shares.
+
+142
+00:07:27.802 --> 00:07:30.676
+B is correct because US GAAP puts fair value
+
+143
+00:07:30.676 --> 00:07:33.551
+changes on equity shares through net income.
+
+144
+00:07:34.171 --> 00:07:38.522
+C is incorrect because it describes available-for-sale debt, not shares.
+
+145
+00:07:39.142 --> 00:07:40.446
+So the answer is B.
+
+146
+00:07:41.066 --> 00:07:43.662
+Remember it: US GAAP shares: profit only.
+
+147
+00:07:44.282 --> 00:07:45.660
+Time: 20 seconds.
+
+148
+00:07:47.430 --> 00:07:48.208
+That's warm-up.
+
+149
+00:07:48.208 --> 00:07:49.920
+Check your answers against these.
+
+150
+00:07:50.540 --> 00:07:52.308
+Here is what this item set trained.
+
+151
+00:07:54.478 --> 00:07:58.430
+Board seats can mean influence below 20%: the equity method.
+
+152
+00:07:59.050 --> 00:08:02.823
+Defer your share of the unsold profit, whichever way the goods went.
+
+153
+00:08:03.443 --> 00:08:06.920
+Paying less than the net assets are worth is a gain in profit.
+
+154
+00:08:07.540 --> 00:08:11.666
+US GAAP puts share gains through profit, with no OCI choice.
+
+155
+00:08:12.286 --> 00:08:16.571
+Next: a practice item set at full exam difficulty, Llanidloes Wool.

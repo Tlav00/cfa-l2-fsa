@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.661
+Practice, rapid recall: the patterns and traps in Intercorporate Investments.
+
+2
+00:00:05.281 --> 00:00:07.851
+It covers the traps Level II sets in this topic,
+
+3
+00:00:07.851 --> 00:00:11.439
+and the words in a question that tell you which pattern you are in.
+
+4
+00:00:12.059 --> 00:00:14.558
+Fifteen traps, each with the way to avoid it,
+
+5
+00:00:14.558 --> 00:00:18.391
+then the cue words that tell you which pattern a question is testing.
+
+6
+00:00:19.011 --> 00:00:22.790
+Before each trick appears, say out loud how you would avoid the trap.
+
+7
+00:00:22.790 --> 00:00:24.268
+Pause whenever you need to.
+
+8
+00:00:26.238 --> 00:00:29.176
+Counting dividends from an associate as income.
+
+9
+00:00:29.176 --> 00:00:31.739
+To remember it: Dividends are not income.
+
+10
+00:00:32.359 --> 00:00:35.018
+Depreciating all of the extra value of the
+
+11
+00:00:35.018 --> 00:00:37.866
+associate’s assets, not the investor’s share.
+
+12
+00:00:37.866 --> 00:00:39.891
+To remember it: Your share only.
+
+13
+00:00:40.511 --> 00:00:43.137
+Amortising the goodwill inside an associate.
+
+14
+00:00:43.137 --> 00:00:45.285
+To remember it: Goodwill sits still.
+
+15
+00:00:45.905 --> 00:00:50.726
+Deferring all of the unsold profit, or none because the sale was downstream.
+
+16
+00:00:50.726 --> 00:00:53.137
+To remember it: Your share, both ways.
+
+17
+00:00:53.757 --> 00:00:57.173
+Putting a US GAAP company’s share gains in OCI.
+
+18
+00:00:57.173 --> 00:01:00.370
+To remember it: US GAAP shares: profit only.
+
+19
+00:01:01.540 --> 00:01:07.204
+Moving an IFRS gain on shares held at FVOCI into profit when they are sold.
+
+20
+00:01:07.204 --> 00:01:10.602
+To remember it: Equity at OCI never recycles.
+
+21
+00:01:11.222 --> 00:01:17.086
+Letting an IFRS industrial company use the fair value option for its associate.
+
+22
+00:01:17.086 --> 00:01:19.536
+To remember it: IFRS: funds only.
+
+23
+00:01:20.156 --> 00:01:24.345
+Using book values instead of fair values for the target’s net assets.
+
+24
+00:01:24.345 --> 00:01:26.651
+To remember it: Fair value everything.
+
+25
+00:01:27.271 --> 00:01:32.522
+Leaving out an unrecorded intangible, or a contingent payment, at the purchase date.
+
+26
+00:01:32.522 --> 00:01:35.273
+To remember it: Fair value the promise, too.
+
+27
+00:01:35.893 --> 00:01:38.967
+Giving a US GAAP acquirer partial goodwill.
+
+28
+00:01:38.967 --> 00:01:41.613
+To remember it: Partial is IFRS only.
+
+29
+00:01:42.783 --> 00:01:45.762
+Showing a bargain purchase as negative goodwill.
+
+30
+00:01:45.762 --> 00:01:47.995
+To remember it: A bargain is a gain.
+
+31
+00:01:48.615 --> 00:01:51.904
+Reversing a goodwill impairment when the unit recovers.
+
+32
+00:01:51.904 --> 00:01:53.817
+To remember it: Once gone, gone.
+
+33
+00:01:54.437 --> 00:01:58.330
+Giving the IFRS one-step loss for a US GAAP question.
+
+34
+00:01:58.330 --> 00:02:01.415
+To remember it: US GAAP: implied goodwill.
+
+35
+00:02:02.035 --> 00:02:05.737
+Deciding who consolidates an SPE by who owns its shares.
+
+36
+00:02:05.737 --> 00:02:08.051
+To remember it: Who takes the risk?
+
+37
+00:02:08.671 --> 00:02:12.617
+Leaving the NCI out of equity under the acquisition method.
+
+38
+00:02:12.617 --> 00:02:14.957
+To remember it: NCI sits in equity.
+
+39
+00:02:16.127 --> 00:02:19.384
+When it says “most likely accounts for”: Find the say:
+
+40
+00:02:19.384 --> 00:02:21.978
+none, influence, shared control or control.
+
+41
+00:02:22.598 --> 00:02:25.861
+When it says “equity income”: Share of profit
+
+42
+00:02:25.861 --> 00:02:29.196
+− extra depreciation − share of unsold profit.
+
+43
+00:02:29.816 --> 00:02:33.813
+When it says “carrying amount”: Cost + equity income − dividends.
+
+44
+00:02:34.433 --> 00:02:37.735
+When it says “goodwill is closest to”: Fair values first;
+
+45
+00:02:37.735 --> 00:02:40.109
+then full or partial, and which standard.
+
+46
+00:02:40.729 --> 00:02:43.753
+When it says “impairment loss”: IFRS: one step.
+
+47
+00:02:43.753 --> 00:02:46.068
+US GAAP: two, with implied goodwill.
+
+48
+00:02:46.688 --> 00:02:51.772
+When it says “consolidate the SPE”: Control, or most of the risks and rewards.
+
+49
+00:02:52.392 --> 00:02:55.154
+When it says “under the acquisition method”:
+
+50
+00:02:55.154 --> 00:02:58.670
+Every line in, NCI in equity; same profit to the parent.
+
+51
+00:02:59.840 --> 00:03:03.376
+Most wrong answers use the whole amount instead of your share,
+
+52
+00:03:03.376 --> 00:03:05.430
+or book value instead of fair value.
+
+53
+00:03:06.050 --> 00:03:09.754
+Statements test the standard: US GAAP shares through profit,
+
+54
+00:03:09.754 --> 00:03:12.286
+full goodwill, anyone may use fair value.
+
+55
+00:03:12.906 --> 00:03:16.102
+Read the cue words first; they tell you which pattern you are in.
+
+56
+00:03:16.722 --> 00:03:20.360
+Then work it, and check the trap that the distractors are built on.
+
+57
+00:03:20.980 --> 00:03:23.753
+That completes Intercorporate Investments.
+
+58
+00:03:23.753 --> 00:03:25.602
+Next: Employee Compensation.

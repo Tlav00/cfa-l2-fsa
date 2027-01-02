@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis of Financial Institutions calculation drill</title>
+<meta name="claude:search" content="CFA Level II FSA Analysis of Financial Institutions calculation drill: building CET1 capital with its deductions, the CET1, Tier 1 and total capital ratios against Basel III and the conservation buffer, the room above the buffer and a dividend, the liquidity coverage and net stable funding ratios, asset quality ratios, the allowance roll-forward, the net interest margin, ROA, ROE and leverage, the P&amp;C combined ratio with dividends, the L&amp;H benefits and expense ratios, and investment yield against total investment return, with new numbers every time and BA II Plus keys.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap"><style id="site-white">:root,:root[data-theme]{color-scheme:light!important;--head:#ffffff;--panel:#f5f6f8;--teal:#1f4e8c}.top{background:#fff!important;border-bottom:1px solid #dcdfe3}.top,.top *{color:#1b1b1b!important}*{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif!important}</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Financial Statement Analysis: Analysis of Financial Institutions</p><h1>Financial Institutions calculation drill</h1>
+<p class="lede">Ten kinds of calculation from this module, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="cet1">Building CET1 capital</button><button type="button" class="chip" data-t="caps">The three capital ratios</button><button type="button" class="chip" data-t="buffer">Room above the buffer</button><button type="button" class="chip" data-t="liq">LCR and NSFR</button><button type="button" class="chip" data-t="aq">Asset quality ratios</button><button type="button" class="chip" data-t="roll">The allowance roll-forward</button><button type="button" class="chip" data-t="earn">Margin, ROA, ROE and leverage</button><button type="button" class="chip" data-t="pc">The P&C combined ratio</button><button type="button" class="chip" data-t="lh">The L&H ratios</button><button type="button" class="chip" data-t="inv">Investment yield and total return</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 1,250,000, 1.25m or 12.5% all work. A minus sign works for a loss or a fall.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'fn-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '−');
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+
+const SG = v => (v >= 0 ? '[+] ' + v : '[−] ' + (-v));
+const PM = v => (v >= 0 ? '+ ' : '− ') + f(Math.abs(v), 1);
+const G = {
+  cet1() {
+    let cs, re, oci, gw, it, dta, CT;
+    do { cs = R(1, 8, 0.1); re = R(3, 20, 0.1); oci = pick([-0.8, -0.6, -0.4, -0.2, 0.2, 0.4, 0.6, 0.8]); gw = R(0.3, 2.5, 0.1); it = R(0.1, 1.0, 0.1); dta = R(0.1, 0.6, 0.1); CT = cs + re + oci - gw - it - dta; } while (CT < 3);
+    const rwa = R(Math.ceil(CT / 0.15), Math.floor(CT / 0.06), 1);
+    return { los: 3, q: `A bank reports, in £bn: common shares <b>${f(cs, 1)}</b>, retained earnings <b>${f(re, 1)}</b>, accumulated OCI <b>${oci < 0 ? '(' + f(-oci, 1) + ')' : f(oci, 1)}</b>${oci < 0 ? ', a loss' : ''}, goodwill <b>${f(gw, 1)}</b>, other intangibles <b>${f(it, 1)}</b> and deferred tax assets <b>${f(dta, 1)}</b>. Its risk-weighted assets are <b>£${f(rwa, 0)}bn</b>. What are its CET1 capital (£bn) and its CET1 ratio (%)?`,
+      a: [{ lab: 'CET1 capital (£bn)', v: CT, tol: 0.051 }, { lab: 'CET1 ratio (%)', v: CT / rwa * 100, tol: 0.06 }],
+      steps: [`In: ${f(cs, 1)} + ${f(re, 1)} ${PM(oci)} = ${f(cs + re + oci, 1)}. Out: ${f(gw, 1)} + ${f(it, 1)} + ${f(dta, 1)} = ${f(gw + it + dta, 1)}. CET1 = <b>£${f(CT, 1)}bn</b>.`,
+        `CET1 ratio = ${f(CT, 1)} ÷ ${f(rwa, 0)} = <b>${f(CT / rwa * 100, 2)}%</b>: ${CT / rwa >= 0.07 ? 'above the 7.0% that avoids payout limits' : CT / rwa >= 0.045 ? 'above 4.5%, but inside the buffer' : 'below the 4.5% minimum'}.`],
+      keys: `${cs} [+] ${re} ${SG(oci)} [−] ${gw} [−] ${it} [−] ${dta} [=] [STO] 1; then [RCL] 1 [÷] ${rwa} [×] 100 [=]`,
+      chk: [[CT, 1], [CT / rwa * 100, 1]],
+      trap: 'Add shares, retained earnings and OCI (a loss comes off); then take off goodwill, intangibles and deferred tax assets. Preferred shares are not CET1.' };
+  },
+  caps() {
+    const rwa = R(40, 400, 5), c1 = +(rwa * R(0.04, 0.12, 0.0025)).toFixed(1), a1 = +(rwa * R(0.005, 0.02, 0.0025)).toFixed(1), t2 = +(rwa * R(0.01, 0.03, 0.0025)).toFixed(1);
+    const r1 = c1 / rwa, r2 = (c1 + a1) / rwa, r3 = (c1 + a1 + t2) / rwa;
+    const S = ['Fails a minimum', 'Inside the buffer: payouts limited', 'Clears the minimums and the buffer'];
+    const st = (r1 < 0.045 || r2 < 0.06 || r3 < 0.08) ? S[0] : r1 < 0.07 ? S[1] : S[2];
+    return { los: 2, q: `A bank has CET1 capital of <b>£${f(c1, 1)}bn</b>, additional Tier 1 of <b>£${f(a1, 1)}bn</b> and Tier 2 of <b>£${f(t2, 1)}bn</b>, against risk-weighted assets of <b>£${f(rwa, 0)}bn</b>. What are its CET1, Tier 1 and total capital ratios (%), and where does it stand under Basel III (4.5%, 6%, 8%, plus a 2.5% CET1 buffer)?`,
+      a: [{ lab: 'CET1 ratio (%)', v: r1 * 100, tol: 0.06 }, { lab: 'Tier 1 ratio (%)', v: r2 * 100, tol: 0.06 }, { lab: 'Total capital ratio (%)', v: r3 * 100, tol: 0.06 }, { lab: 'Status', v: st, choice: S }],
+      steps: [`CET1 ${f(c1, 1)} ÷ ${f(rwa, 0)} = ${f(r1 * 100, 2)}%;  Tier 1 (${f(c1, 1)} + ${f(a1, 1)}) ÷ ${f(rwa, 0)} = ${f(r2 * 100, 2)}%;  total (+ ${f(t2, 1)}) = ${f(r3 * 100, 2)}%.`,
+        `Against 4.5%, 6% and 8%, and 7.0% for CET1 with the buffer: <b>${st}</b>.`],
+      keys: `${c1} [÷] ${rwa} [×] 100 [=]; then [(] ${c1} [+] ${a1} [)] [÷] ${rwa} [×] 100 [=]; then [(] ${c1} [+] ${a1} [+] ${t2} [)] [÷] ${rwa} [×] 100 [=]`,
+      chk: [[r1 * 100, 1], [r2 * 100, 1], [r3 * 100, 1]],
+      trap: 'Tier 1 adds additional Tier 1 to CET1; total adds Tier 2. Payout limits start below 7.0% CET1.' };
+  },
+  buffer() {
+    const rwa = R(50, 500, 5), c1 = +(rwa * R(0.055, 0.11, 0.0025)).toFixed(1), D = R(0.1, Math.max(0.2, +(c1 * 0.1).toFixed(1)), 0.1);
+    const room = c1 - 0.07 * rwa, after = (c1 - D) / rwa;
+    return { los: 2, q: `A bank has CET1 capital of <b>£${f(c1, 1)}bn</b> and risk-weighted assets of <b>£${f(rwa, 0)}bn</b>. How much CET1 could it pay out before its ratio fell into the 2.5% conservation buffer (negative if it is already short), and what would its CET1 ratio be after a dividend of <b>£${f(D, 1)}bn</b> (%)?`,
+      a: [{ lab: 'Room above the buffer (£bn)', v: room, tol: 0.051 }, { lab: 'CET1 ratio after the dividend (%)', v: after * 100, tol: 0.06 }],
+      steps: [`The buffer ends at 4.5% + 2.5% = 7.0%: 0.07 × ${f(rwa, 0)} = ${f(0.07 * rwa, 2)}. Room = ${f(c1, 1)} − ${f(0.07 * rwa, 2)} = <b>£${f(room, 2)}bn</b>${room < 0 ? ', a shortfall' : ''}.`,
+        `After the dividend: (${f(c1, 1)} − ${f(D, 1)}) ÷ ${f(rwa, 0)} = <b>${f(after * 100, 2)}%</b>: ${after >= 0.07 ? 'still clear of the buffer' : after >= 0.045 ? 'inside the buffer, so further payouts are limited' : 'below the minimum'}.`],
+      keys: `${c1} [−] [(] 0.07 [×] ${rwa} [)] [=]; then [(] ${c1} [−] ${D} [)] [÷] ${rwa} [×] 100 [=]`,
+      chk: [[room, 1], [after * 100, 1]],
+      trap: 'Measure the room from 7.0% of RWA, not from the 4.5% minimum or the 8% total capital minimum.' };
+  },
+  liq() {
+    const o = R(20, 200, 1), i = R(2, Math.floor(o * 0.4), 1), h = R(Math.ceil((o - i) * 0.7), Math.floor((o - i) * 1.6), 1), rsf = R(60, 600, 5), asf = R(Math.ceil(rsf * 0.88), Math.floor(rsf * 1.2), 1);
+    const L = h / (o - i), N = asf / rsf, S = ['Neither', 'LCR only', 'NSFR only', 'Both'];
+    const st = S[(L < 1 ? 1 : 0) + (N < 1 ? 2 : 0)];
+    return { los: 2, q: `A bank has high-quality liquid assets of <b>£${f(h, 0)}bn</b>. Over 30 days of stress, outflows would be <b>£${f(o, 0)}bn</b> and inflows <b>£${f(i, 0)}bn</b>. Its available stable funding is <b>£${f(asf, 0)}bn</b> and its required stable funding <b>£${f(rsf, 0)}bn</b>. What are its LCR and NSFR (%), and which fails its 100% minimum?`,
+      a: [{ lab: 'LCR (%)', v: L * 100, tol: 0.06 }, { lab: 'NSFR (%)', v: N * 100, tol: 0.06 }, { lab: 'Which fails?', v: st, choice: S }],
+      steps: [`Net outflows: ${f(o, 0)} − ${f(i, 0)} = ${f(o - i, 0)}. LCR = ${f(h, 0)} ÷ ${f(o - i, 0)} = <b>${f(L * 100, 2)}%</b>.`,
+        `NSFR = ${f(asf, 0)} ÷ ${f(rsf, 0)} = <b>${f(N * 100, 2)}%</b>. Fails: <b>${st}</b>.`],
+      keys: `${h} [÷] [(] ${o} [−] ${i} [)] [×] 100 [=]; then ${asf} [÷] ${rsf} [×] 100 [=]`,
+      chk: [[L * 100, 1], [N * 100, 1]],
+      trap: 'Net the outflows before dividing, and keep each ratio the right way up: liquid assets over outflows; available over required.' };
+  },
+  aq() {
+    const L = R(20, 300, 5), npl = +(L * R(0.01, 0.06, 0.0025)).toFixed(2), A = +(npl * R(0.5, 1.5, 0.05)).toFixed(2), nco = +(npl * R(0.15, 0.5, 0.05)).toFixed(2), pv = +(nco * R(0.5, 1.6, 0.05)).toFixed(2);
+    const S = ['Built up', 'Run down', 'Unchanged'];
+    const st = pv > nco ? S[0] : pv < nco ? S[1] : S[2];
+    return { los: 3, q: `A bank has gross loans of <b>£${f(L, 0)}bn</b>, non-performing loans of <b>£${f(npl, 2)}bn</b> and an allowance for loan losses of <b>£${f(A, 2)}bn</b>. This year its net charge-offs were <b>£${f(nco, 2)}bn</b> and its provision for loan losses <b>£${f(pv, 2)}bn</b>. What are its NPL ratio (%), its coverage (%) and its provision over net charge-offs, and is its allowance being built up or run down?`,
+      a: [{ lab: 'NPL ratio (%)', v: npl / L * 100, tol: 0.06 }, { lab: 'Coverage (%)', v: A / npl * 100, tol: 0.6 }, { lab: 'Provision ÷ net charge-offs', v: pv / nco, tol: 0.006 }, { lab: 'The allowance is', v: st, choice: S }],
+      steps: [`NPL ratio = ${f(npl, 2)} ÷ ${f(L, 0)} = <b>${f(npl / L * 100, 2)}%</b>. Coverage = ${f(A, 2)} ÷ ${f(npl, 2)} = <b>${f(A / npl * 100, 1)}%</b>.`,
+        `Provision ÷ charge-offs = ${f(pv, 2)} ÷ ${f(nco, 2)} = <b>${f(pv / nco, 3)}</b>: ${pv > nco ? 'above 1, so the allowance is being <b>built up</b>' : pv < nco ? 'below 1, so the allowance is being <b>run down</b>, which flatters profit' : 'exactly 1: unchanged'}.`],
+      keys: `${npl} [÷] ${L} [×] 100 [=]; then ${A} [÷] ${npl} [×] 100 [=]; then ${pv} [÷] ${nco} [=]`,
+      chk: [[npl / L * 100, 1], [A / npl * 100, 1], [pv / nco, 1]],
+      trap: 'Coverage puts the allowance on top. A provision below charge-offs spends the cushion.' };
+  },
+  roll() {
+    const A0 = R(0.5, 8, 0.1), nco = +(A0 * R(0.2, 0.6, 0.05)).toFixed(2), pv = +(nco * R(0.5, 1.6, 0.05)).toFixed(2), N = +(A0 * R(0.7, 1.6, 0.05)).toFixed(2);
+    const A1 = A0 + pv - nco;
+    return { los: 3, q: `A bank's allowance for loan losses was <b>£${f(A0, 1)}bn</b> at the start of the year. It made a provision of <b>£${f(pv, 2)}bn</b> and its net charge-offs were <b>£${f(nco, 2)}bn</b>. Its non-performing loans at the year-end are <b>£${f(N, 2)}bn</b>. What is its closing allowance (£bn), and its coverage of NPLs at the year-end (%)?`,
+      a: [{ lab: 'Closing allowance (£bn)', v: A1, tol: 0.006 }, { lab: 'Coverage (%)', v: A1 / N * 100, tol: 0.6 }],
+      steps: [`Closing allowance = ${f(A0, 1)} + ${f(pv, 2)} − ${f(nco, 2)} = <b>£${f(A1, 2)}bn</b>: provision in, charge-offs out.`,
+        `Coverage = ${f(A1, 2)} ÷ ${f(N, 2)} = <b>${f(A1 / N * 100, 1)}%</b>.`],
+      keys: `${A0} [+] ${pv} [−] ${nco} [=] [STO] 1; then [RCL] 1 [÷] ${N} [×] 100 [=]`,
+      chk: [[A1, 1], [A1 / N * 100, 1]],
+      trap: 'The provision goes in and net charge-offs come out; the allowance can grow while coverage falls, if NPLs grow faster.' };
+  },
+  earn() {
+    const ta = R(40, 600, 5), eaa = +(ta * R(0.85, 0.95, 0.01)).toFixed(0), nii = +(eaa * R(0.015, 0.04, 0.0005)).toFixed(2), ni = +(ta * R(0.004, 0.013, 0.0005)).toFixed(2), eq = +(ta * R(0.05, 0.1, 0.005)).toFixed(1);
+    return { los: 3, q: `A bank has average total assets of <b>£${f(ta, 0)}bn</b>, of which <b>£${f(eaa, 0)}bn</b> earn interest, and average equity of <b>£${f(eq, 1)}bn</b>. Its net interest income is <b>£${f(nii, 2)}bn</b> and its net income <b>£${f(ni, 2)}bn</b>. What are its net interest margin, ROA and ROE (%), and ROE ÷ ROA?`,
+      a: [{ lab: 'Net interest margin (%)', v: nii / eaa * 100, tol: 0.006 }, { lab: 'ROA (%)', v: ni / ta * 100, tol: 0.006 }, { lab: 'ROE (%)', v: ni / eq * 100, tol: 0.06 }, { lab: 'ROE ÷ ROA (times)', v: ta / eq, tol: 0.06 }],
+      steps: [`Margin = ${f(nii, 2)} ÷ ${f(eaa, 0)} = <b>${f(nii / eaa * 100, 3)}%</b>, over earning assets. ROA = ${f(ni, 2)} ÷ ${f(ta, 0)} = <b>${f(ni / ta * 100, 3)}%</b>.`,
+        `ROE = ${f(ni, 2)} ÷ ${f(eq, 1)} = <b>${f(ni / eq * 100, 2)}%</b>. ROE ÷ ROA = assets ÷ equity = <b>${f(ta / eq, 2)} times</b>: the leverage in the return.`],
+      keys: `${nii} [÷] ${eaa} [×] 100 [=]; then ${ni} [÷] ${ta} [×] 100 [=]; then ${ni} [÷] ${eq} [×] 100 [=]; then ${ta} [÷] ${eq} [=]`,
+      chk: [[nii / eaa * 100, 1], [ni / ta * 100, 1], [ni / eq * 100, 1], [ta / eq, 1]],
+      trap: 'The margin is over earning assets, not total assets. A high ROE on a thin ROA is leverage.' };
+  },
+  pc() {
+    const npe = R(200, 5000, 10), npw = +(npe * R(0.97, 1.08, 0.005)).toFixed(0), l = +(npe * R(0.55, 0.75, 0.005)).toFixed(0), lae = +(npe * R(0.04, 0.1, 0.005)).toFixed(0), ue = +(npw * R(0.22, 0.34, 0.005)).toFixed(0), dv = +(npe * pick([0, 0.005, 0.01, 0.015])).toFixed(0);
+    const lr = (l + lae) / npe * 100, er = ue / npw * 100, dr = dv / npe * 100, S = ['Underwriting profit', 'Underwriting loss'];
+    return { los: 6, q: `A P&C insurer has net premiums written of <b>£${f(npw, 0)}m</b> and net premiums earned of <b>£${f(npe, 0)}m</b>. Its losses were <b>£${f(l, 0)}m</b>, loss adjustment expenses <b>£${f(lae, 0)}m</b>, underwriting expenses <b>£${f(ue, 0)}m</b> and dividends to policyholders <b>£${f(dv, 0)}m</b>. What are its loss and LAE ratio, expense ratio, combined ratio and combined ratio after dividends (%), and did it make an underwriting profit after dividends?`,
+      a: [{ lab: 'Loss and LAE ratio (%)', v: lr, tol: 0.06 }, { lab: 'Expense ratio (%)', v: er, tol: 0.06 }, { lab: 'Combined ratio (%)', v: lr + er, tol: 0.06 }, { lab: 'After dividends (%)', v: lr + er + dr, tol: 0.06 }, { lab: 'Result', v: lr + er + dr < 100 ? S[0] : S[1], choice: S }],
+      steps: [`Loss and LAE = (${f(l, 0)} + ${f(lae, 0)}) ÷ ${f(npe, 0)} earned = <b>${f(lr, 2)}%</b>. Expenses = ${f(ue, 0)} ÷ ${f(npw, 0)} written = <b>${f(er, 2)}%</b>. Combined = <b>${f(lr + er, 2)}%</b>.`,
+        `Dividends = ${f(dv, 0)} ÷ ${f(npe, 0)} = ${f(dr, 2)}%, so after dividends <b>${f(lr + er + dr, 2)}%</b>: ${lr + er + dr < 100 ? 'below 100%, an <b>underwriting profit</b>' : 'above 100%, an <b>underwriting loss</b>'}.`],
+      keys: `[(] ${l} [+] ${lae} [)] [÷] ${npe} [×] 100 [=] [STO] 1; then ${ue} [÷] ${npw} [×] 100 [=] [STO] 2; then [RCL] 1 [+] [RCL] 2 [=]; then [RCL] 1 [+] [RCL] 2 [+] [(] ${dv} [÷] ${npe} [×] 100 [)] [=]`,
+      chk: [[lr, 1], [er, 1], [lr + er, 1], [lr + er + dr, 1]],
+      trap: 'Losses, LAE and dividends go over premiums earned; underwriting expenses over premiums written.' };
+  },
+  lh() {
+    const npw = R(500, 6000, 50), dp = +(npw * R(0.1, 0.5, 0.05)).toFixed(0), B = +((npw + dp) * R(0.6, 0.85, 0.005)).toFixed(0), E = +((npw + dp) * R(0.1, 0.22, 0.005)).toFixed(0);
+    const base = npw + dp;
+    return { los: 6, q: `A life insurer has net premiums written of <b>£${f(npw, 0)}m</b> and took deposits of <b>£${f(dp, 0)}m</b> on savings and annuity contracts. It paid total benefits of <b>£${f(B, 0)}m</b>, and commissions and expenses of <b>£${f(E, 0)}m</b>. What are its benefits ratio and its commissions and expenses ratio (%)?`,
+      a: [{ lab: 'Benefits ratio (%)', v: B / base * 100, tol: 0.06 }, { lab: 'Commissions and expenses ratio (%)', v: E / base * 100, tol: 0.06 }],
+      steps: [`Base = ${f(npw, 0)} + ${f(dp, 0)} = ${f(base, 0)}. Benefits = ${f(B, 0)} ÷ ${f(base, 0)} = <b>${f(B / base * 100, 2)}%</b>.`,
+        `Commissions and expenses = ${f(E, 0)} ÷ ${f(base, 0)} = <b>${f(E / base * 100, 2)}%</b>.`],
+      keys: `${B} [÷] [(] ${npw} [+] ${dp} [)] [×] 100 [=]; then ${E} [÷] [(] ${npw} [+] ${dp} [)] [×] 100 [=]`,
+      chk: [[B / base * 100, 1], [E / base * 100, 1]],
+      trap: 'For a life insurer, both ratios sit over net premiums written plus deposits.' };
+  },
+  inv() {
+    const IA = R(500, 20000, 50), I = +(IA * R(0.02, 0.07, 0.0025)).toFixed(0), g = +(IA * pick([-0.03, -0.02, -0.01, -0.005, 0.005, 0.01, 0.015, 0.02])).toFixed(0);
+    return { los: 6, q: `An insurer has average invested assets of <b>£${f(IA, 0)}m</b>. Its investment income is <b>£${f(I, 0)}m</b>, and its ${g >= 0 ? 'realised and unrealised gains' : 'unrealised losses'} are <b>£${f(Math.abs(g), 0)}m</b>. What are its investment yield and its total investment return (%)?`,
+      a: [{ lab: 'Investment yield (%)', v: I / IA * 100, tol: 0.006 }, { lab: 'Total investment return (%)', v: (I + g) / IA * 100, tol: 0.006 }],
+      steps: [`Yield = ${f(I, 0)} ÷ ${f(IA, 0)} = <b>${f(I / IA * 100, 3)}%</b>: income only.`,
+        `Total return = (${f(I, 0)} ${g >= 0 ? '+' : '−'} ${f(Math.abs(g), 0)}) ÷ ${f(IA, 0)} = <b>${f((I + g) / IA * 100, 3)}%</b>: the price moves count.`],
+      keys: `${I} [÷] ${IA} [×] 100 [=]; then [(] ${I} ${SG(g)} [)] [÷] ${IA} [×] 100 [=]`,
+      chk: [[I / IA * 100, 1], [(I + g) / IA * 100, 1]],
+      trap: 'Yield is income over invested assets; total return adds gains and takes off losses. Neither uses premiums.' };
+  },
+};
+const NAMES = {"cet1": "Building CET1 capital", "caps": "The three capital ratios", "buffer": "Room above the buffer", "liq": "LCR and NSFR", "aq": "Asset quality ratios", "roll": "The allowance roll-forward", "earn": "Margin, ROA, ROE and leverage", "pc": "The P&C combined ratio", "lh": "The L&H ratios", "inv": "Investment yield and total return"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['Financial Institutions calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>
